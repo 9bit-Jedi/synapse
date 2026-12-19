@@ -1,0 +1,118 @@
+{"qid": "q000", "query": "A man is standing at an open refrigerator door.", "relevant_ids": ["img:COCO_val2014_000000139921.jpg"], "gt_modality": "image"}
+{"qid": "q001", "query": "A busy street on the side of the hill", "relevant_ids": ["img:COCO_val2014_000000335521.jpg"], "gt_modality": "image"}
+{"qid": "q002", "query": "a crowd of people on a beach by the ocean", "relevant_ids": ["img:COCO_val2014_000000156704.jpg"], "gt_modality": "image"}
+{"qid": "q003", "query": "There is a bright yellow parking meter on a red sidewalk", "relevant_ids": ["img:COCO_val2014_000000475484.jpg"], "gt_modality": "image"}
+{"qid": "q004", "query": "A herd of elephants at the watering hole.", "relevant_ids": ["img:COCO_val2014_000000337497.jpg"], "gt_modality": "image"}
+{"qid": "q005", "query": "a woman with short hair eating a banana", "relevant_ids": ["img:COCO_val2014_000000138644.jpg"], "gt_modality": "image"}
+{"qid": "q006", "query": "A white toilet sitting inside of a bathroom.", "relevant_ids": ["img:COCO_val2014_000000540619.jpg"], "gt_modality": "image"}
+{"qid": "q007", "query": "a person standing next to a parked motorcycle on a field", "relevant_ids": ["img:COCO_val2014_000000224322.jpg"], "gt_modality": "image"}
+{"qid": "q008", "query": "A person doing skateboard ticks at a skate park", "relevant_ids": ["img:COCO_val2014_000000377635.jpg"], "gt_modality": "image"}
+{"qid": "q009", "query": "Two giraffes in a room with people looking at them.", "relevant_ids": ["img:COCO_val2014_000000000136.jpg"], "gt_modality": "image"}
+{"qid": "q010", "query": "Two sheep inside the confines of the stone gate.", "relevant_ids": ["img:COCO_val2014_000000512879.jpg"], "gt_modality": "image"}
+{"qid": "q011", "query": "A desk with a chair, laptop and printer.", "relevant_ids": ["img:COCO_val2014_000000392961.jpg"], "gt_modality": "image"}
+{"qid": "q012", "query": "A night time image of a very wide and crowded city street.", "relevant_ids": ["img:COCO_val2014_000000194598.jpg"], "gt_modality": "image"}
+{"qid": "q013", "query": "A kite that looks like an airplane is lying on grass.", "relevant_ids": ["img:COCO_val2014_000000511363.jpg"], "gt_modality": "image"}
+{"qid": "q014", "query": "A blue and white bus parked in front of a motorcycle.", "relevant_ids": ["img:COCO_val2014_000000020979.jpg"], "gt_modality": "image"}
+{"qid": "q015", "query": "A model of a red cow wearing a pink top hat outside of a building.", "relevant_ids": ["img:COCO_val2014_000000270165.jpg"], "gt_modality": "image"}
+{"qid": "q016", "query": "A view of a keyboard from up close and on the side.", "relevant_ids": ["img:COCO_val2014_000000497187.jpg"], "gt_modality": "image"}
+{"qid": "q017", "query": "A bed with blankets, and pillows on it.", "relevant_ids": ["img:COCO_val2014_000000152398.jpg"], "gt_modality": "image"}
+{"qid": "q018", "query": "Several people are waiting outside an airport with their luggage.", "relevant_ids": ["img:COCO_val2014_000000526353.jpg"], "gt_modality": "image"}
+{"qid": "q019", "query": "An airplane on a large field stand on the ground.", "relevant_ids": ["img:COCO_val2014_000000359278.jpg"], "gt_modality": "image"}
+{"qid": "q020", "query": "some black and white sheep a fence dirt and grass", "relevant_ids": ["img:COCO_val2014_000000071281.jpg"], "gt_modality": "image"}
+{"qid": "q021", "query": "A very tall pink and white clock tower.", "relevant_ids": ["img:COCO_val2014_000000304396.jpg"], "gt_modality": "image"}
+{"qid": "q022", "query": "A brown and black cat laying on laptop next to a chair.", "relevant_ids": ["img:COCO_val2014_000000078420.jpg"], "gt_modality": "image"}
+{"qid": "q023", "query": "A television sits in an empty studio apartment.", "relevant_ids": ["img:COCO_val2014_000000568281.jpg"], "gt_modality": "image"}
+{"qid": "q024", "query": "The child smiles while posing in a baseball uniform.", "relevant_ids": ["img:COCO_val2014_000000348263.jpg"], "gt_modality": "image"}
+{"qid": "q025", "query": "Adults and children engage in winter sports on a snowy day.", "relevant_ids": ["img:COCO_val2014_000000245227.jpg"], "gt_modality": "image"}
+{"qid": "q026", "query": "Several people standing in a green field together while flying kites.", "relevant_ids": ["img:COCO_val2014_000000305317.jpg"], "gt_modality": "image"}
+{"qid": "q027", "query": "A large jetliner sitting on top of an airport tarmac.", "relevant_ids": ["img:COCO_val2014_000000255096.jpg"], "gt_modality": "image"}
+{"qid": "q028", "query": "a photo of a train on a bridge above a river", "relevant_ids": ["img:COCO_val2014_000000514722.jpg"], "gt_modality": "image"}
+{"qid": "q029", "query": "A group of people descending a snow covered hill.", "relevant_ids": ["img:COCO_val2014_000000094405.jpg"], "gt_modality": "image"}
+{"qid": "q030", "query": "A plate that has a sandwich on it.", "relevant_ids": ["img:COCO_val2014_000000401027.jpg"], "gt_modality": "image"}
+{"qid": "q031", "query": "The elderly man is roasting hotdogs on a grill.", "relevant_ids": ["img:COCO_val2014_000000112568.jpg"], "gt_modality": "image"}
+{"qid": "q032", "query": "a black and white baseball player card the player has a bat", "relevant_ids": ["img:COCO_val2014_000000314729.jpg"], "gt_modality": "image"}
+{"qid": "q033", "query": "Several people with bicycles on a sidewalk outside a restaurant.", "relevant_ids": ["img:COCO_val2014_000000139969.jpg"], "gt_modality": "image"}
+{"qid": "q034", "query": "A sign and clock on the side of a street.", "relevant_ids": ["img:COCO_val2014_000000167668.jpg"], "gt_modality": "image"}
+{"qid": "q035", "query": "A commuter train at a stop in a major city.", "relevant_ids": ["img:COCO_val2014_000000085328.jpg"], "gt_modality": "image"}
+{"qid": "q036", "query": "Group of teddy bears with holiday clothes on a red carpet.", "relevant_ids": ["img:COCO_val2014_000000418578.jpg"], "gt_modality": "image"}
+{"qid": "q037", "query": "A walk in shower next to a white sink.", "relevant_ids": ["img:COCO_val2014_000000095300.jpg"], "gt_modality": "image"}
+{"qid": "q038", "query": "a  doll sitting on top of an open suitcase", "relevant_ids": ["img:COCO_val2014_000000180296.jpg"], "gt_modality": "image"}
+{"qid": "q039", "query": "a group of cars parked on a street nest to street signs", "relevant_ids": ["img:COCO_val2014_000000092212.jpg"], "gt_modality": "image"}
+{"qid": "q040", "query": "Is there evidence of interbreeding between blue whale ancestors and other whale species?", "relevant_ids": ["pdf:Blue_whale"], "gt_modality": "pdf"}
+{"qid": "q041", "query": "How is the wavelength of light related to its frequency?", "relevant_ids": ["pdf:Light"], "gt_modality": "pdf"}
+{"qid": "q042", "query": "Why isn't the number one counted as a prime number?", "relevant_ids": ["pdf:Prime_number"], "gt_modality": "pdf"}
+{"qid": "q043", "query": "Once industrialisation began in Britain, other enabling factors included: the eagerness of British entrepreneurs to export industrial expertise and willingness of others to import the process.", "relevant_ids": ["pdf:Industrial_Revolution"], "gt_modality": "pdf"}
+{"qid": "q044", "query": "What makes laser light different from ordinary light bulbs?", "relevant_ids": ["pdf:Laser"], "gt_modality": "pdf"}
+{"qid": "q045", "query": "What are the small spots on a potato skin and what do they do?", "relevant_ids": ["pdf:Potato"], "gt_modality": "pdf"}
+{"qid": "q046", "query": "What celebration took place when the Statue of Liberty was finished?", "relevant_ids": ["pdf:Statue_of_Liberty"], "gt_modality": "pdf"}
+{"qid": "q047", "query": "Archeologist Betty Meggers was a prominent proponent of this idea, as described in her book Amazonia: Man and Culture in a Counterfeit Paradise.", "relevant_ids": ["pdf:Amazon_rainforest"], "gt_modality": "pdf"}
+{"qid": "q048", "query": "The Great Recession and the onset of Chinese manufacturing caused prices to resume their decline.", "relevant_ids": ["pdf:Solar_panel"], "gt_modality": "pdf"}
+{"qid": "q049", "query": "How do researchers measure brain activity and breathing while people sleep in a lab?", "relevant_ids": ["pdf:Sleep"], "gt_modality": "pdf"}
+{"qid": "q050", "query": "The nodes 1\u20134, and computers: SDS Sigma 7 at UCLA, SDS 940 at Stanford Research Institute (SRI), IBM 360/75 at UCSB and the PDP-10 at University of Utah are depicted.", "relevant_ids": ["pdf:Internet"], "gt_modality": "pdf"}
+{"qid": "q051", "query": "In his honor, the Nikola Tesla Memorial Center museum was established on the site.", "relevant_ids": ["pdf:Nikola_Tesla"], "gt_modality": "pdf"}
+{"qid": "q052", "query": "Which holiday in India marks Gandhi's birth, and what is it called internationally?", "relevant_ids": ["pdf:Mahatma_Gandhi"], "gt_modality": "pdf"}
+{"qid": "q053", "query": "Jupiter-like exoplanets have also been found in other planetary systems.", "relevant_ids": ["pdf:Jupiter"], "gt_modality": "pdf"}
+{"qid": "q054", "query": "How can visitors get up to the upper levels of the Eiffel Tower?", "relevant_ids": ["pdf:Eiffel_Tower"], "gt_modality": "pdf"}
+{"qid": "q055", "query": "Where does the word coffee come from?", "relevant_ids": ["pdf:Coffee"], "gt_modality": "pdf"}
+{"qid": "q056", "query": "How does the way a microscope lights its sample improve contrast and resolution?", "relevant_ids": ["pdf:Microscope"], "gt_modality": "pdf"}
+{"qid": "q057", "query": "Few fossil deposits are known from South Asia, the suspected region of honey bee origin, and fewer still have been thoroughly studied.", "relevant_ids": ["pdf:Honey_bee"], "gt_modality": "pdf"}
+{"qid": "q058", "query": "The standards of the juries represented the values of the Acad\u00e9mie, represented by the works of such artists as Jean-L\u00e9on G\u00e9r\u00f4me and Alexandre Cabanel.", "relevant_ids": ["pdf:Impressionism"], "gt_modality": "pdf"}
+{"qid": "q059", "query": "Which compartment lies between the outer and inner membranes of a mitochondrion?", "relevant_ids": ["pdf:Mitochondrion"], "gt_modality": "pdf"}
+{"qid": "q060", "query": "Why is the giant panda's Chinese name similar to the red panda's name?", "relevant_ids": ["pdf:Giant_panda"], "gt_modality": "pdf"}
+{"qid": "q061", "query": "These included the vielle (also known as the fidel or viuola) and the lira da braccio.", "relevant_ids": ["pdf:Violin"], "gt_modality": "pdf"}
+{"qid": "q062", "query": "How does the body defend itself against infection?", "relevant_ids": ["pdf:Immune_system"], "gt_modality": "pdf"}
+{"qid": "q063", "query": "Did the Maya perform human sacrifice as part of their religion?", "relevant_ids": ["pdf:Maya_civilization"], "gt_modality": "pdf"}
+{"qid": "q064", "query": "Despite the popular imagination, Silk Road was never a singular east-west trade route that linked China to the Mediterranean, nor was there unrestricted trade before the Mongol Empire.", "relevant_ids": ["pdf:Silk_Road"], "gt_modality": "pdf"}
+{"qid": "q065", "query": "Turing's mother, Julius's wife, was Ethel Sara Turing (n\u00e9e Stoney), daughter of Edward Waller Stoney, chief engineer of the Madras Railways.", "relevant_ids": ["pdf:Alan_Turing"], "gt_modality": "pdf"}
+{"qid": "q066", "query": "How do plants split water to make oxygen during photosynthesis?", "relevant_ids": ["pdf:Photosynthesis"], "gt_modality": "pdf"}
+{"qid": "q067", "query": "What are some visible effects of global warming on coral and wildfires?", "relevant_ids": ["pdf:Climate_change"], "gt_modality": "pdf"}
+{"qid": "q068", "query": "The majority of nectar collected is not used to directly nourish the insects but is instead destined for regurgitation, enzymatic digestion, and finally long-term storage as honey.", "relevant_ids": ["pdf:Honey"], "gt_modality": "pdf"}
+{"qid": "q069", "query": "In the tropics, surface temperatures can rise to over 30 \u00b0C (86 \u00b0F).", "relevant_ids": ["pdf:Ocean"], "gt_modality": "pdf"}
+{"qid": "q070", "query": "Why is the Hubble telescope considered important for science and public interest?", "relevant_ids": ["pdf:Hubble_Space_Telescope"], "gt_modality": "pdf"}
+{"qid": "q071", "query": "What technologies are still used instead of transistors at very high frequencies or voltages?", "relevant_ids": ["pdf:Transistor"], "gt_modality": "pdf"}
+{"qid": "q072", "query": "How big can an octopus get in weight and arm span?", "relevant_ids": ["pdf:Octopus"], "gt_modality": "pdf"}
+{"qid": "q073", "query": "What region of the Milky Way contains the Solar System?", "relevant_ids": ["pdf:Solar_System"], "gt_modality": "pdf"}
+{"qid": "q074", "query": "Some of his smaller inventions, however, entered the world of manufacturing unheralded, such as an automated bobbin winder and a machine for testing the tensile strength of wire.", "relevant_ids": ["pdf:Leonardo_da_Vinci"], "gt_modality": "pdf"}
+{"qid": "q075", "query": "Where does the word lunar come from?", "relevant_ids": ["pdf:Moon"], "gt_modality": "pdf"}
+{"qid": "q076", "query": "What links the space station's solar panels and radiators to its pressurized modules?", "relevant_ids": ["pdf:International_Space_Station"], "gt_modality": "pdf"}
+{"qid": "q077", "query": "Why can the word aurora be used as an uncountable noun?", "relevant_ids": ["pdf:Aurora"], "gt_modality": "pdf"}
+{"qid": "q078", "query": "a pizza", "relevant_ids": ["pdf:Pizza", "img:COCO_val2014_000000273469.jpg", "img:COCO_val2014_000000448897.jpg", "img:COCO_val2014_000000035146.jpg", "img:COCO_val2014_000000431398.jpg", "img:COCO_val2014_000000171483.jpg", "img:COCO_val2014_000000156687.jpg", "img:COCO_val2014_000000561699.jpg", "img:COCO_val2014_000000171199.jpg", "img:COCO_val2014_000000057283.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q079", "query": "riding a bicycle", "relevant_ids": ["pdf:Bicycle", "img:COCO_val2014_000000297372.jpg", "img:COCO_val2014_000000312341.jpg", "img:COCO_val2014_000000175831.jpg", "img:COCO_val2014_000000084540.jpg", "img:COCO_val2014_000000244455.jpg", "img:COCO_val2014_000000159233.jpg", "img:COCO_val2014_000000011340.jpg", "img:COCO_val2014_000000453481.jpg", "img:COCO_val2014_000000092081.jpg", "img:COCO_val2014_000000142537.jpg", "img:COCO_val2014_000000308358.jpg", "img:COCO_val2014_000000146701.jpg", "img:COCO_val2014_000000207853.jpg", "img:COCO_val2014_000000361472.jpg", "img:COCO_val2014_000000142774.jpg", "img:COCO_val2014_000000139969.jpg", "img:COCO_val2014_000000310103.jpg", "img:COCO_val2014_000000540636.jpg", "img:COCO_val2014_000000565374.jpg", "img:COCO_val2014_000000284954.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q080", "query": "a train on railway tracks", "relevant_ids": ["pdf:Railway", "img:COCO_val2014_000000491106.jpg", "img:COCO_val2014_000000221213.jpg", "img:COCO_val2014_000000567315.jpg", "img:COCO_val2014_000000321725.jpg", "img:COCO_val2014_000000458790.jpg", "img:COCO_val2014_000000576412.jpg", "img:COCO_val2014_000000426268.jpg", "img:COCO_val2014_000000526353.jpg", "img:COCO_val2014_000000281660.jpg", "img:COCO_val2014_000000405355.jpg", "img:COCO_val2014_000000514722.jpg", "img:COCO_val2014_000000381658.jpg", "img:COCO_val2014_000000241297.jpg", "img:COCO_val2014_000000146836.jpg", "img:COCO_val2014_000000486694.jpg", "img:COCO_val2014_000000085328.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q081", "query": "an airplane", "relevant_ids": ["pdf:Airplane", "img:COCO_val2014_000000501502.jpg", "img:COCO_val2014_000000567053.jpg", "img:COCO_val2014_000000309836.jpg", "img:COCO_val2014_000000421471.jpg", "img:COCO_val2014_000000494179.jpg", "img:COCO_val2014_000000293011.jpg", "img:COCO_val2014_000000574785.jpg", "img:COCO_val2014_000000497878.jpg", "img:COCO_val2014_000000255096.jpg", "img:COCO_val2014_000000389655.jpg", "img:COCO_val2014_000000316365.jpg", "img:COCO_val2014_000000551650.jpg", "img:COCO_val2014_000000469174.jpg", "img:COCO_val2014_000000511363.jpg", "img:COCO_val2014_000000359278.jpg", "img:COCO_val2014_000000018975.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q082", "query": "playing football", "relevant_ids": ["pdf:Football", "img:COCO_val2014_000000367673.jpg", "img:COCO_val2014_000000144694.jpg", "img:COCO_val2014_000000126098.jpg", "img:COCO_val2014_000000122413.jpg", "img:COCO_val2014_000000451014.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q083", "query": "a cup of coffee", "relevant_ids": ["pdf:Coffee", "img:COCO_val2014_000000389429.jpg", "img:COCO_val2014_000000206922.jpg", "img:COCO_val2014_000000383549.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q084", "query": "a cup of tea", "relevant_ids": ["pdf:Tea", "img:COCO_val2014_000000108431.jpg", "img:COCO_val2014_000000459449.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q085", "query": "taking photographs with a camera", "relevant_ids": ["pdf:Photography", "img:COCO_val2014_000000285451.jpg", "img:COCO_val2014_000000132389.jpg", "img:COCO_val2014_000000312341.jpg", "img:COCO_val2014_000000117527.jpg", "img:COCO_val2014_000000197756.jpg", "img:COCO_val2014_000000065088.jpg", "img:COCO_val2014_000000512879.jpg", "img:COCO_val2014_000000418944.jpg", "img:COCO_val2014_000000398076.jpg", "img:COCO_val2014_000000189855.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q086", "query": "tomatoes", "relevant_ids": ["pdf:Tomato", "img:COCO_val2014_000000448897.jpg", "img:COCO_val2014_000000440023.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q087", "query": "chocolate", "relevant_ids": ["pdf:Chocolate", "img:COCO_val2014_000000314965.jpg", "img:COCO_val2014_000000008196.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q088", "query": "the ocean", "relevant_ids": ["pdf:Ocean", "img:COCO_val2014_000000374848.jpg", "img:COCO_val2014_000000283659.jpg", "img:COCO_val2014_000000546298.jpg", "img:COCO_val2014_000000463785.jpg", "img:COCO_val2014_000000077184.jpg", "img:COCO_val2014_000000577033.jpg", "img:COCO_val2014_000000553306.jpg", "img:COCO_val2014_000000019962.jpg", "img:COCO_val2014_000000181462.jpg", "img:COCO_val2014_000000378116.jpg", "img:COCO_val2014_000000001987.jpg", "img:COCO_val2014_000000145542.jpg", "img:COCO_val2014_000000037038.jpg", "img:COCO_val2014_000000274066.jpg", "img:COCO_val2014_000000156704.jpg", "img:COCO_val2014_000000058800.jpg", "img:COCO_val2014_000000499198.jpg", "img:COCO_val2014_000000193474.jpg", "img:COCO_val2014_000000360661.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q089", "query": "a river", "relevant_ids": ["pdf:River", "img:COCO_val2014_000000336340.jpg", "img:COCO_val2014_000000577033.jpg", "img:COCO_val2014_000000235192.jpg", "img:COCO_val2014_000000516750.jpg", "img:COCO_val2014_000000117432.jpg", "img:COCO_val2014_000000489025.jpg", "img:COCO_val2014_000000424940.jpg", "img:COCO_val2014_000000514722.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q090", "query": "playing a guitar", "relevant_ids": ["pdf:Guitar", "img:COCO_val2014_000000400916.jpg", "img:COCO_val2014_000000207634.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q091", "query": "a person washes a window.", "relevant_ids": ["vid:WM2J7"], "gt_modality": "video", "start": 0.0, "end": 9.0}
+{"qid": "q092", "query": "person closing the door behind them.", "relevant_ids": ["vid:FAO7J"], "gt_modality": "video", "start": 37.3, "end": 43.6}
+{"qid": "q093", "query": "the person opens the refrigerator.", "relevant_ids": ["vid:KCRQU"], "gt_modality": "video", "start": 17.2, "end": 24.3}
+{"qid": "q094", "query": "person laughs at the television.", "relevant_ids": ["vid:SW5TC"], "gt_modality": "video", "start": 13.1, "end": 18.9}
+{"qid": "q095", "query": "the person sits down in a chair.", "relevant_ids": ["vid:4BEZX"], "gt_modality": "video", "start": 39.6, "end": 44.0}
+{"qid": "q096", "query": "person puts some blankets away inside.", "relevant_ids": ["vid:VU996"], "gt_modality": "video", "start": 17.2, "end": 24.3}
+{"qid": "q097", "query": "person drinks water from a cup.", "relevant_ids": ["vid:JVLAZ"], "gt_modality": "video", "start": 19.4, "end": 29.5}
+{"qid": "q098", "query": "the person turns on a light.", "relevant_ids": ["vid:NBKCK"], "gt_modality": "video", "start": 0.0, "end": 3.2}
+{"qid": "q099", "query": "person holding a camera in the bathroom.", "relevant_ids": ["vid:F66WG"], "gt_modality": "video", "start": 9.0, "end": 19.0}
+{"qid": "q100", "query": "person opening a box.", "relevant_ids": ["vid:SVIXG"], "gt_modality": "video", "start": 1.4, "end": 13.1}
+{"qid": "q101", "query": "a person puts a blanket on a chair.", "relevant_ids": ["vid:CG83G"], "gt_modality": "video", "start": 16.5, "end": 22.6}
+{"qid": "q102", "query": "a person is tidying a blanket.", "relevant_ids": ["vid:A3XXB"], "gt_modality": "video", "start": 0.0, "end": 5.6}
+{"qid": "q103", "query": "person they casually drink a cup of coffee.", "relevant_ids": ["vid:P8G8V"], "gt_modality": "video", "start": 3.8, "end": 11.4}
+{"qid": "q104", "query": "person eating a sandwich.", "relevant_ids": ["vid:K8OB6"], "gt_modality": "video", "start": 19.7, "end": 33.0}
+{"qid": "q105", "query": "the person drinks from a glass.", "relevant_ids": ["vid:874F1"], "gt_modality": "video", "start": 0.0, "end": 3.6}
+{"qid": "q106", "query": "person snuggling up to a pillow.", "relevant_ids": ["vid:E002I"], "gt_modality": "video", "start": 4.1, "end": 13.4}
+{"qid": "q107", "query": "a person is opening a door.", "relevant_ids": ["vid:LFPWI"], "gt_modality": "video", "start": 0.0, "end": 7.2}
+{"qid": "q108", "query": "person begin smiling.", "relevant_ids": ["vid:BFH78"], "gt_modality": "video", "start": 23.8, "end": 30.7}
+{"qid": "q109", "query": "person sits at the table eating food.", "relevant_ids": ["vid:RKJ0C"], "gt_modality": "video", "start": 8.4, "end": 14.4}
+{"qid": "q110", "query": "person running away.", "relevant_ids": ["vid:PAW5E"], "gt_modality": "video", "start": 10.5, "end": 15.1}
+{"qid": "q111", "query": "person drinking a cup of coffee.", "relevant_ids": ["vid:P8G8V"], "gt_modality": "video", "start": 3.8, "end": 11.4}
+{"qid": "q112", "query": "person opened up the door.", "relevant_ids": ["vid:VU996"], "gt_modality": "video", "start": 0.4, "end": 7.0}
+{"qid": "q113", "query": "the person turns off the closet light.", "relevant_ids": ["vid:VU996"], "gt_modality": "video", "start": 0.0, "end": 4.0}
+{"qid": "q114", "query": "a laughing person walks into their kitchen.", "relevant_ids": ["vid:RKJ0C"], "gt_modality": "video", "start": 0.0, "end": 14.4}
+{"qid": "q115", "query": "person goes back to close the door.", "relevant_ids": ["vid:E002I"], "gt_modality": "video", "start": 12.9, "end": 19.7}
+{"qid": "q116", "query": "person begins undressing.", "relevant_ids": ["vid:LFPWI"], "gt_modality": "video", "start": 4.0, "end": 18.4}
+{"qid": "q117", "query": "a person opens the door outside.", "relevant_ids": ["vid:4BEZX"], "gt_modality": "video", "start": 0.0, "end": 4.0}

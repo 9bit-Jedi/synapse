@@ -1,0 +1,19 @@
+.venv/
+.claude/
+CLAUDE.md
+__pycache__/
+*.log
+
+# downloaded or derived data: regenerate with scripts/
+data/models/
+data/M-BEIR-sample/
+data/eval/corpus/
+data/eval/emb/
+data/eval/lance/
+data/eval/*.parquet
+data/eval/images_meta.jsonl
+data/eval/pdfs_meta.jsonl
+data/eval/videos_meta.json*
+data/eval/pdf_errors.jsonl
+data/eval/queries_v0_verbatim.jsonl
+data/downloads/
