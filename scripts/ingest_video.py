@@ -1,16 +1,56 @@
-import json, hashlib, zipfile, av, pandas as pd, pathlib
-D = "data/eval/"; Z = "data/downloads/charades_small/"
-q = pd.read_csv(Z+"charades-sta-test-small.csv"); ids = list(dict.fromkeys(q.video))[:20]; q = q[q.video.isin(ids)]
-z = zipfile.ZipFile(Z+"videos_small.zip"); R = []
-for v in ids:
-    p = pathlib.Path(D+f"corpus/videos/{v}.mp4"); p.parent.mkdir(exist_ok=True); p.write_bytes(z.read(f"{v}.mp4"))
-    f = pathlib.Path(D+f"corpus/frames/{v}"); f.mkdir(parents=True, exist_ok=True); last = -1
-    for fr in av.open(str(p)).decode(video=0):
-        s = int(fr.time)
-        if s > last: fr.to_image().resize((224, 224)).save(f/f"{s:04d}.jpg"); R.append((hashlib.sha1(f"vid:{v}|{s*1000}".encode()).hexdigest(), f"vid:{v}", "video", None, float(s*1000))); last = s
-r = pd.read_parquet(D+"records.parquet"); r = r[r.modality != "video"]
-pd.concat([r, pd.DataFrame(R, columns=r.columns)]).to_parquet(D+"records.parquet")
-Q = [json.loads(l) for l in open(D+"queries.jsonl")]; Q = [x for x in Q if x["gt_modality"] != "video"]
-for x in q.itertuples(): Q.append(dict(qid=f"q{len(Q):03d}", query=x.query, relevant_ids=[f"vid:{x.video}"], gt_modality="video", start=x.start, end=x.end))
-open(D+"queries.jsonl", "w").write("".join(json.dumps(x)+"\n" for x in Q))
-print(len(ids), "videos", len(R), "frames", len(q), "queries")
+import json
+import hashlib
+import zipfile
+import pathlib
+import av
+import pandas as pd
+
+DATA_DIR = "data/eval/"
+CHARADES_DIR = "data/downloads/charades_small/"
+VIDEO_COUNT = 20
+FRAME_SIZE = (224, 224)
+
+moments = pd.read_csv(CHARADES_DIR + "charades-sta-test-small.csv")
+video_ids = list(dict.fromkeys(moments.video))[:VIDEO_COUNT]
+moments = moments[moments.video.isin(video_ids)]
+archive = zipfile.ZipFile(CHARADES_DIR + "videos_small.zip")
+
+video_rows = []
+for video_id in video_ids:
+    video_path = pathlib.Path(DATA_DIR + f"corpus/videos/{video_id}.mp4")
+    video_path.parent.mkdir(exist_ok=True)
+    video_path.write_bytes(archive.read(f"{video_id}.mp4"))
+
+    frames_dir = pathlib.Path(DATA_DIR + f"corpus/frames/{video_id}")
+    frames_dir.mkdir(parents=True, exist_ok=True)
+
+    # keep one frame per second, squashed to a square
+    last_second = -1
+    for frame in av.open(str(video_path)).decode(video=0):
+        second = int(frame.time)
+        if second <= last_second:
+            continue
+        frame.to_image().resize(FRAME_SIZE).save(frames_dir / f"{second:04d}.jpg")
+        record_id = hashlib.sha1(f"vid:{video_id}|{second * 1000}".encode()).hexdigest()
+        video_rows.append((record_id, f"vid:{video_id}", "video", None, float(second * 1000)))
+        last_second = second
+
+records = pd.read_parquet(DATA_DIR + "records.parquet")
+records = records[records.modality != "video"]
+all_records = pd.concat([records, pd.DataFrame(video_rows, columns=records.columns)])
+all_records.to_parquet(DATA_DIR + "records.parquet")
+
+queries = [json.loads(line) for line in open(DATA_DIR + "queries.jsonl")]
+queries = [query for query in queries if query["gt_modality"] != "video"]
+for moment in moments.itertuples():
+    queries.append(dict(
+        qid=f"q{len(queries):03d}",
+        query=moment.query,
+        relevant_ids=[f"vid:{moment.video}"],
+        gt_modality="video",
+        start=moment.start,
+        end=moment.end,
+    ))
+open(DATA_DIR + "queries.jsonl", "w").write("".join(json.dumps(query) + "\n" for query in queries))
+
+print(len(video_ids), "videos", len(video_rows), "frames", len(moments), "queries")
