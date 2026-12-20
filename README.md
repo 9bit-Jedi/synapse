@@ -6,7 +6,8 @@ Multimodal retrieval eval: PDFs, images and video in one CLIP vector space. Ques
 synapse/
 ├── CLAUDE.md, plan.md          rules (CLAUDE.md not in git) and plan
 ├── scripts/
-│   ├── fetch_images.py, fetch_pdfs.py, get_weights.sh      download corpus and weights
+│   ├── fetch/fetch_images.py, fetch/fetch_pdfs.py          download corpus
+│   ├── get_weights.sh                                      download weights
 │   ├── make_queries.py, fix_queries.py                     build queries
 │   ├── ingest.py, ingest_video.py                          corpus -> records.parquet
 │   ├── embed.py                                            OpenCLIP ViT-B/32 -> emb/*.npz (resumable)
