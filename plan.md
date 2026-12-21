@@ -1,6 +1,6 @@
 # Synapse plan
 
-Last updated: Dec 19, 2026
+Last updated: Dec 21, 2026
 
 ## Goal
 Text-to-any retrieval over PDFs, images and video in one shared vector space. The core research question: does the modality gap (text results outranking image and video results) hurt retrieval on our data, and can cheap calibration fix it?
@@ -27,13 +27,15 @@ Exit: table of baseline vs each fix on all metrics.
 
 Out of scope for v1: SQS, Hudi, Postgres, ANN indexes, fine-tuning, rerankers, ColPali.
 
-## v2 (rented GPU, hours)
-- Unified MLLM embedder (GME-2B or VLM2Vec-V2) in a new table; compare against v1 on the same eval set.
-- PDF pages as images (ColQwen2/ColPali) in a separate multi-vector table, merged by RRF. Removes the error-table path for scans.
-- Cross-encoder reranker on top-50; measure gain and latency.
-- Video windows of 4–8 frames.
-- VLM-generated synthetic queries to grow the eval set.
-- Compute: Colab or Kaggle T4 first, then hourly rented 24 GB GPU. Embed on GPU, search on laptop.
+## v2 (laptop, CPU only) — starting
+No GPU here (12 cores, 14 GB RAM), and nothing leaves the laptop, so v2 runs on CPU with local weights. Rented GPU dropped.
+Rules: v1 stays untouched and is the baseline. Each model gets its own table (`items_<model>`) and its own embedding cache folder; v1 table, cache and `results.md` are never overwritten. v2 code lives in `scripts/v2/`, results in `data/eval/results_v2.md`, same 118 queries and metrics as v1.
+Order (cheapest first):
+1. Reranker on the v1 top-50. No new table. Pilot on a query subset to time it before a full run.
+2. Unified embedder (GME-2B or VLM2Vec-V2) in a new table. Check CPU speed on 50 items before the full 7,877.
+3. Video windows of 4–8 frames (`start_ms`, `end_ms`). Re-score tIoU.
+4. VLM-generated synthetic queries (hand-check a sample).
+5. ColPali/ColQwen2 pages: last; PDF recall is already 0.97–1.0.
 
 ## v3 (domain adaptation)
 - LoRA contrastive fine-tune, mixed-modality negatives, mined hard negatives.
@@ -65,3 +67,7 @@ Out of scope for v1: SQS, Hudi, Postgres, ANN indexes, fine-tuning, rerankers, C
 - Dec 19, 2026: Videos: Wikimedia blocked (HTTP 429), switched to Charades-STA small test set (`jwnt4/charades-sta-test`, 20 videos, 592 frames at 1 fps, 224×224, 27 queries with start/end labels; research-use dataset, local only). Frames embedded; LanceDB table now 7,877 rows (500 image, 6,785 pdf, 592 video).
 - Dec 19, 2026: Step 7 run (`scripts/eval.py`, `data/eval/results.md`). Baseline: video Recall@10 0.000, 270 of 270 top-10 slots non-video. Best variant z-score: video Recall@10 0.444, NDCG@10 0.252, intrusion 0.604. Dedupe keeps 304 of 592 frames; effect on retrieval ≈ none, on tIoU mixed (window rule within 0.02 of max: share ≥0.5 0.037 → 0.074; within 0.05: 0.296 → 0.222). The window threshold is an arbitrary assumption. Weak video numbers likely from fine-grained Charades actions, frames squashed to square (no aspect-preserving crop), and only 27 queries. Self-check: oracle scores give tIoU > 0.8; baseline video result recomputed independently via LanceDB (matches).
 - Dec 19, 2026, ~2:45 PM IST: Results review. Baseline gap confirmed: mean cosine of text queries to images 0.088 vs to pdf chunks 0.383; median correct image 0.302 < 10th-best pdf chunk 0.445. z-score is the best fix; refit on held-out 2-fold queries: image NDCG@10 0.832 (same), pdf 0.949 → 0.920, image+pdf 0.669 → 0.632, so report held-out numbers. Recall@10 for multi-label queries must divide by min(|relevant|, 10). PDF task too easy (92% rank 1 among 120 docs). Video near chance: 20 similar indoor Charades videos, generic action queries with one label, single frames cannot see actions. Next: fix eval (held-out calibration set, bootstrap CIs, harder pdf, video labels), then stronger CPU model, then temporal pooling.
+- Dec 20, 2026: v1 pushed (`2ac79f6`). v2 scoped to local CPU (rented GPU dropped); layout and order in the v2 section. Weights for the reranker and embedder not yet approved or downloaded.
+- Dec 21, 2026: v1 rerun on a 10x corpus (overwrites the v1 table, cache and `results.md`; the first run is archived in `data/eval/results_v1_small.md` and git history `2ac79f6`). Corpus: 1,000 COCO images, 999 Wikipedia PDFs (Wikipedia vital-articles level 3 plus the old 120; 56,387 chunks), 1,000 Charades-STA test videos (29,832 frames, range-fetched from the public zip, research use, local only). LanceDB table 87,219 rows. Queries rebuilt: 200 image (first COCO caption), 200 pdf (sentence from page 4+, not embedded, shares a word with the title), 13 cross-modal, 300 video (one Charades-STA sentence per video). Eval fixes: z-score stats from the other query fold, 95% bootstrap intervals, Recall@10 divides by min(relevant, 10). `fix_queries.py` removed.
+- Dec 21, 2026: Results (Recall@10, 713 queries). baseline: image 0.105, pdf 0.860, video 0.000. z-score: image 0.950, pdf 0.840, video 0.047, image+pdf 0.544. The gap holds at scale; z-score still fixes images. Video collapses (0.444 at 20 videos to 0.047 at 1,000): generic action queries, many near-identical videos, single frames. Dedupe keeps 14,135 of 29,832 frames; video Recall@10 0.047 to 0.037 (intervals overlap), tIoU within 0.02 of max 0.154 to 0.215. RRF intrusion (0.6/0.7/0.7) is fixed by construction (top-10 per modality), so it is not a finding.
+

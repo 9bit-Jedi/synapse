@@ -1,118 +1,713 @@
-{"qid": "q000", "query": "A man is standing at an open refrigerator door.", "relevant_ids": ["img:COCO_val2014_000000139921.jpg"], "gt_modality": "image"}
-{"qid": "q001", "query": "A busy street on the side of the hill", "relevant_ids": ["img:COCO_val2014_000000335521.jpg"], "gt_modality": "image"}
-{"qid": "q002", "query": "a crowd of people on a beach by the ocean", "relevant_ids": ["img:COCO_val2014_000000156704.jpg"], "gt_modality": "image"}
-{"qid": "q003", "query": "There is a bright yellow parking meter on a red sidewalk", "relevant_ids": ["img:COCO_val2014_000000475484.jpg"], "gt_modality": "image"}
-{"qid": "q004", "query": "A herd of elephants at the watering hole.", "relevant_ids": ["img:COCO_val2014_000000337497.jpg"], "gt_modality": "image"}
-{"qid": "q005", "query": "a woman with short hair eating a banana", "relevant_ids": ["img:COCO_val2014_000000138644.jpg"], "gt_modality": "image"}
-{"qid": "q006", "query": "A white toilet sitting inside of a bathroom.", "relevant_ids": ["img:COCO_val2014_000000540619.jpg"], "gt_modality": "image"}
-{"qid": "q007", "query": "a person standing next to a parked motorcycle on a field", "relevant_ids": ["img:COCO_val2014_000000224322.jpg"], "gt_modality": "image"}
-{"qid": "q008", "query": "A person doing skateboard ticks at a skate park", "relevant_ids": ["img:COCO_val2014_000000377635.jpg"], "gt_modality": "image"}
-{"qid": "q009", "query": "Two giraffes in a room with people looking at them.", "relevant_ids": ["img:COCO_val2014_000000000136.jpg"], "gt_modality": "image"}
-{"qid": "q010", "query": "Two sheep inside the confines of the stone gate.", "relevant_ids": ["img:COCO_val2014_000000512879.jpg"], "gt_modality": "image"}
-{"qid": "q011", "query": "A desk with a chair, laptop and printer.", "relevant_ids": ["img:COCO_val2014_000000392961.jpg"], "gt_modality": "image"}
-{"qid": "q012", "query": "A night time image of a very wide and crowded city street.", "relevant_ids": ["img:COCO_val2014_000000194598.jpg"], "gt_modality": "image"}
-{"qid": "q013", "query": "A kite that looks like an airplane is lying on grass.", "relevant_ids": ["img:COCO_val2014_000000511363.jpg"], "gt_modality": "image"}
-{"qid": "q014", "query": "A blue and white bus parked in front of a motorcycle.", "relevant_ids": ["img:COCO_val2014_000000020979.jpg"], "gt_modality": "image"}
-{"qid": "q015", "query": "A model of a red cow wearing a pink top hat outside of a building.", "relevant_ids": ["img:COCO_val2014_000000270165.jpg"], "gt_modality": "image"}
-{"qid": "q016", "query": "A view of a keyboard from up close and on the side.", "relevant_ids": ["img:COCO_val2014_000000497187.jpg"], "gt_modality": "image"}
-{"qid": "q017", "query": "A bed with blankets, and pillows on it.", "relevant_ids": ["img:COCO_val2014_000000152398.jpg"], "gt_modality": "image"}
-{"qid": "q018", "query": "Several people are waiting outside an airport with their luggage.", "relevant_ids": ["img:COCO_val2014_000000526353.jpg"], "gt_modality": "image"}
-{"qid": "q019", "query": "An airplane on a large field stand on the ground.", "relevant_ids": ["img:COCO_val2014_000000359278.jpg"], "gt_modality": "image"}
-{"qid": "q020", "query": "some black and white sheep a fence dirt and grass", "relevant_ids": ["img:COCO_val2014_000000071281.jpg"], "gt_modality": "image"}
-{"qid": "q021", "query": "A very tall pink and white clock tower.", "relevant_ids": ["img:COCO_val2014_000000304396.jpg"], "gt_modality": "image"}
-{"qid": "q022", "query": "A brown and black cat laying on laptop next to a chair.", "relevant_ids": ["img:COCO_val2014_000000078420.jpg"], "gt_modality": "image"}
-{"qid": "q023", "query": "A television sits in an empty studio apartment.", "relevant_ids": ["img:COCO_val2014_000000568281.jpg"], "gt_modality": "image"}
-{"qid": "q024", "query": "The child smiles while posing in a baseball uniform.", "relevant_ids": ["img:COCO_val2014_000000348263.jpg"], "gt_modality": "image"}
-{"qid": "q025", "query": "Adults and children engage in winter sports on a snowy day.", "relevant_ids": ["img:COCO_val2014_000000245227.jpg"], "gt_modality": "image"}
-{"qid": "q026", "query": "Several people standing in a green field together while flying kites.", "relevant_ids": ["img:COCO_val2014_000000305317.jpg"], "gt_modality": "image"}
-{"qid": "q027", "query": "A large jetliner sitting on top of an airport tarmac.", "relevant_ids": ["img:COCO_val2014_000000255096.jpg"], "gt_modality": "image"}
-{"qid": "q028", "query": "a photo of a train on a bridge above a river", "relevant_ids": ["img:COCO_val2014_000000514722.jpg"], "gt_modality": "image"}
-{"qid": "q029", "query": "A group of people descending a snow covered hill.", "relevant_ids": ["img:COCO_val2014_000000094405.jpg"], "gt_modality": "image"}
-{"qid": "q030", "query": "A plate that has a sandwich on it.", "relevant_ids": ["img:COCO_val2014_000000401027.jpg"], "gt_modality": "image"}
-{"qid": "q031", "query": "The elderly man is roasting hotdogs on a grill.", "relevant_ids": ["img:COCO_val2014_000000112568.jpg"], "gt_modality": "image"}
-{"qid": "q032", "query": "a black and white baseball player card the player has a bat", "relevant_ids": ["img:COCO_val2014_000000314729.jpg"], "gt_modality": "image"}
-{"qid": "q033", "query": "Several people with bicycles on a sidewalk outside a restaurant.", "relevant_ids": ["img:COCO_val2014_000000139969.jpg"], "gt_modality": "image"}
-{"qid": "q034", "query": "A sign and clock on the side of a street.", "relevant_ids": ["img:COCO_val2014_000000167668.jpg"], "gt_modality": "image"}
-{"qid": "q035", "query": "A commuter train at a stop in a major city.", "relevant_ids": ["img:COCO_val2014_000000085328.jpg"], "gt_modality": "image"}
-{"qid": "q036", "query": "Group of teddy bears with holiday clothes on a red carpet.", "relevant_ids": ["img:COCO_val2014_000000418578.jpg"], "gt_modality": "image"}
-{"qid": "q037", "query": "A walk in shower next to a white sink.", "relevant_ids": ["img:COCO_val2014_000000095300.jpg"], "gt_modality": "image"}
-{"qid": "q038", "query": "a  doll sitting on top of an open suitcase", "relevant_ids": ["img:COCO_val2014_000000180296.jpg"], "gt_modality": "image"}
-{"qid": "q039", "query": "a group of cars parked on a street nest to street signs", "relevant_ids": ["img:COCO_val2014_000000092212.jpg"], "gt_modality": "image"}
-{"qid": "q040", "query": "Is there evidence of interbreeding between blue whale ancestors and other whale species?", "relevant_ids": ["pdf:Blue_whale"], "gt_modality": "pdf"}
-{"qid": "q041", "query": "How is the wavelength of light related to its frequency?", "relevant_ids": ["pdf:Light"], "gt_modality": "pdf"}
-{"qid": "q042", "query": "Why isn't the number one counted as a prime number?", "relevant_ids": ["pdf:Prime_number"], "gt_modality": "pdf"}
-{"qid": "q043", "query": "Once industrialisation began in Britain, other enabling factors included: the eagerness of British entrepreneurs to export industrial expertise and willingness of others to import the process.", "relevant_ids": ["pdf:Industrial_Revolution"], "gt_modality": "pdf"}
-{"qid": "q044", "query": "What makes laser light different from ordinary light bulbs?", "relevant_ids": ["pdf:Laser"], "gt_modality": "pdf"}
-{"qid": "q045", "query": "What are the small spots on a potato skin and what do they do?", "relevant_ids": ["pdf:Potato"], "gt_modality": "pdf"}
-{"qid": "q046", "query": "What celebration took place when the Statue of Liberty was finished?", "relevant_ids": ["pdf:Statue_of_Liberty"], "gt_modality": "pdf"}
-{"qid": "q047", "query": "Archeologist Betty Meggers was a prominent proponent of this idea, as described in her book Amazonia: Man and Culture in a Counterfeit Paradise.", "relevant_ids": ["pdf:Amazon_rainforest"], "gt_modality": "pdf"}
-{"qid": "q048", "query": "The Great Recession and the onset of Chinese manufacturing caused prices to resume their decline.", "relevant_ids": ["pdf:Solar_panel"], "gt_modality": "pdf"}
-{"qid": "q049", "query": "How do researchers measure brain activity and breathing while people sleep in a lab?", "relevant_ids": ["pdf:Sleep"], "gt_modality": "pdf"}
-{"qid": "q050", "query": "The nodes 1\u20134, and computers: SDS Sigma 7 at UCLA, SDS 940 at Stanford Research Institute (SRI), IBM 360/75 at UCSB and the PDP-10 at University of Utah are depicted.", "relevant_ids": ["pdf:Internet"], "gt_modality": "pdf"}
-{"qid": "q051", "query": "In his honor, the Nikola Tesla Memorial Center museum was established on the site.", "relevant_ids": ["pdf:Nikola_Tesla"], "gt_modality": "pdf"}
-{"qid": "q052", "query": "Which holiday in India marks Gandhi's birth, and what is it called internationally?", "relevant_ids": ["pdf:Mahatma_Gandhi"], "gt_modality": "pdf"}
-{"qid": "q053", "query": "Jupiter-like exoplanets have also been found in other planetary systems.", "relevant_ids": ["pdf:Jupiter"], "gt_modality": "pdf"}
-{"qid": "q054", "query": "How can visitors get up to the upper levels of the Eiffel Tower?", "relevant_ids": ["pdf:Eiffel_Tower"], "gt_modality": "pdf"}
-{"qid": "q055", "query": "Where does the word coffee come from?", "relevant_ids": ["pdf:Coffee"], "gt_modality": "pdf"}
-{"qid": "q056", "query": "How does the way a microscope lights its sample improve contrast and resolution?", "relevant_ids": ["pdf:Microscope"], "gt_modality": "pdf"}
-{"qid": "q057", "query": "Few fossil deposits are known from South Asia, the suspected region of honey bee origin, and fewer still have been thoroughly studied.", "relevant_ids": ["pdf:Honey_bee"], "gt_modality": "pdf"}
-{"qid": "q058", "query": "The standards of the juries represented the values of the Acad\u00e9mie, represented by the works of such artists as Jean-L\u00e9on G\u00e9r\u00f4me and Alexandre Cabanel.", "relevant_ids": ["pdf:Impressionism"], "gt_modality": "pdf"}
-{"qid": "q059", "query": "Which compartment lies between the outer and inner membranes of a mitochondrion?", "relevant_ids": ["pdf:Mitochondrion"], "gt_modality": "pdf"}
-{"qid": "q060", "query": "Why is the giant panda's Chinese name similar to the red panda's name?", "relevant_ids": ["pdf:Giant_panda"], "gt_modality": "pdf"}
-{"qid": "q061", "query": "These included the vielle (also known as the fidel or viuola) and the lira da braccio.", "relevant_ids": ["pdf:Violin"], "gt_modality": "pdf"}
-{"qid": "q062", "query": "How does the body defend itself against infection?", "relevant_ids": ["pdf:Immune_system"], "gt_modality": "pdf"}
-{"qid": "q063", "query": "Did the Maya perform human sacrifice as part of their religion?", "relevant_ids": ["pdf:Maya_civilization"], "gt_modality": "pdf"}
-{"qid": "q064", "query": "Despite the popular imagination, Silk Road was never a singular east-west trade route that linked China to the Mediterranean, nor was there unrestricted trade before the Mongol Empire.", "relevant_ids": ["pdf:Silk_Road"], "gt_modality": "pdf"}
-{"qid": "q065", "query": "Turing's mother, Julius's wife, was Ethel Sara Turing (n\u00e9e Stoney), daughter of Edward Waller Stoney, chief engineer of the Madras Railways.", "relevant_ids": ["pdf:Alan_Turing"], "gt_modality": "pdf"}
-{"qid": "q066", "query": "How do plants split water to make oxygen during photosynthesis?", "relevant_ids": ["pdf:Photosynthesis"], "gt_modality": "pdf"}
-{"qid": "q067", "query": "What are some visible effects of global warming on coral and wildfires?", "relevant_ids": ["pdf:Climate_change"], "gt_modality": "pdf"}
-{"qid": "q068", "query": "The majority of nectar collected is not used to directly nourish the insects but is instead destined for regurgitation, enzymatic digestion, and finally long-term storage as honey.", "relevant_ids": ["pdf:Honey"], "gt_modality": "pdf"}
-{"qid": "q069", "query": "In the tropics, surface temperatures can rise to over 30 \u00b0C (86 \u00b0F).", "relevant_ids": ["pdf:Ocean"], "gt_modality": "pdf"}
-{"qid": "q070", "query": "Why is the Hubble telescope considered important for science and public interest?", "relevant_ids": ["pdf:Hubble_Space_Telescope"], "gt_modality": "pdf"}
-{"qid": "q071", "query": "What technologies are still used instead of transistors at very high frequencies or voltages?", "relevant_ids": ["pdf:Transistor"], "gt_modality": "pdf"}
-{"qid": "q072", "query": "How big can an octopus get in weight and arm span?", "relevant_ids": ["pdf:Octopus"], "gt_modality": "pdf"}
-{"qid": "q073", "query": "What region of the Milky Way contains the Solar System?", "relevant_ids": ["pdf:Solar_System"], "gt_modality": "pdf"}
-{"qid": "q074", "query": "Some of his smaller inventions, however, entered the world of manufacturing unheralded, such as an automated bobbin winder and a machine for testing the tensile strength of wire.", "relevant_ids": ["pdf:Leonardo_da_Vinci"], "gt_modality": "pdf"}
-{"qid": "q075", "query": "Where does the word lunar come from?", "relevant_ids": ["pdf:Moon"], "gt_modality": "pdf"}
-{"qid": "q076", "query": "What links the space station's solar panels and radiators to its pressurized modules?", "relevant_ids": ["pdf:International_Space_Station"], "gt_modality": "pdf"}
-{"qid": "q077", "query": "Why can the word aurora be used as an uncountable noun?", "relevant_ids": ["pdf:Aurora"], "gt_modality": "pdf"}
-{"qid": "q078", "query": "a pizza", "relevant_ids": ["pdf:Pizza", "img:COCO_val2014_000000273469.jpg", "img:COCO_val2014_000000448897.jpg", "img:COCO_val2014_000000035146.jpg", "img:COCO_val2014_000000431398.jpg", "img:COCO_val2014_000000171483.jpg", "img:COCO_val2014_000000156687.jpg", "img:COCO_val2014_000000561699.jpg", "img:COCO_val2014_000000171199.jpg", "img:COCO_val2014_000000057283.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q079", "query": "riding a bicycle", "relevant_ids": ["pdf:Bicycle", "img:COCO_val2014_000000297372.jpg", "img:COCO_val2014_000000312341.jpg", "img:COCO_val2014_000000175831.jpg", "img:COCO_val2014_000000084540.jpg", "img:COCO_val2014_000000244455.jpg", "img:COCO_val2014_000000159233.jpg", "img:COCO_val2014_000000011340.jpg", "img:COCO_val2014_000000453481.jpg", "img:COCO_val2014_000000092081.jpg", "img:COCO_val2014_000000142537.jpg", "img:COCO_val2014_000000308358.jpg", "img:COCO_val2014_000000146701.jpg", "img:COCO_val2014_000000207853.jpg", "img:COCO_val2014_000000361472.jpg", "img:COCO_val2014_000000142774.jpg", "img:COCO_val2014_000000139969.jpg", "img:COCO_val2014_000000310103.jpg", "img:COCO_val2014_000000540636.jpg", "img:COCO_val2014_000000565374.jpg", "img:COCO_val2014_000000284954.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q080", "query": "a train on railway tracks", "relevant_ids": ["pdf:Railway", "img:COCO_val2014_000000491106.jpg", "img:COCO_val2014_000000221213.jpg", "img:COCO_val2014_000000567315.jpg", "img:COCO_val2014_000000321725.jpg", "img:COCO_val2014_000000458790.jpg", "img:COCO_val2014_000000576412.jpg", "img:COCO_val2014_000000426268.jpg", "img:COCO_val2014_000000526353.jpg", "img:COCO_val2014_000000281660.jpg", "img:COCO_val2014_000000405355.jpg", "img:COCO_val2014_000000514722.jpg", "img:COCO_val2014_000000381658.jpg", "img:COCO_val2014_000000241297.jpg", "img:COCO_val2014_000000146836.jpg", "img:COCO_val2014_000000486694.jpg", "img:COCO_val2014_000000085328.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q081", "query": "an airplane", "relevant_ids": ["pdf:Airplane", "img:COCO_val2014_000000501502.jpg", "img:COCO_val2014_000000567053.jpg", "img:COCO_val2014_000000309836.jpg", "img:COCO_val2014_000000421471.jpg", "img:COCO_val2014_000000494179.jpg", "img:COCO_val2014_000000293011.jpg", "img:COCO_val2014_000000574785.jpg", "img:COCO_val2014_000000497878.jpg", "img:COCO_val2014_000000255096.jpg", "img:COCO_val2014_000000389655.jpg", "img:COCO_val2014_000000316365.jpg", "img:COCO_val2014_000000551650.jpg", "img:COCO_val2014_000000469174.jpg", "img:COCO_val2014_000000511363.jpg", "img:COCO_val2014_000000359278.jpg", "img:COCO_val2014_000000018975.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q082", "query": "playing football", "relevant_ids": ["pdf:Football", "img:COCO_val2014_000000367673.jpg", "img:COCO_val2014_000000144694.jpg", "img:COCO_val2014_000000126098.jpg", "img:COCO_val2014_000000122413.jpg", "img:COCO_val2014_000000451014.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q083", "query": "a cup of coffee", "relevant_ids": ["pdf:Coffee", "img:COCO_val2014_000000389429.jpg", "img:COCO_val2014_000000206922.jpg", "img:COCO_val2014_000000383549.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q084", "query": "a cup of tea", "relevant_ids": ["pdf:Tea", "img:COCO_val2014_000000108431.jpg", "img:COCO_val2014_000000459449.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q085", "query": "taking photographs with a camera", "relevant_ids": ["pdf:Photography", "img:COCO_val2014_000000285451.jpg", "img:COCO_val2014_000000132389.jpg", "img:COCO_val2014_000000312341.jpg", "img:COCO_val2014_000000117527.jpg", "img:COCO_val2014_000000197756.jpg", "img:COCO_val2014_000000065088.jpg", "img:COCO_val2014_000000512879.jpg", "img:COCO_val2014_000000418944.jpg", "img:COCO_val2014_000000398076.jpg", "img:COCO_val2014_000000189855.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q086", "query": "tomatoes", "relevant_ids": ["pdf:Tomato", "img:COCO_val2014_000000448897.jpg", "img:COCO_val2014_000000440023.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q087", "query": "chocolate", "relevant_ids": ["pdf:Chocolate", "img:COCO_val2014_000000314965.jpg", "img:COCO_val2014_000000008196.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q088", "query": "the ocean", "relevant_ids": ["pdf:Ocean", "img:COCO_val2014_000000374848.jpg", "img:COCO_val2014_000000283659.jpg", "img:COCO_val2014_000000546298.jpg", "img:COCO_val2014_000000463785.jpg", "img:COCO_val2014_000000077184.jpg", "img:COCO_val2014_000000577033.jpg", "img:COCO_val2014_000000553306.jpg", "img:COCO_val2014_000000019962.jpg", "img:COCO_val2014_000000181462.jpg", "img:COCO_val2014_000000378116.jpg", "img:COCO_val2014_000000001987.jpg", "img:COCO_val2014_000000145542.jpg", "img:COCO_val2014_000000037038.jpg", "img:COCO_val2014_000000274066.jpg", "img:COCO_val2014_000000156704.jpg", "img:COCO_val2014_000000058800.jpg", "img:COCO_val2014_000000499198.jpg", "img:COCO_val2014_000000193474.jpg", "img:COCO_val2014_000000360661.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q089", "query": "a river", "relevant_ids": ["pdf:River", "img:COCO_val2014_000000336340.jpg", "img:COCO_val2014_000000577033.jpg", "img:COCO_val2014_000000235192.jpg", "img:COCO_val2014_000000516750.jpg", "img:COCO_val2014_000000117432.jpg", "img:COCO_val2014_000000489025.jpg", "img:COCO_val2014_000000424940.jpg", "img:COCO_val2014_000000514722.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q090", "query": "playing a guitar", "relevant_ids": ["pdf:Guitar", "img:COCO_val2014_000000400916.jpg", "img:COCO_val2014_000000207634.jpg"], "gt_modality": "image,pdf"}
-{"qid": "q091", "query": "a person washes a window.", "relevant_ids": ["vid:WM2J7"], "gt_modality": "video", "start": 0.0, "end": 9.0}
-{"qid": "q092", "query": "person closing the door behind them.", "relevant_ids": ["vid:FAO7J"], "gt_modality": "video", "start": 37.3, "end": 43.6}
-{"qid": "q093", "query": "the person opens the refrigerator.", "relevant_ids": ["vid:KCRQU"], "gt_modality": "video", "start": 17.2, "end": 24.3}
-{"qid": "q094", "query": "person laughs at the television.", "relevant_ids": ["vid:SW5TC"], "gt_modality": "video", "start": 13.1, "end": 18.9}
-{"qid": "q095", "query": "the person sits down in a chair.", "relevant_ids": ["vid:4BEZX"], "gt_modality": "video", "start": 39.6, "end": 44.0}
-{"qid": "q096", "query": "person puts some blankets away inside.", "relevant_ids": ["vid:VU996"], "gt_modality": "video", "start": 17.2, "end": 24.3}
-{"qid": "q097", "query": "person drinks water from a cup.", "relevant_ids": ["vid:JVLAZ"], "gt_modality": "video", "start": 19.4, "end": 29.5}
-{"qid": "q098", "query": "the person turns on a light.", "relevant_ids": ["vid:NBKCK"], "gt_modality": "video", "start": 0.0, "end": 3.2}
-{"qid": "q099", "query": "person holding a camera in the bathroom.", "relevant_ids": ["vid:F66WG"], "gt_modality": "video", "start": 9.0, "end": 19.0}
-{"qid": "q100", "query": "person opening a box.", "relevant_ids": ["vid:SVIXG"], "gt_modality": "video", "start": 1.4, "end": 13.1}
-{"qid": "q101", "query": "a person puts a blanket on a chair.", "relevant_ids": ["vid:CG83G"], "gt_modality": "video", "start": 16.5, "end": 22.6}
-{"qid": "q102", "query": "a person is tidying a blanket.", "relevant_ids": ["vid:A3XXB"], "gt_modality": "video", "start": 0.0, "end": 5.6}
-{"qid": "q103", "query": "person they casually drink a cup of coffee.", "relevant_ids": ["vid:P8G8V"], "gt_modality": "video", "start": 3.8, "end": 11.4}
-{"qid": "q104", "query": "person eating a sandwich.", "relevant_ids": ["vid:K8OB6"], "gt_modality": "video", "start": 19.7, "end": 33.0}
-{"qid": "q105", "query": "the person drinks from a glass.", "relevant_ids": ["vid:874F1"], "gt_modality": "video", "start": 0.0, "end": 3.6}
-{"qid": "q106", "query": "person snuggling up to a pillow.", "relevant_ids": ["vid:E002I"], "gt_modality": "video", "start": 4.1, "end": 13.4}
-{"qid": "q107", "query": "a person is opening a door.", "relevant_ids": ["vid:LFPWI"], "gt_modality": "video", "start": 0.0, "end": 7.2}
-{"qid": "q108", "query": "person begin smiling.", "relevant_ids": ["vid:BFH78"], "gt_modality": "video", "start": 23.8, "end": 30.7}
-{"qid": "q109", "query": "person sits at the table eating food.", "relevant_ids": ["vid:RKJ0C"], "gt_modality": "video", "start": 8.4, "end": 14.4}
-{"qid": "q110", "query": "person running away.", "relevant_ids": ["vid:PAW5E"], "gt_modality": "video", "start": 10.5, "end": 15.1}
-{"qid": "q111", "query": "person drinking a cup of coffee.", "relevant_ids": ["vid:P8G8V"], "gt_modality": "video", "start": 3.8, "end": 11.4}
-{"qid": "q112", "query": "person opened up the door.", "relevant_ids": ["vid:VU996"], "gt_modality": "video", "start": 0.4, "end": 7.0}
-{"qid": "q113", "query": "the person turns off the closet light.", "relevant_ids": ["vid:VU996"], "gt_modality": "video", "start": 0.0, "end": 4.0}
-{"qid": "q114", "query": "a laughing person walks into their kitchen.", "relevant_ids": ["vid:RKJ0C"], "gt_modality": "video", "start": 0.0, "end": 14.4}
-{"qid": "q115", "query": "person goes back to close the door.", "relevant_ids": ["vid:E002I"], "gt_modality": "video", "start": 12.9, "end": 19.7}
-{"qid": "q116", "query": "person begins undressing.", "relevant_ids": ["vid:LFPWI"], "gt_modality": "video", "start": 4.0, "end": 18.4}
-{"qid": "q117", "query": "a person opens the door outside.", "relevant_ids": ["vid:4BEZX"], "gt_modality": "video", "start": 0.0, "end": 4.0}
+{"qid": "q000", "query": "An overhead view shows many busses parked in a lot.", "relevant_ids": ["img:COCO_val2014_000000404931.jpg"], "gt_modality": "image"}
+{"qid": "q001", "query": "A person sitting on a sled at the top of a hill.", "relevant_ids": ["img:COCO_val2014_000000025467.jpg"], "gt_modality": "image"}
+{"qid": "q002", "query": "An old fire truck with an old sign in the back of the truck bed.", "relevant_ids": ["img:COCO_val2014_000000132210.jpg"], "gt_modality": "image"}
+{"qid": "q003", "query": "A couple of people skateboarding in a graffiti filled area.", "relevant_ids": ["img:COCO_val2014_000000176799.jpg"], "gt_modality": "image"}
+{"qid": "q004", "query": "A young woman taking a selfie in front of a bathroom mirror.", "relevant_ids": ["img:COCO_val2014_000000032510.jpg"], "gt_modality": "image"}
+{"qid": "q005", "query": "there is a black motorcycle parked outside in the dirt", "relevant_ids": ["img:COCO_val2014_000000087998.jpg"], "gt_modality": "image"}
+{"qid": "q006", "query": "An individual with a red tie sitting next to a dog.", "relevant_ids": ["img:COCO_val2014_000000200572.jpg"], "gt_modality": "image"}
+{"qid": "q007", "query": "A large black bird perched on top of a tree in a  forest.", "relevant_ids": ["img:COCO_val2014_000000361341.jpg"], "gt_modality": "image"}
+{"qid": "q008", "query": "A woman is feeding a giraffe in a sandy plain.", "relevant_ids": ["img:COCO_val2014_000000517318.jpg"], "gt_modality": "image"}
+{"qid": "q009", "query": "Person with a red and blue umbrella by a small pond.", "relevant_ids": ["img:COCO_val2014_000000050956.jpg"], "gt_modality": "image"}
+{"qid": "q010", "query": "Several people with bicycles on a sidewalk outside a restaurant.", "relevant_ids": ["img:COCO_val2014_000000139969.jpg"], "gt_modality": "image"}
+{"qid": "q011", "query": "Two boaters are white water rafting through rough currents.", "relevant_ids": ["img:COCO_val2014_000000389123.jpg"], "gt_modality": "image"}
+{"qid": "q012", "query": "Two men wearing ties holding glasses filled with beverages.", "relevant_ids": ["img:COCO_val2014_000000076161.jpg"], "gt_modality": "image"}
+{"qid": "q013", "query": "A black and white cat sniffs a laptop computer.", "relevant_ids": ["img:COCO_val2014_000000052290.jpg"], "gt_modality": "image"}
+{"qid": "q014", "query": "four people sitting at a table eating and laughing", "relevant_ids": ["img:COCO_val2014_000000353435.jpg"], "gt_modality": "image"}
+{"qid": "q015", "query": "A living room with a large picture window features a flat screen television set, red dog bed, chair, coffee table and couch.", "relevant_ids": ["img:COCO_val2014_000000383549.jpg"], "gt_modality": "image"}
+{"qid": "q016", "query": "A young boy sitting on the ground next to another boy.", "relevant_ids": ["img:COCO_val2014_000000061106.jpg"], "gt_modality": "image"}
+{"qid": "q017", "query": "A dog sits on the beach between two large boats.", "relevant_ids": ["img:COCO_val2014_000000561979.jpg"], "gt_modality": "image"}
+{"qid": "q018", "query": "The view of a kitchen refrigerator and checkered tile.", "relevant_ids": ["img:COCO_val2014_000000235751.jpg"], "gt_modality": "image"}
+{"qid": "q019", "query": "a close up of a street sign with a moon in the background", "relevant_ids": ["img:COCO_val2014_000000412015.jpg"], "gt_modality": "image"}
+{"qid": "q020", "query": "a small bed room with a lamp and luggage.", "relevant_ids": ["img:COCO_val2014_000000560368.jpg"], "gt_modality": "image"}
+{"qid": "q021", "query": "A river with lots of trees on the river banks and a bridge in the middle of the river.", "relevant_ids": ["img:COCO_val2014_000000018771.jpg"], "gt_modality": "image"}
+{"qid": "q022", "query": "A man herding a large flock of sheep down a street.", "relevant_ids": ["img:COCO_val2014_000000367610.jpg"], "gt_modality": "image"}
+{"qid": "q023", "query": "A person is doing a trick while riding a skateboard.", "relevant_ids": ["img:COCO_val2014_000000490714.jpg"], "gt_modality": "image"}
+{"qid": "q024", "query": "A cat standing over a blue plate with food on top of it.", "relevant_ids": ["img:COCO_val2014_000000086136.jpg"], "gt_modality": "image"}
+{"qid": "q025", "query": "A cat sitting by a window watching the rain.", "relevant_ids": ["img:COCO_val2014_000000377000.jpg"], "gt_modality": "image"}
+{"qid": "q026", "query": "The young girls are playing a game of soccer on the field.", "relevant_ids": ["img:COCO_val2014_000000367673.jpg"], "gt_modality": "image"}
+{"qid": "q027", "query": "Young adults lying on fold away bed in living area.", "relevant_ids": ["img:COCO_val2014_000000147179.jpg"], "gt_modality": "image"}
+{"qid": "q028", "query": "A picture of coffee and bread on a table.", "relevant_ids": ["img:COCO_val2014_000000434179.jpg"], "gt_modality": "image"}
+{"qid": "q029", "query": "A man using his laptop computer while a cat sits on his lap.", "relevant_ids": ["img:COCO_val2014_000000177015.jpg"], "gt_modality": "image"}
+{"qid": "q030", "query": "A group of people riding on top of a ski lift.", "relevant_ids": ["img:COCO_val2014_000000387375.jpg"], "gt_modality": "image"}
+{"qid": "q031", "query": "A man standing on a roof holding an ax.", "relevant_ids": ["img:COCO_val2014_000000428885.jpg"], "gt_modality": "image"}
+{"qid": "q032", "query": "The bathroom has white and green tiles on the wall, and green tiles on the floor, along with a white porcelain toilette, and a white garden style tub with a shower hook up.", "relevant_ids": ["img:COCO_val2014_000000114173.jpg"], "gt_modality": "image"}
+{"qid": "q033", "query": "A group of people stand in shallow water near a wind farm.", "relevant_ids": ["img:COCO_val2014_000000122040.jpg"], "gt_modality": "image"}
+{"qid": "q034", "query": "a small boy standing in front of a boat", "relevant_ids": ["img:COCO_val2014_000000122981.jpg"], "gt_modality": "image"}
+{"qid": "q035", "query": "A large elephant standing in front of the capital building in Washington DC.", "relevant_ids": ["img:COCO_val2014_000000287970.jpg"], "gt_modality": "image"}
+{"qid": "q036", "query": "A bird that is sitting on top of a bird feeder.", "relevant_ids": ["img:COCO_val2014_000000173984.jpg"], "gt_modality": "image"}
+{"qid": "q037", "query": "a silver fridge sits in a room next to a microwave", "relevant_ids": ["img:COCO_val2014_000000313130.jpg"], "gt_modality": "image"}
+{"qid": "q038", "query": "A long train sitting on a railroad track.", "relevant_ids": ["img:COCO_val2014_000000221213.jpg"], "gt_modality": "image"}
+{"qid": "q039", "query": "A steak sandwich on a bun with peppers, pickles and cheese.", "relevant_ids": ["img:COCO_val2014_000000233652.jpg"], "gt_modality": "image"}
+{"qid": "q040", "query": "Group of teddy bears with holiday clothes on a red carpet.", "relevant_ids": ["img:COCO_val2014_000000418578.jpg"], "gt_modality": "image"}
+{"qid": "q041", "query": "A toilet that has three sea shells on top.", "relevant_ids": ["img:COCO_val2014_000000323202.jpg"], "gt_modality": "image"}
+{"qid": "q042", "query": "a close up of a stuffed animal on the ground", "relevant_ids": ["img:COCO_val2014_000000202572.jpg"], "gt_modality": "image"}
+{"qid": "q043", "query": "A man pointing to a baby's picture on a bulletin board.", "relevant_ids": ["img:COCO_val2014_000000191270.jpg"], "gt_modality": "image"}
+{"qid": "q044", "query": "A white street sign hanging from the side of a pole.", "relevant_ids": ["img:COCO_val2014_000000289943.jpg"], "gt_modality": "image"}
+{"qid": "q045", "query": "A bride and a groom are cutting a wedding cake.", "relevant_ids": ["img:COCO_val2014_000000312289.jpg"], "gt_modality": "image"}
+{"qid": "q046", "query": "A street scene looking down at cars and motorcycles parked.", "relevant_ids": ["img:COCO_val2014_000000093314.jpg"], "gt_modality": "image"}
+{"qid": "q047", "query": "Plate of hotdogs smothered in condiments with tater tots", "relevant_ids": ["img:COCO_val2014_000000555848.jpg"], "gt_modality": "image"}
+{"qid": "q048", "query": "A picture of a yellow Cam-am three wheel motorcycle.", "relevant_ids": ["img:COCO_val2014_000000146701.jpg"], "gt_modality": "image"}
+{"qid": "q049", "query": "A glass of milk sitting next to a bowl of fruit on top of a table.", "relevant_ids": ["img:COCO_val2014_000000211243.jpg"], "gt_modality": "image"}
+{"qid": "q050", "query": "small birds on tree branches with a sky background", "relevant_ids": ["img:COCO_val2014_000000037705.jpg"], "gt_modality": "image"}
+{"qid": "q051", "query": "An old clock tower showing one forty-five during the day.", "relevant_ids": ["img:COCO_val2014_000000306928.jpg"], "gt_modality": "image"}
+{"qid": "q052", "query": "Tow umbrellas that are side by side above chairs.", "relevant_ids": ["img:COCO_val2014_000000518937.jpg"], "gt_modality": "image"}
+{"qid": "q053", "query": "a cut in half sandwich sitting on top of a plate.", "relevant_ids": ["img:COCO_val2014_000000111749.jpg"], "gt_modality": "image"}
+{"qid": "q054", "query": "A gray cat eating a treat from a humans hand.", "relevant_ids": ["img:COCO_val2014_000000127556.jpg"], "gt_modality": "image"}
+{"qid": "q055", "query": "All of the cows are poking their heads out, eating some hay.", "relevant_ids": ["img:COCO_val2014_000000137576.jpg"], "gt_modality": "image"}
+{"qid": "q056", "query": "People are cross country skiing through a field.", "relevant_ids": ["img:COCO_val2014_000000485509.jpg"], "gt_modality": "image"}
+{"qid": "q057", "query": "A herd of sheep grazing in a grass covered field.", "relevant_ids": ["img:COCO_val2014_000000434060.jpg"], "gt_modality": "image"}
+{"qid": "q058", "query": "A player is standing gay the diamond to lay baseball St the fame", "relevant_ids": ["img:COCO_val2014_000000372494.jpg"], "gt_modality": "image"}
+{"qid": "q059", "query": "A person jumping up in the air on a surfboard.", "relevant_ids": ["img:COCO_val2014_000000317070.jpg"], "gt_modality": "image"}
+{"qid": "q060", "query": "A young man with long hair, wearing all black, doing stunts on a skateboard.", "relevant_ids": ["img:COCO_val2014_000000013201.jpg"], "gt_modality": "image"}
+{"qid": "q061", "query": "A man riding a kiteboard on top of a wave in the ocean.", "relevant_ids": ["img:COCO_val2014_000000283659.jpg"], "gt_modality": "image"}
+{"qid": "q062", "query": "A group of men standing around a pile of luggage.", "relevant_ids": ["img:COCO_val2014_000000139530.jpg"], "gt_modality": "image"}
+{"qid": "q063", "query": "A cat is sitting on the hood of a car in a residential area.", "relevant_ids": ["img:COCO_val2014_000000395290.jpg"], "gt_modality": "image"}
+{"qid": "q064", "query": "A man standing on top of a tennis court holding a racquet.", "relevant_ids": ["img:COCO_val2014_000000264853.jpg"], "gt_modality": "image"}
+{"qid": "q065", "query": "A zebra is standing outside in the snow", "relevant_ids": ["img:COCO_val2014_000000075162.jpg"], "gt_modality": "image"}
+{"qid": "q066", "query": "A painting of a table with fruit on top of it.", "relevant_ids": ["img:COCO_val2014_000000184791.jpg"], "gt_modality": "image"}
+{"qid": "q067", "query": "A red rose sitting on a vase filled with water.", "relevant_ids": ["img:COCO_val2014_000000431655.jpg"], "gt_modality": "image"}
+{"qid": "q068", "query": "A man and woman are standing outside holding a cell phone.", "relevant_ids": ["img:COCO_val2014_000000340278.jpg"], "gt_modality": "image"}
+{"qid": "q069", "query": "Two giraffes that are standing together in a field.", "relevant_ids": ["img:COCO_val2014_000000374486.jpg"], "gt_modality": "image"}
+{"qid": "q070", "query": "A father, daughter and infant sitting on a green sofa.", "relevant_ids": ["img:COCO_val2014_000000364745.jpg"], "gt_modality": "image"}
+{"qid": "q071", "query": "a couple of zebras that are walking down a field", "relevant_ids": ["img:COCO_val2014_000000371243.jpg"], "gt_modality": "image"}
+{"qid": "q072", "query": "A blue clock on the top of a stone building.", "relevant_ids": ["img:COCO_val2014_000000145032.jpg"], "gt_modality": "image"}
+{"qid": "q073", "query": "An eighteen wheel truck at a gas station.", "relevant_ids": ["img:COCO_val2014_000000227830.jpg"], "gt_modality": "image"}
+{"qid": "q074", "query": "Eight hot dogs on charcoal barbeque on cement", "relevant_ids": ["img:COCO_val2014_000000395714.jpg"], "gt_modality": "image"}
+{"qid": "q075", "query": "Street signs, corner of Lynn and Bigelow.taken 11.01.2009 23:58.", "relevant_ids": ["img:COCO_val2014_000000173183.jpg"], "gt_modality": "image"}
+{"qid": "q076", "query": "A group of tables and chairs covered by umbrellas.", "relevant_ids": ["img:COCO_val2014_000000142826.jpg"], "gt_modality": "image"}
+{"qid": "q077", "query": "AA tennis player sitting down drying himself off", "relevant_ids": ["img:COCO_val2014_000000175864.jpg"], "gt_modality": "image"}
+{"qid": "q078", "query": "Obama speaking to a crowd of Obama supporters.", "relevant_ids": ["img:COCO_val2014_000000207785.jpg"], "gt_modality": "image"}
+{"qid": "q079", "query": "A sandwich on a bun with a pickle on the side.", "relevant_ids": ["img:COCO_val2014_000000065993.jpg"], "gt_modality": "image"}
+{"qid": "q080", "query": "A parking lot filled with cars next to a large traffic light.", "relevant_ids": ["img:COCO_val2014_000000035401.jpg"], "gt_modality": "image"}
+{"qid": "q081", "query": "The orange fire hydrant is on a sidewalk in front of a brick building.", "relevant_ids": ["img:COCO_val2014_000000268641.jpg"], "gt_modality": "image"}
+{"qid": "q082", "query": "This is a teddy bear birthday cake for someone turning 30.", "relevant_ids": ["img:COCO_val2014_000000276413.jpg"], "gt_modality": "image"}
+{"qid": "q083", "query": "A man riding skis down a snow covered slope.", "relevant_ids": ["img:COCO_val2014_000000263223.jpg"], "gt_modality": "image"}
+{"qid": "q084", "query": "Four people petting a brown cow with a bell around his neck.", "relevant_ids": ["img:COCO_val2014_000000318702.jpg"], "gt_modality": "image"}
+{"qid": "q085", "query": "A man in  library looking at his laptop.", "relevant_ids": ["img:COCO_val2014_000000519479.jpg"], "gt_modality": "image"}
+{"qid": "q086", "query": "A hummingbird sitting on a plant preparing to flap its wings.", "relevant_ids": ["img:COCO_val2014_000000478769.jpg"], "gt_modality": "image"}
+{"qid": "q087", "query": "Three people pose for a picture using a cell phone.", "relevant_ids": ["img:COCO_val2014_000000467512.jpg"], "gt_modality": "image"}
+{"qid": "q088", "query": "There is a woman standing on a city street.", "relevant_ids": ["img:COCO_val2014_000000224724.jpg"], "gt_modality": "image"}
+{"qid": "q089", "query": "A view of a keyboard from up close and on the side.", "relevant_ids": ["img:COCO_val2014_000000497187.jpg"], "gt_modality": "image"}
+{"qid": "q090", "query": "Crowd of people walking near trucks outside of large complex.", "relevant_ids": ["img:COCO_val2014_000000396851.jpg"], "gt_modality": "image"}
+{"qid": "q091", "query": "This is a living room with a gray couch and yellow chair.", "relevant_ids": ["img:COCO_val2014_000000109707.jpg"], "gt_modality": "image"}
+{"qid": "q092", "query": "Cows are walking down a street near houses.", "relevant_ids": ["img:COCO_val2014_000000494140.jpg"], "gt_modality": "image"}
+{"qid": "q093", "query": "Young boys sitting enthused at front in class picture.", "relevant_ids": ["img:COCO_val2014_000000203096.jpg"], "gt_modality": "image"}
+{"qid": "q094", "query": "a red and yellow tower with some clocks built into it", "relevant_ids": ["img:COCO_val2014_000000472960.jpg"], "gt_modality": "image"}
+{"qid": "q095", "query": "A woman orders food from an outdoor vendor.", "relevant_ids": ["img:COCO_val2014_000000140963.jpg"], "gt_modality": "image"}
+{"qid": "q096", "query": "A table with two boxes of pizza and beer cans", "relevant_ids": ["img:COCO_val2014_000000273469.jpg"], "gt_modality": "image"}
+{"qid": "q097", "query": "A tray of food contains a sandwich, vegetables, and a dessert.", "relevant_ids": ["img:COCO_val2014_000000549882.jpg"], "gt_modality": "image"}
+{"qid": "q098", "query": "a suite case that is on a brown desk", "relevant_ids": ["img:COCO_val2014_000000300055.jpg"], "gt_modality": "image"}
+{"qid": "q099", "query": "A bench with potted plants sitting on top of it.", "relevant_ids": ["img:COCO_val2014_000000125476.jpg"], "gt_modality": "image"}
+{"qid": "q100", "query": "Two people relax by the ocean on the beach.", "relevant_ids": ["img:COCO_val2014_000000133470.jpg"], "gt_modality": "image"}
+{"qid": "q101", "query": "A very tall pink and white clock tower.", "relevant_ids": ["img:COCO_val2014_000000304396.jpg"], "gt_modality": "image"}
+{"qid": "q102", "query": "A sign and clock on the side of a street.", "relevant_ids": ["img:COCO_val2014_000000167668.jpg"], "gt_modality": "image"}
+{"qid": "q103", "query": "A bowl contains baby carrots and other food.", "relevant_ids": ["img:COCO_val2014_000000107108.jpg"], "gt_modality": "image"}
+{"qid": "q104", "query": "Several people are waiting outside an airport with their luggage.", "relevant_ids": ["img:COCO_val2014_000000526353.jpg"], "gt_modality": "image"}
+{"qid": "q105", "query": "A pasta dish on a white plate with a fork.", "relevant_ids": ["img:COCO_val2014_000000253930.jpg"], "gt_modality": "image"}
+{"qid": "q106", "query": "some people on skis ride on the snow", "relevant_ids": ["img:COCO_val2014_000000057224.jpg"], "gt_modality": "image"}
+{"qid": "q107", "query": "A rose blooms next to a train track.", "relevant_ids": ["img:COCO_val2014_000000493395.jpg"], "gt_modality": "image"}
+{"qid": "q108", "query": "A young elephant by a pool of water in a zoo enclosure.", "relevant_ids": ["img:COCO_val2014_000000492817.jpg"], "gt_modality": "image"}
+{"qid": "q109", "query": "two tennis players on the court being watched by spectators", "relevant_ids": ["img:COCO_val2014_000000365217.jpg"], "gt_modality": "image"}
+{"qid": "q110", "query": "A group of people with skis walk on the snow.", "relevant_ids": ["img:COCO_val2014_000000490051.jpg"], "gt_modality": "image"}
+{"qid": "q111", "query": "A man holding up a big white surfboard", "relevant_ids": ["img:COCO_val2014_000000263973.jpg"], "gt_modality": "image"}
+{"qid": "q112", "query": "a small red train is parked at the station", "relevant_ids": ["img:COCO_val2014_000000256195.jpg"], "gt_modality": "image"}
+{"qid": "q113", "query": "A train is moving along train tracks through the woods.", "relevant_ids": ["img:COCO_val2014_000000025747.jpg"], "gt_modality": "image"}
+{"qid": "q114", "query": "Two giraffes standing very close to one another in an enclosure", "relevant_ids": ["img:COCO_val2014_000000573291.jpg"], "gt_modality": "image"}
+{"qid": "q115", "query": "Several green buses parked in a parking lot with people walking by", "relevant_ids": ["img:COCO_val2014_000000192406.jpg"], "gt_modality": "image"}
+{"qid": "q116", "query": "The oriental signs are pointing in all directions.", "relevant_ids": ["img:COCO_val2014_000000038685.jpg"], "gt_modality": "image"}
+{"qid": "q117", "query": "There is a bright yellow parking meter on a red sidewalk", "relevant_ids": ["img:COCO_val2014_000000475484.jpg"], "gt_modality": "image"}
+{"qid": "q118", "query": "A crowd of people shopping at a farmers market filled with fruit and vegetables.", "relevant_ids": ["img:COCO_val2014_000000040635.jpg"], "gt_modality": "image"}
+{"qid": "q119", "query": "A transit bus riding through a city street at night.", "relevant_ids": ["img:COCO_val2014_000000176037.jpg"], "gt_modality": "image"}
+{"qid": "q120", "query": "A little girl that is standing with an umbrella.", "relevant_ids": ["img:COCO_val2014_000000408120.jpg"], "gt_modality": "image"}
+{"qid": "q121", "query": "China Airlines plain on the ground at an airport with baggage cars nearby.", "relevant_ids": ["img:COCO_val2014_000000488278.jpg"], "gt_modality": "image"}
+{"qid": "q122", "query": "A white street sign sitting on the corner on top of a pole.", "relevant_ids": ["img:COCO_val2014_000000253520.jpg"], "gt_modality": "image"}
+{"qid": "q123", "query": "A bunch of suitcases that are on a cart.", "relevant_ids": ["img:COCO_val2014_000000026941.jpg"], "gt_modality": "image"}
+{"qid": "q124", "query": "A clock mounted on a pale blue wall.", "relevant_ids": ["img:COCO_val2014_000000569058.jpg"], "gt_modality": "image"}
+{"qid": "q125", "query": "A man riding a snowboard is jumping over a hill.", "relevant_ids": ["img:COCO_val2014_000000243968.jpg"], "gt_modality": "image"}
+{"qid": "q126", "query": "A person in a car wearing dark glasses, a shirt, and tie.", "relevant_ids": ["img:COCO_val2014_000000562155.jpg"], "gt_modality": "image"}
+{"qid": "q127", "query": "The black cat is wondering what isw behind the wall.", "relevant_ids": ["img:COCO_val2014_000000385139.jpg"], "gt_modality": "image"}
+{"qid": "q128", "query": "A crowd of people with umbrellas on a street.", "relevant_ids": ["img:COCO_val2014_000000191845.jpg"], "gt_modality": "image"}
+{"qid": "q129", "query": "A car and a van parked side by side.", "relevant_ids": ["img:COCO_val2014_000000012230.jpg"], "gt_modality": "image"}
+{"qid": "q130", "query": "A cat sitting on top of a suitcase on a bed.", "relevant_ids": ["img:COCO_val2014_000000520694.jpg"], "gt_modality": "image"}
+{"qid": "q131", "query": "Some people outside at night with a skate board.", "relevant_ids": ["img:COCO_val2014_000000558915.jpg"], "gt_modality": "image"}
+{"qid": "q132", "query": "Computer desk setup with monitor, wireless keyboard, and other electronic devices.", "relevant_ids": ["img:COCO_val2014_000000301421.jpg"], "gt_modality": "image"}
+{"qid": "q133", "query": "Two giraffe standing next to each other in a forest.", "relevant_ids": ["img:COCO_val2014_000000145009.jpg"], "gt_modality": "image"}
+{"qid": "q134", "query": "Two bicycles that are parked on either side of a fire hydrant.", "relevant_ids": ["img:COCO_val2014_000000284954.jpg"], "gt_modality": "image"}
+{"qid": "q135", "query": "People standing in front of a large sign in front of a building.", "relevant_ids": ["img:COCO_val2014_000000190907.jpg"], "gt_modality": "image"}
+{"qid": "q136", "query": "Two people on bicycles riding next to a building.", "relevant_ids": ["img:COCO_val2014_000000084540.jpg"], "gt_modality": "image"}
+{"qid": "q137", "query": "A woman with glasses drying her hair with a blowdryer.", "relevant_ids": ["img:COCO_val2014_000000134738.jpg"], "gt_modality": "image"}
+{"qid": "q138", "query": "A see through container filled with lots of oranges.", "relevant_ids": ["img:COCO_val2014_000000440709.jpg"], "gt_modality": "image"}
+{"qid": "q139", "query": "A shower has a removable shower head and a glass door.", "relevant_ids": ["img:COCO_val2014_000000503200.jpg"], "gt_modality": "image"}
+{"qid": "q140", "query": "A woman standing next to another woman holding a bottle of beer.", "relevant_ids": ["img:COCO_val2014_000000197756.jpg"], "gt_modality": "image"}
+{"qid": "q141", "query": "Several skiers on the slop in mid jump.", "relevant_ids": ["img:COCO_val2014_000000516865.jpg"], "gt_modality": "image"}
+{"qid": "q142", "query": "A woman is waiting for a train.", "relevant_ids": ["img:COCO_val2014_000000491835.jpg"], "gt_modality": "image"}
+{"qid": "q143", "query": "A flat bed truck traveling down the street.", "relevant_ids": ["img:COCO_val2014_000000468405.jpg"], "gt_modality": "image"}
+{"qid": "q144", "query": "Truck and car passing each other in a suburban neighborhood", "relevant_ids": ["img:COCO_val2014_000000045594.jpg"], "gt_modality": "image"}
+{"qid": "q145", "query": "A man stands poised with a baseball bat.", "relevant_ids": ["img:COCO_val2014_000000427077.jpg"], "gt_modality": "image"}
+{"qid": "q146", "query": "Man sitting at a picnic table using a laptop shaded by an umbrella.", "relevant_ids": ["img:COCO_val2014_000000455157.jpg"], "gt_modality": "image"}
+{"qid": "q147", "query": "A person that is on ski's standing in the snow.", "relevant_ids": ["img:COCO_val2014_000000240817.jpg"], "gt_modality": "image"}
+{"qid": "q148", "query": "A boy has one foot on the skateboard and another on the ground.", "relevant_ids": ["img:COCO_val2014_000000569862.jpg"], "gt_modality": "image"}
+{"qid": "q149", "query": "A zebra that is bent over eating grass.", "relevant_ids": ["img:COCO_val2014_000000276852.jpg"], "gt_modality": "image"}
+{"qid": "q150", "query": "a family is gathered around a table for dinner", "relevant_ids": ["img:COCO_val2014_000000020177.jpg"], "gt_modality": "image"}
+{"qid": "q151", "query": "A yellow furniture moving truck parked next to a traffic light.", "relevant_ids": ["img:COCO_val2014_000000279221.jpg"], "gt_modality": "image"}
+{"qid": "q152", "query": "A man riding a skateboard through the air.", "relevant_ids": ["img:COCO_val2014_000000175933.jpg"], "gt_modality": "image"}
+{"qid": "q153", "query": "A girl sits in bed looking at her laptop", "relevant_ids": ["img:COCO_val2014_000000243569.jpg"], "gt_modality": "image"}
+{"qid": "q154", "query": "A wine bottle and glass sit on a table in front of a couch.", "relevant_ids": ["img:COCO_val2014_000000389429.jpg"], "gt_modality": "image"}
+{"qid": "q155", "query": "A hand is holding small red and green apples.", "relevant_ids": ["img:COCO_val2014_000000486232.jpg"], "gt_modality": "image"}
+{"qid": "q156", "query": "A table with a light on over it.", "relevant_ids": ["img:COCO_val2014_000000006720.jpg"], "gt_modality": "image"}
+{"qid": "q157", "query": "A black and white dog wearing a Santa Claus hat lying on the floor.", "relevant_ids": ["img:COCO_val2014_000000302260.jpg"], "gt_modality": "image"}
+{"qid": "q158", "query": "A group of vases sitting in a shop window with other home decor.", "relevant_ids": ["img:COCO_val2014_000000009186.jpg"], "gt_modality": "image"}
+{"qid": "q159", "query": "A hairy brown cow laying on top of a field.", "relevant_ids": ["img:COCO_val2014_000000076155.jpg"], "gt_modality": "image"}
+{"qid": "q160", "query": "A commuter train at a stop in a major city.", "relevant_ids": ["img:COCO_val2014_000000085328.jpg"], "gt_modality": "image"}
+{"qid": "q161", "query": "a girl in black wet suit  in a kayak with lots of water splashing", "relevant_ids": ["img:COCO_val2014_000000076431.jpg"], "gt_modality": "image"}
+{"qid": "q162", "query": "A motorcycle is parked in a parking lot.", "relevant_ids": ["img:COCO_val2014_000000276284.jpg"], "gt_modality": "image"}
+{"qid": "q163", "query": "A man kneeling down beside the street and a yellow building.", "relevant_ids": ["img:COCO_val2014_000000391735.jpg"], "gt_modality": "image"}
+{"qid": "q164", "query": "A wooden table topped with glasses with plants.", "relevant_ids": ["img:COCO_val2014_000000218204.jpg"], "gt_modality": "image"}
+{"qid": "q165", "query": "a group of people take a rest near their luggage", "relevant_ids": ["img:COCO_val2014_000000133210.jpg"], "gt_modality": "image"}
+{"qid": "q166", "query": "A large black dog with long hair standing on steps.", "relevant_ids": ["img:COCO_val2014_000000081766.jpg"], "gt_modality": "image"}
+{"qid": "q167", "query": "THERE ARE A LOT OF PEOPLE WALKING AROUND WITH KITES", "relevant_ids": ["img:COCO_val2014_000000178606.jpg"], "gt_modality": "image"}
+{"qid": "q168", "query": "A man is in a kayak in a pool with a ball.", "relevant_ids": ["img:COCO_val2014_000000122413.jpg"], "gt_modality": "image"}
+{"qid": "q169", "query": "A yacht with people is near a pier on clear water.", "relevant_ids": ["img:COCO_val2014_000000239274.jpg"], "gt_modality": "image"}
+{"qid": "q170", "query": "An empty modern kitchen is lit at night", "relevant_ids": ["img:COCO_val2014_000000227952.jpg"], "gt_modality": "image"}
+{"qid": "q171", "query": "A man climbing on a toilet bowl in a closet", "relevant_ids": ["img:COCO_val2014_000000032817.jpg"], "gt_modality": "image"}
+{"qid": "q172", "query": "Closeup of a piece of cake and fork on a plate.", "relevant_ids": ["img:COCO_val2014_000000208825.jpg"], "gt_modality": "image"}
+{"qid": "q173", "query": "A doorway with a large glass window on top of a wooden floor.", "relevant_ids": ["img:COCO_val2014_000000394841.jpg"], "gt_modality": "image"}
+{"qid": "q174", "query": "a dog on with a collar stands in between two people", "relevant_ids": ["img:COCO_val2014_000000378948.jpg"], "gt_modality": "image"}
+{"qid": "q175", "query": "A couple of cows on a dirt road.", "relevant_ids": ["img:COCO_val2014_000000535950.jpg"], "gt_modality": "image"}
+{"qid": "q176", "query": "Two giraffes in a room with people looking at them.", "relevant_ids": ["img:COCO_val2014_000000000136.jpg"], "gt_modality": "image"}
+{"qid": "q177", "query": "A vase of white roses in front of a bookcase.", "relevant_ids": ["img:COCO_val2014_000000089405.jpg"], "gt_modality": "image"}
+{"qid": "q178", "query": "A man riding a surfboard while flying a kite.", "relevant_ids": ["img:COCO_val2014_000000063394.jpg"], "gt_modality": "image"}
+{"qid": "q179", "query": "Small cheese pizza sitting on a white plate on a table.", "relevant_ids": ["img:COCO_val2014_000000171483.jpg"], "gt_modality": "image"}
+{"qid": "q180", "query": "A man holding a cell phone with a pack of Marlboro Lights on his lap", "relevant_ids": ["img:COCO_val2014_000000015055.jpg"], "gt_modality": "image"}
+{"qid": "q181", "query": "a large silver plane is put on display at a museum", "relevant_ids": ["img:COCO_val2014_000000218853.jpg"], "gt_modality": "image"}
+{"qid": "q182", "query": "Old photograph showing group of men with horse drawn cart outside of business.", "relevant_ids": ["img:COCO_val2014_000000314108.jpg"], "gt_modality": "image"}
+{"qid": "q183", "query": "A woman standing in a park holding a yellow frisbee.", "relevant_ids": ["img:COCO_val2014_000000551338.jpg"], "gt_modality": "image"}
+{"qid": "q184", "query": "A tall street sign hanging from the sides of a tall metal pole.", "relevant_ids": ["img:COCO_val2014_000000539768.jpg"], "gt_modality": "image"}
+{"qid": "q185", "query": "A man in a hat standing next to a parking meter.", "relevant_ids": ["img:COCO_val2014_000000187543.jpg"], "gt_modality": "image"}
+{"qid": "q186", "query": "a square wooden table in a home livingroom", "relevant_ids": ["img:COCO_val2014_000000293705.jpg"], "gt_modality": "image"}
+{"qid": "q187", "query": "Some people riding some motorcycles through a rock tunnel.", "relevant_ids": ["img:COCO_val2014_000000356623.jpg"], "gt_modality": "image"}
+{"qid": "q188", "query": "A selfie of a woman laying in bed.", "relevant_ids": ["img:COCO_val2014_000000092776.jpg"], "gt_modality": "image"}
+{"qid": "q189", "query": "A man riding on top of a snowboard in the snow.", "relevant_ids": ["img:COCO_val2014_000000206851.jpg"], "gt_modality": "image"}
+{"qid": "q190", "query": "The young men in suits are posing on a staircase.", "relevant_ids": ["img:COCO_val2014_000000061722.jpg"], "gt_modality": "image"}
+{"qid": "q191", "query": "Three Asian people are riding on top of an elephant.", "relevant_ids": ["img:COCO_val2014_000000183437.jpg"], "gt_modality": "image"}
+{"qid": "q192", "query": "three people standing next to rows of stuffed animals at a street vendor.", "relevant_ids": ["img:COCO_val2014_000000443769.jpg"], "gt_modality": "image"}
+{"qid": "q193", "query": "A dead cow corpse laying on top of a beach.", "relevant_ids": ["img:COCO_val2014_000000181462.jpg"], "gt_modality": "image"}
+{"qid": "q194", "query": "A group of different animals are grazing in the wild.", "relevant_ids": ["img:COCO_val2014_000000312724.jpg"], "gt_modality": "image"}
+{"qid": "q195", "query": "There are Christmas decorations strung up over the street.", "relevant_ids": ["img:COCO_val2014_000000114673.jpg"], "gt_modality": "image"}
+{"qid": "q196", "query": "A guy holding a horse while a little girl pets it.", "relevant_ids": ["img:COCO_val2014_000000019032.jpg"], "gt_modality": "image"}
+{"qid": "q197", "query": "A couple cutting their red and white wedding cake", "relevant_ids": ["img:COCO_val2014_000000070201.jpg"], "gt_modality": "image"}
+{"qid": "q198", "query": "A woman wearing a short skirt and a plaid shirt.", "relevant_ids": ["img:COCO_val2014_000000415538.jpg"], "gt_modality": "image"}
+{"qid": "q199", "query": "A man with luggage in the hallway outside a small kitchen.", "relevant_ids": ["img:COCO_val2014_000000333998.jpg"], "gt_modality": "image"}
+{"qid": "q200", "query": "This variance may be caused by geyser activity on Saturn's moon Enceladus.", "relevant_ids": ["pdf:Saturn"], "gt_modality": "pdf"}
+{"qid": "q201", "query": "The River Nile, the Colorado River and the Yellow River do this, losing much of their water through evaporation as they pass through the desert and raising groundwater levels nearby.", "relevant_ids": ["pdf:Desert"], "gt_modality": "pdf"}
+{"qid": "q202", "query": "Carl Friedrich Gauss, a German mathematician, was the first to consider an empirical investigation of the geometrical structure of space.", "relevant_ids": ["pdf:Space"], "gt_modality": "pdf"}
+{"qid": "q203", "query": "The estimate is about eight times higher than previous estimates, and is based on tree densities measured on over 400,000 plots.", "relevant_ids": ["pdf:Tree"], "gt_modality": "pdf"}
+{"qid": "q204", "query": "Most objects do not reflect or transmit light specularly and to some degree scatter the incoming light, which is called glossiness.", "relevant_ids": ["pdf:Light"], "gt_modality": "pdf"}
+{"qid": "q205", "query": "30 AD), wrote in Memorable Doings and Sayings that Archimedes' last words as the soldier killed him were \"...", "relevant_ids": ["pdf:Archimedes"], "gt_modality": "pdf"}
+{"qid": "q206", "query": "Pieces discovered there include tables and inlaid serving stands.Surviving furniture from the 9th\u20138th-century BCE Assyrian palace of Nimrud has also been found.", "relevant_ids": ["pdf:Furniture"], "gt_modality": "pdf"}
+{"qid": "q207", "query": "Right: A page from The Algebra of Al-Khwarizmi by Fredrick Rosen, in English.", "relevant_ids": ["pdf:Al-Khwarizmi"], "gt_modality": "pdf"}
+{"qid": "q208", "query": "The major theories put forward include soul creationism, traducianism, and pre-existence.", "relevant_ids": ["pdf:Soul"], "gt_modality": "pdf"}
+{"qid": "q209", "query": "This may use either whole proteins or protein domains, especially in multi-domain proteins.", "relevant_ids": ["pdf:Protein"], "gt_modality": "pdf"}
+{"qid": "q210", "query": "The sugar contents of common fruits and vegetables are presented in Table 1.", "relevant_ids": ["pdf:Sugar"], "gt_modality": "pdf"}
+{"qid": "q211", "query": "The Blue Water Cave in Quezon, Philippines features an underground river.", "relevant_ids": ["pdf:River"], "gt_modality": "pdf"}
+{"qid": "q212", "query": "Kiko Mizuhara is a designer known for blending traditional Japanese elements with modern fashion, challenging stereotypes of Japanese style as static or outdated.", "relevant_ids": ["pdf:Fashion"], "gt_modality": "pdf"}
+{"qid": "q213", "query": "The retail marketing mix or the 6 Ps of retailing A typical supermarket carries an assortment of between 30,000 and 60,000 different products.", "relevant_ids": ["pdf:Retail"], "gt_modality": "pdf"}
+{"qid": "q214", "query": "In the British Isles, wheat straw (thatch) was used for roofing in the Bronze Age, remaining in common use until the late 19th century.", "relevant_ids": ["pdf:Wheat"], "gt_modality": "pdf"}
+{"qid": "q215", "query": "It also introduced the concept of specific heat capacity, being different for different substances.", "relevant_ids": ["pdf:Heat"], "gt_modality": "pdf"}
+{"qid": "q216", "query": "This process of gradual build-up of strain and stress punctuated by occasional sudden earthquake failure is referred to as the elastic-rebound theory.", "relevant_ids": ["pdf:Earthquake"], "gt_modality": "pdf"}
+{"qid": "q217", "query": "Intaglio, in which the non-printing areas are on a plane surface and the printing area are etched or engraved below the surface, examples: steel die engraving, gravure, etching, collagraph.", "relevant_ids": ["pdf:Printing"], "gt_modality": "pdf"}
+{"qid": "q218", "query": "The common cold is a disease of the upper respiratory tract.", "relevant_ids": ["pdf:Common_cold"], "gt_modality": "pdf"}
+{"qid": "q219", "query": "Disney also found out that Universal owned the intellectual property rights to Oswald.", "relevant_ids": ["pdf:Walt_Disney"], "gt_modality": "pdf"}
+{"qid": "q220", "query": "Second, many early descriptions of football and references to it were recorded by people who had studied at these schools.", "relevant_ids": ["pdf:Football"], "gt_modality": "pdf"}
+{"qid": "q221", "query": "On the way, Nightingale was assisted in Paris by her friend Mary Clarke.", "relevant_ids": ["pdf:Florence_Nightingale"], "gt_modality": "pdf"}
+{"qid": "q222", "query": "He also added a gallery to the top of the Colosseum to increase its seating capacity.", "relevant_ids": ["pdf:Colosseum"], "gt_modality": "pdf"}
+{"qid": "q223", "query": "Charged polyatomic collections residing in solids (for example, common sulfate or nitrate ions) are generally not considered \"molecules\" in chemistry.", "relevant_ids": ["pdf:Chemistry"], "gt_modality": "pdf"}
+{"qid": "q224", "query": "They were led to Machu Picchu by a villager, Melchor Arteaga.", "relevant_ids": ["pdf:Machu_Picchu"], "gt_modality": "pdf"}
+{"qid": "q225", "query": "cultures, such as ancient Egypt and the Easter Island culture, seem to have devoted enormous resources to very large-scale monumental sculpture from a very early stage.", "relevant_ids": ["pdf:Sculpture"], "gt_modality": "pdf"}
+{"qid": "q226", "query": "Carl Jung, in his book Answer to Job and elsewhere, depicted evil as the dark side of the Devil.", "relevant_ids": ["pdf:Good_and_evil"], "gt_modality": "pdf"}
+{"qid": "q227", "query": "Shaftesbury was impressed with Locke and persuaded him to become part of his retinue.", "relevant_ids": ["pdf:John_Locke"], "gt_modality": "pdf"}
+{"qid": "q228", "query": "The normal haematocrit level for a woman is 36% to 48% (for men, 41% to 50%).", "relevant_ids": ["pdf:Woman"], "gt_modality": "pdf"}
+{"qid": "q229", "query": "Soler solicited articles and Picasso illustrated the journal, mostly contributing grim cartoons depicting and sympathising with the state of the poor.", "relevant_ids": ["pdf:Pablo_Picasso"], "gt_modality": "pdf"}
+{"qid": "q230", "query": "Bangkok is the site of the Grand Palace and Dusit Palace, respectively the official and de facto residence of the king.", "relevant_ids": ["pdf:Bangkok"], "gt_modality": "pdf"}
+{"qid": "q231", "query": "The descriptions included commentary about the various colonies and occasional game board movement directions to the player.", "relevant_ids": ["pdf:Board_game"], "gt_modality": "pdf"}
+{"qid": "q232", "query": "For example, a single electron in an unexcited atom is pictured \u2192 \u2192 \u2192 Time evolution of a quantum state", "relevant_ids": ["pdf:Quantum_mechanics"], "gt_modality": "pdf"}
+{"qid": "q233", "query": "The task of defining what constitutes a word involves determining where one word ends and another begins.", "relevant_ids": ["pdf:Word"], "gt_modality": "pdf"}
+{"qid": "q234", "query": "The Ca\u00f1ari of Ecuador, Quechua of Peru, and Aymara of Bolivia were the three most important Native peoples who developed societies of sedentary agriculture in South America.", "relevant_ids": ["pdf:History_of_South_America"], "gt_modality": "pdf"}
+{"qid": "q235", "query": "define sexual orientation in terms of dichotomous biological sex or gender...", "relevant_ids": ["pdf:Sexual_orientation"], "gt_modality": "pdf"}
+{"qid": "q236", "query": "Light, no matter how complex its composition of wavelengths, is reduced to three color components by the eye.", "relevant_ids": ["pdf:Color"], "gt_modality": "pdf"}
+{"qid": "q237", "query": "Among many buildings constructed or reconstructed during this time were the Grand Kremlin Palace and the Kremlin Armoury, the Moscow University, the Moscow Manege (Riding School), and the Bolshoi Theatre.", "relevant_ids": ["pdf:Moscow"], "gt_modality": "pdf"}
+{"qid": "q238", "query": "Ancient Chinese literature had a heavy emphasis on historiography, with often very detailed court records.", "relevant_ids": ["pdf:Literature"], "gt_modality": "pdf"}
+{"qid": "q239", "query": "Much of Jakarta lies on an alluvial plain, with elevations ranging from below sea level to about 50 metres (160 feet).", "relevant_ids": ["pdf:Jakarta"], "gt_modality": "pdf"}
+{"qid": "q240", "query": "Suggested by James Mellaart to be older than the Pottery Neolithic of Byblos (around 8,400 cal.", "relevant_ids": ["pdf:Neolithic_Revolution"], "gt_modality": "pdf"}
+{"qid": "q241", "query": "Therefore, moving up 100 m (330 ft) on a mountain is roughly equivalent to moving 80 kilometres (45 miles or 0.75\u00b0 of Erosion Climate", "relevant_ids": ["pdf:Mountain"], "gt_modality": "pdf"}
+{"qid": "q242", "query": "Other forms of eating chocolate exist, these include raw chocolate (made with unroasted beans) and ruby chocolate.", "relevant_ids": ["pdf:Chocolate"], "gt_modality": "pdf"}
+{"qid": "q243", "query": "The electron is theoretically stable because it is the lightest charged particle; conservation of charge prevents it from decaying into lighter particles, as no lighter charged particles exist.", "relevant_ids": ["pdf:Subatomic_particle"], "gt_modality": "pdf"}
+{"qid": "q244", "query": "Commonly, in sexual reproduction of unicellular and colonial algae, two specialized, sexually compatible, haploid gametes make physical contact and fuse to form a zygote.", "relevant_ids": ["pdf:Algae"], "gt_modality": "pdf"}
+{"qid": "q245", "query": "Factors that affect the risk of suicide include mental disorders, drug misuse, psychological states, cultural, family and social situations, genetics, experiences of trauma or loss, and nihilism.", "relevant_ids": ["pdf:Suicide"], "gt_modality": "pdf"}
+{"qid": "q246", "query": "Risk factors specific to sexual violence perpetration include beliefs in family honor and sexual purity, ideologies of male sexual entitlement and weak legal sanctions for sexual violence.", "relevant_ids": ["pdf:Violence"], "gt_modality": "pdf"}
+{"qid": "q247", "query": "A system of rectilinear city streets and land plots, known as the grid plan, has been used for millennia in Asia, Europe, and the Americas.", "relevant_ids": ["pdf:City"], "gt_modality": "pdf"}
+{"qid": "q248", "query": "A US inventor, Charles Francis Jenkins, also pioneered the television.", "relevant_ids": ["pdf:Television"], "gt_modality": "pdf"}
+{"qid": "q249", "query": "There are even hotter spots in the Sahara, but they are located in extremely remote areas, especially in the Azalai, lying in northern Mali.", "relevant_ids": ["pdf:Sahara"], "gt_modality": "pdf"}
+{"qid": "q250", "query": "Among other factors, declining membership of organized religions and the growth of secularism in the western world have given rise to this broader view of spirituality.", "relevant_ids": ["pdf:Spirituality"], "gt_modality": "pdf"}
+{"qid": "q251", "query": "It produced many of Egypt's most renowned Pharaohs, Hatshepsut, Thutmose III, Akhenaten, Tutankhamun, and Ramesses II, and witnessed the rise of Atenism, one of the earliest forms of monotheism.", "relevant_ids": ["pdf:Egypt"], "gt_modality": "pdf"}
+{"qid": "q252", "query": "Like pottery, the typology of the stone tools combined with the relative sequence of the types in various regions provide a chronological framework for the evolution of humanity and society.", "relevant_ids": ["pdf:Stone_Age"], "gt_modality": "pdf"}
+{"qid": "q253", "query": "The eastern and central parts of the North Sea Canal were constructed in this way.", "relevant_ids": ["pdf:Canal"], "gt_modality": "pdf"}
+{"qid": "q254", "query": "The famine code was also one of the first attempts to scientifically predict famine in order to mitigate its effects.", "relevant_ids": ["pdf:Famine"], "gt_modality": "pdf"}
+{"qid": "q255", "query": "Devprayag, confluence of Alaknanda (right) and Bhagirathi (left), and beginning of the Ganges.", "relevant_ids": ["pdf:Ganges"], "gt_modality": "pdf"}
+{"qid": "q256", "query": "The woody component of a forest contains lignin, which is relatively slow to decompose compared with other organic materials such as cellulose or carbohydrate.", "relevant_ids": ["pdf:Forest"], "gt_modality": "pdf"}
+{"qid": "q257", "query": "There are many cell variations among the different eukaryote groups.", "relevant_ids": ["pdf:Cell_(biology)"], "gt_modality": "pdf"}
+{"qid": "q258", "query": "A Greek maritime liquid compass with an additional wick compartment for illumination.", "relevant_ids": ["pdf:Compass"], "gt_modality": "pdf"}
+{"qid": "q259", "query": "Amazon rainforest in Colombia The Munduruku were a warlike tribe that expanded along the Tapaj\u00f3s river and its tributaries and were feared by neighboring tribes.", "relevant_ids": ["pdf:Amazon_rainforest"], "gt_modality": "pdf"}
+{"qid": "q260", "query": "The religions of Hinduism and Buddhism, which originated in the Indian subcontinent, were important influences on South, East and Southeast Asia.", "relevant_ids": ["pdf:History_of_Asia"], "gt_modality": "pdf"}
+{"qid": "q261", "query": "\"Heat Injury in Leaves of Alpine, Temperate and Tropical Plants\".", "relevant_ids": ["pdf:Injury"], "gt_modality": "pdf"}
+{"qid": "q262", "query": "To be effective as a hygiene measure, this process must be followed by thorough rinsing under running water to remove pathogens from the surface.", "relevant_ids": ["pdf:Hygiene"], "gt_modality": "pdf"}
+{"qid": "q263", "query": "Cephalopods appear to exhibit characteristics of significant intelligence, yet their nervous systems differ radically from those of backboned animals.", "relevant_ids": ["pdf:Intelligence"], "gt_modality": "pdf"}
+{"qid": "q264", "query": "The BBC has its own publishing division that does very well with Book publishing sub-divisions Mainstream publishers", "relevant_ids": ["pdf:Publishing"], "gt_modality": "pdf"}
+{"qid": "q265", "query": "A common sleep disorder is insomnia, which is described as difficulty falling and/or staying asleep.", "relevant_ids": ["pdf:Mental_disorder"], "gt_modality": "pdf"}
+{"qid": "q266", "query": "One prominent version in contemporary philosophy is called the language of thought hypothesis.", "relevant_ids": ["pdf:Thought"], "gt_modality": "pdf"}
+{"qid": "q267", "query": "Group portrait of Mughal rulers, from Babur to Aurangzeb, with the Mughal ancestor Timur seated in the middle.", "relevant_ids": ["pdf:Mughal_Empire"], "gt_modality": "pdf"}
+{"qid": "q268", "query": "Microscopically, each liver lobe is seen to be made up of hepatic lobules.", "relevant_ids": ["pdf:Liver"], "gt_modality": "pdf"}
+{"qid": "q269", "query": "Phonetics and phonology are branches of linguistics concerned with sounds (or the equivalent aspects of sign languages).", "relevant_ids": ["pdf:Linguistics"], "gt_modality": "pdf"}
+{"qid": "q270", "query": "3G is able to provide mobile broadband access of several Mbit/s to smartphones and mobile modems in laptop computers.", "relevant_ids": ["pdf:Mobile_phone"], "gt_modality": "pdf"}
+{"qid": "q271", "query": "2D computer graphics Computer animation Rendering Mixed reality Virtual reality Solid modeling Information can take the form of images, sound, video or other multimedia.", "relevant_ids": ["pdf:Computer_science"], "gt_modality": "pdf"}
+{"qid": "q272", "query": "Transistor radios pioneered portable AM radio and the introduction of rock and roll music into American households.", "relevant_ids": ["pdf:Rock_music"], "gt_modality": "pdf"}
+{"qid": "q273", "query": "Cattle often engage in mock fights where they test each other's strength in a non-aggressive way.", "relevant_ids": ["pdf:Cattle"], "gt_modality": "pdf"}
+{"qid": "q274", "query": "Telescopes were also a profitable sideline for Galileo, who sold them to merchants who found them useful both at sea and as items of trade.", "relevant_ids": ["pdf:Galileo_Galilei"], "gt_modality": "pdf"}
+{"qid": "q275", "query": "However, the mitochondrion has many other functions in addition to the production of ATP.", "relevant_ids": ["pdf:Mitochondrion"], "gt_modality": "pdf"}
+{"qid": "q276", "query": "Its most prominent Berber figures were Saint Augustine, the bishop of Hippo Regius (modern-day Annaba, Algeria) and his mother, Saint Monica.", "relevant_ids": ["pdf:Algeria"], "gt_modality": "pdf"}
+{"qid": "q277", "query": "Many colleges and universities also offer certificates and diplomas in business administration or management, which typically require one to two years of full-time study.", "relevant_ids": ["pdf:Management"], "gt_modality": "pdf"}
+{"qid": "q278", "query": "Stiffness and elastic strength are more dependent upon the sound wood than upon localized defects.", "relevant_ids": ["pdf:Wood"], "gt_modality": "pdf"}
+{"qid": "q279", "query": "The International System of Units (SI) unit of radioactive activity is the becquerel (Bq), named in honor of the scientist Henri Becquerel.", "relevant_ids": ["pdf:Radioactive_decay"], "gt_modality": "pdf"}
+{"qid": "q280", "query": "In China, where land acquisition measures are forceful, there has been far more extensive and rapid urbanization (54%) than in India (36%), where peasants form militant", "relevant_ids": ["pdf:Urbanization"], "gt_modality": "pdf"}
+{"qid": "q281", "query": "The old Ashmolean Museum building in Oxford, England The Capitoline Museums' significance represent a crucial moment in the development of cultural institutions.", "relevant_ids": ["pdf:Museum"], "gt_modality": "pdf"}
+{"qid": "q282", "query": "A map showing the 16 LGAs making up the Lagos Metropolitan Area Historical population Year Pop.", "relevant_ids": ["pdf:Lagos"], "gt_modality": "pdf"}
+{"qid": "q283", "query": "Immune cell functions are impaired following acute sessions of prolonged, high-intensity exercise, and some studies have found that athletes are at a higher risk for infections.", "relevant_ids": ["pdf:Exercise"], "gt_modality": "pdf"}
+{"qid": "q284", "query": "In some newer radio telescope designs, a single dish contains an array of several receivers; this is known as a focal-plane array.", "relevant_ids": ["pdf:Telescope"], "gt_modality": "pdf"}
+{"qid": "q285", "query": "With this more structured environment, the United States will continue with more access to mental health care and an increase in the overall treatment of the mentally ill.", "relevant_ids": ["pdf:Mental_health"], "gt_modality": "pdf"}
+{"qid": "q286", "query": "Printing decisively changed the way scientific knowledge was created, as well as how it was disseminated.", "relevant_ids": ["pdf:Scientific_Revolution"], "gt_modality": "pdf"}
+{"qid": "q287", "query": "In the presence of air, and especially in the presence of hydrogen peroxide, silver dissolves readily in aqueous solutions of cyanide.", "relevant_ids": ["pdf:Silver"], "gt_modality": "pdf"}
+{"qid": "q288", "query": "Lincoln suffered from \"melancholy\", a condition now thought to be clinical depression.", "relevant_ids": ["pdf:Abraham_Lincoln"], "gt_modality": "pdf"}
+{"qid": "q289", "query": "The timing of perception of a visual event, at points along the visual circuit, have been measured.", "relevant_ids": ["pdf:Perception"], "gt_modality": "pdf"}
+{"qid": "q290", "query": "The historical method comprises the techniques and guidelines by which historians use historical sources and other evidence to research and then to write history.", "relevant_ids": ["pdf:Research"], "gt_modality": "pdf"}
+{"qid": "q291", "query": "The pulp around the puncture rots and becomes bitter, making the olive unfit for eating.", "relevant_ids": ["pdf:Olive"], "gt_modality": "pdf"}
+{"qid": "q292", "query": "The Hong Kong regional government and the Chinese central government responded to the protests with many administrative measures to quell dissent.", "relevant_ids": ["pdf:Hong_Kong"], "gt_modality": "pdf"}
+{"qid": "q293", "query": "sell it much better.\" Both Lorenzo and Michelangelo were unwittingly cheated out of the real value of the piece by a middleman.", "relevant_ids": ["pdf:Michelangelo"], "gt_modality": "pdf"}
+{"qid": "q294", "query": "A houseboat is a boat that has been designed or modified to be used primarily as a home.", "relevant_ids": ["pdf:Home"], "gt_modality": "pdf"}
+{"qid": "q295", "query": "The ocean was often called the Sea of Magellan in his honor until the eighteenth century.", "relevant_ids": ["pdf:Pacific_Ocean"], "gt_modality": "pdf"}
+{"qid": "q296", "query": "The house required repairs, prompting Rembrandt to borrow money from friends, among them Jan Six.", "relevant_ids": ["pdf:Rembrandt"], "gt_modality": "pdf"}
+{"qid": "q297", "query": "The transparent epidermis layer allows light to pass through to the palisade mesophyll cells where most of the photosynthesis takes place.", "relevant_ids": ["pdf:Photosynthesis"], "gt_modality": "pdf"}
+{"qid": "q298", "query": "Comparison of AM and FM modulated radio waves In radio communication systems, information is carried across space using radio waves.", "relevant_ids": ["pdf:Radio"], "gt_modality": "pdf"}
+{"qid": "q299", "query": "Nuclides with the same atomic mass number, but different atomic and neutron numbers, are called isobars.", "relevant_ids": ["pdf:Neutron"], "gt_modality": "pdf"}
+{"qid": "q300", "query": "The cerebrum is the largest part of the brain and is divided into nearly symmetrical left and right hemispheres by a deep groove, the longitudinal fissure.", "relevant_ids": ["pdf:Human_brain"], "gt_modality": "pdf"}
+{"qid": "q301", "query": "\u2190 Lenin \u00b7 Khrushchev\u2192 Stalin's voice Stalin addresses the German Instrument of Surrender.", "relevant_ids": ["pdf:Joseph_Stalin"], "gt_modality": "pdf"}
+{"qid": "q302", "query": "Emperor Constantine presents a representation of the city of Constantinople as tribute to an enthroned Mary and baby Jesus in this church mosaic (Hagia Sophia, c.", "relevant_ids": ["pdf:Eastern_Orthodox_Church"], "gt_modality": "pdf"}
+{"qid": "q303", "query": "He accepted multiple prizes on Morcom's behalf, choosing books in Morcom's memory as prizes; and Turing also won the posthumous Christopher Morcom Science Prize, organized by Morcom's mother.", "relevant_ids": ["pdf:Alan_Turing"], "gt_modality": "pdf"}
+{"qid": "q304", "query": "Crescentic reefs are the most common shape of reef in the middle of the system, for example the reefs surrounding Lizard Island.", "relevant_ids": ["pdf:Great_Barrier_Reef"], "gt_modality": "pdf"}
+{"qid": "q305", "query": "In Albania qytez\u00eb means 'town', which is very similar to the word for city (qytet), although there is no official use of the term for any settlement.", "relevant_ids": ["pdf:Town"], "gt_modality": "pdf"}
+{"qid": "q306", "query": "Manco Capac, First Inca, 1 of 14 Portraits of Inca Kings, Probably mid-18th century.", "relevant_ids": ["pdf:Inca_Empire"], "gt_modality": "pdf"}
+{"qid": "q307", "query": "Gorski argues that the first modern nation-state was the Dutch Republic, created by a fully modern political nationalism rooted in the model of biblical nationalism.", "relevant_ids": ["pdf:Nation"], "gt_modality": "pdf"}
+{"qid": "q308", "query": "He discovered that the fields get trapped on the black hole surface.", "relevant_ids": ["pdf:Black_hole"], "gt_modality": "pdf"}
+{"qid": "q309", "query": "Seasonally, monthly mean temperatures vary from about 5 C (7 F) in the northern most regions, to less than 3 C in the southernmost areas of the Caribbean.", "relevant_ids": ["pdf:Caribbean"], "gt_modality": "pdf"}
+{"qid": "q310", "query": "From the summit of Mount Everest to its base these rock units are the Qomolangma Formation, the North Col Formation, and the Rongbuk Formation.", "relevant_ids": ["pdf:Mount_Everest"], "gt_modality": "pdf"}
+{"qid": "q311", "query": "In Great Britain and the Commonwealth countries, the British tradition of social anthropology tends to dominate.", "relevant_ids": ["pdf:Anthropology"], "gt_modality": "pdf"}
+{"qid": "q312", "query": "Early scholarship on Taoism classified these terms as Philosophical Taoism and Religious Taoism, respectively.", "relevant_ids": ["pdf:Taoism"], "gt_modality": "pdf"}
+{"qid": "q313", "query": "Robotic surgery makes use of robotics such as the Da Vinci or the ZEUS robotic surgical systems, to remotely control endoscopic or minimally-invasive instruments.", "relevant_ids": ["pdf:Surgery"], "gt_modality": "pdf"}
+{"qid": "q314", "query": "It is this relationship that makes all film storytelling possible.", "relevant_ids": ["pdf:Film"], "gt_modality": "pdf"}
+{"qid": "q315", "query": "Handwritten Quran attributed to Ali, written in Kufic script on parchment made from deer skin, and endowed by Safavid king Abbas the Great.", "relevant_ids": ["pdf:Quran"], "gt_modality": "pdf"}
+{"qid": "q316", "query": "For some African Americans, jazz has drawn attention to African-American contributions to culture and history.", "relevant_ids": ["pdf:Jazz"], "gt_modality": "pdf"}
+{"qid": "q317", "query": "This was the Master Mason's House, later called Faraday House, and now No.", "relevant_ids": ["pdf:Michael_Faraday"], "gt_modality": "pdf"}
+{"qid": "q318", "query": "During the Middle English period, the use of regional dialects in writing proliferated, and dialect traits were even used for effect by authors such as Chaucer.", "relevant_ids": ["pdf:English_language"], "gt_modality": "pdf"}
+{"qid": "q319", "query": "Traditional irrigation channel in Switzerland, collecting water from the high Alps Irrigation is underway by pump-enabled extraction directly from the Gumti, seen in the background, in Comilla, Bangladesh.", "relevant_ids": ["pdf:Irrigation"], "gt_modality": "pdf"}
+{"qid": "q320", "query": "327) theft by or from person having special property or interest (s.", "relevant_ids": ["pdf:Theft"], "gt_modality": "pdf"}
+{"qid": "q321", "query": "Roman theatre of Benevento Greek Theatre of Morgantina and the most famous Greek Theatre of Taormina, amply demonstrate this.", "relevant_ids": ["pdf:Theatre"], "gt_modality": "pdf"}
+{"qid": "q322", "query": "This department is responsible for the administration of professional nursing practice, research, and policy for the hospital.", "relevant_ids": ["pdf:Hospital"], "gt_modality": "pdf"}
+{"qid": "q323", "query": "Area of the human body surface innervated by each spinal nerve Earthworm nervous system.", "relevant_ids": ["pdf:Nervous_system"], "gt_modality": "pdf"}
+{"qid": "q324", "query": "This motion is the most obscure, not involving physical movement but a fundamental change in the universe's nature.", "relevant_ids": ["pdf:Motion"], "gt_modality": "pdf"}
+{"qid": "q325", "query": "Table salt is a refined salt containing about 97 to 99 percent sodium chloride.", "relevant_ids": ["pdf:Salt"], "gt_modality": "pdf"}
+{"qid": "q326", "query": "Her mother, Ana Franca, was the wife of a Madrid innkeeper; they apparently concealed it from her husband, but Cervantes acknowledged paternity.", "relevant_ids": ["pdf:Miguel_de_Cervantes"], "gt_modality": "pdf"}
+{"qid": "q327", "query": "The company had several subdivisions and Tesla worked at the Soci\u00e9t\u00e9 Electrique Edison, the division in the Ivry-sur-Seine suburb of Paris, in charge of installing the lighting system.", "relevant_ids": ["pdf:Nikola_Tesla"], "gt_modality": "pdf"}
+{"qid": "q328", "query": "Such questions were affected by the positive connotations associated with the term Europe by its users.", "relevant_ids": ["pdf:Europe"], "gt_modality": "pdf"}
+{"qid": "q329", "query": "Cleisthenes again reformed the Athenian constitution and set it on a democratic footing in 508 BC.", "relevant_ids": ["pdf:Constitution"], "gt_modality": "pdf"}
+{"qid": "q330", "query": "In the 19th century, through contact with Western academics and missionaries, Zoroastrianism experienced a massive theological change that still affects it today.", "relevant_ids": ["pdf:Zoroastrianism"], "gt_modality": "pdf"}
+{"qid": "q331", "query": "However, if the original series diverges, then the grouped series do not necessarily diverge, as in this example of Grandi's series above.", "relevant_ids": ["pdf:Series_(mathematics)"], "gt_modality": "pdf"}
+{"qid": "q332", "query": "Fran\u00e7ois Quesnay, one of the leaders of the physiocratic school of thought David Hume was a friend and contemporary of Smith's.", "relevant_ids": ["pdf:Adam_Smith"], "gt_modality": "pdf"}
+{"qid": "q333", "query": "Anesthesia is a combination of the endpoints (discussed above) that are reached by drugs acting on different but overlapping sites in the central nervous system.", "relevant_ids": ["pdf:Anesthesia"], "gt_modality": "pdf"}
+{"qid": "q334", "query": "Human hair can absorb and emit light across a wide range of wavelengths.", "relevant_ids": ["pdf:Hair"], "gt_modality": "pdf"}
+{"qid": "q335", "query": "Because of the hazards of a vacuum, astronauts must wear a pressurized space suit while outside their spacecraft.", "relevant_ids": ["pdf:Outer_space"], "gt_modality": "pdf"}
+{"qid": "q336", "query": "Probability is used to design games of chance so that casinos can make a guaranteed profit, yet provide payouts to players that are frequent enough to encourage continued play.", "relevant_ids": ["pdf:Probability"], "gt_modality": "pdf"}
+{"qid": "q337", "query": "Argument \u03c6 and modulus r locate a point in the complex plane.", "relevant_ids": ["pdf:Complex_number"], "gt_modality": "pdf"}
+{"qid": "q338", "query": "The term \"drink\" is theoretically neutral, but often is used in a way that suggests alcoholic content.", "relevant_ids": ["pdf:Drink"], "gt_modality": "pdf"}
+{"qid": "q339", "query": "Even experienced storm observers may not be able to tell the difference between a low-hanging cloud and a wedge tornado from a distance.", "relevant_ids": ["pdf:Tornado"], "gt_modality": "pdf"}
+{"qid": "q340", "query": "The rebuilding of the city after the siege of Tenochtitlan was accomplished by the abundant indigenous labor in the surrounding area.", "relevant_ids": ["pdf:Mexico_City"], "gt_modality": "pdf"}
+{"qid": "q341", "query": "Copernicus's maternal uncle, Lucas Watzenrode the Younger death three years later.", "relevant_ids": ["pdf:Nicolaus_Copernicus"], "gt_modality": "pdf"}
+{"qid": "q342", "query": "A Newtonian liquid exhibits a linear strain/stress curve, meaning its viscosity is independent of time, shear rate, or shear-rate history.", "relevant_ids": ["pdf:Liquid"], "gt_modality": "pdf"}
+{"qid": "q343", "query": "The Ionian Revolt constituted the first major conflict between Greece and the Achaemenid Empire, and as such represents the first phase of the Greco-Persian Wars.", "relevant_ids": ["pdf:Achaemenid_Empire"], "gt_modality": "pdf"}
+{"qid": "q344", "query": "After his invasion, he completely sacked and looted Delhi, carrying away immense wealth including the Peacock Throne, the Daria-i-Noor, and Koh-i-Noor.", "relevant_ids": ["pdf:Delhi"], "gt_modality": "pdf"}
+{"qid": "q345", "query": "Challenges facing separationist secularism include how the government should regulate secular activities of religious groups and how to govern separately from religion when citizens, including government employees, are religious.", "relevant_ids": ["pdf:Secularism"], "gt_modality": "pdf"}
+{"qid": "q346", "query": "Tolstoy's son, Count Lev Lvovich Tolstoy, settled in Sweden and married a Swedish woman, and their descendants with family names including Tolstoy, Paus and Ceder still live in Sweden.", "relevant_ids": ["pdf:Leo_Tolstoy"], "gt_modality": "pdf"}
+{"qid": "q347", "query": "This outlook holds that beauty encompasses all that is aesthetically commendable and serves as a unifying concept of the whole domain of aesthetics.", "relevant_ids": ["pdf:Aesthetics"], "gt_modality": "pdf"}
+{"qid": "q348", "query": "Ancestor worship is an important basic concept in nearly all African religions.", "relevant_ids": ["pdf:African_traditional_religions"], "gt_modality": "pdf"}
+{"qid": "q349", "query": "In computability theory, a general recursive function is a partial function from the integers to the integers whose values can be computed by an algorithm (roughly speaking).", "relevant_ids": ["pdf:Function_(mathematics)"], "gt_modality": "pdf"}
+{"qid": "q350", "query": "As a result, many assumed that the spoken Malay of Johor and", "relevant_ids": ["pdf:Malay_language"], "gt_modality": "pdf"}
+{"qid": "q351", "query": "Many fine chemicals are prepared via catalysis; methods include those of heavy industry as well as more specialized processes that would be prohibitively expensive on a large scale.", "relevant_ids": ["pdf:Catalysis"], "gt_modality": "pdf"}
+{"qid": "q352", "query": "Taken together these theories became the basis for what would later be called classical physics.", "relevant_ids": ["pdf:Physics"], "gt_modality": "pdf"}
+{"qid": "q353", "query": "Data also indicates a potential difference in snout-eye measurements between the three, and a significant difference in fluke-anus length between the Chilean population and pygmy blue whales.", "relevant_ids": ["pdf:Blue_whale"], "gt_modality": "pdf"}
+{"qid": "q354", "query": "For example, Maimonides, the Andalusi Jewish philosopher, authored works in Judeo-Arabic\u2014Arabic written in Hebrew script.", "relevant_ids": ["pdf:Arabic"], "gt_modality": "pdf"}
+{"qid": "q355", "query": "First space station First interstellar space flight Farthest from Earth Targets of exploration The Sun Mercury", "relevant_ids": ["pdf:Space_exploration"], "gt_modality": "pdf"}
+{"qid": "q356", "query": "At the Battle of Chaeronea, Philip commanded the right wing and his generals and Alexander led the left.", "relevant_ids": ["pdf:Alexander_the_Great"], "gt_modality": "pdf"}
+{"qid": "q357", "query": "One might argue though that for a human to consciously define a pattern, for example a nucleotide, naturally involves conscious information processing.", "relevant_ids": ["pdf:Information"], "gt_modality": "pdf"}
+{"qid": "q358", "query": "The drag force, \ud835\udc39\ud835\udc37 , is dependent on the square of velocity and is given as Quantities that are dependent on velocity Momentum Kinetic energy Drag (fluid resistance)", "relevant_ids": ["pdf:Velocity"], "gt_modality": "pdf"}
+{"qid": "q359", "query": "Animation explaining stimulated emission and the laser principle An atom has discrete or quantum energy levels.", "relevant_ids": ["pdf:Laser"], "gt_modality": "pdf"}
+{"qid": "q360", "query": "All Feynman diagrams in the model are built from combinations of these vertices.", "relevant_ids": ["pdf:Standard_Model"], "gt_modality": "pdf"}
+{"qid": "q361", "query": "Europa is often considered an icy planet, though, because its surface ice layer makes it difficult to study its interior.", "relevant_ids": ["pdf:Planet"], "gt_modality": "pdf"}
+{"qid": "q362", "query": "With the Temenggong's help, Raffles managed to smuggle Tengku Long back into Singapore.", "relevant_ids": ["pdf:Singapore"], "gt_modality": "pdf"}
+{"qid": "q363", "query": "These are predominantly Greek, except for the Uranian natural satellites, which are named after Shakespearean characters.", "relevant_ids": ["pdf:Natural_satellite"], "gt_modality": "pdf"}
+{"qid": "q364", "query": "World Athletics, the sport's governing body, defines athletics in six disciplines: track and field, road running, race walking, cross country running, mountain running, and trail running.", "relevant_ids": ["pdf:Sport_of_athletics"], "gt_modality": "pdf"}
+{"qid": "q365", "query": "Redesign \u2013 any or all stages in the design process repeated (with corrections made) at any time before, during, or after production.", "relevant_ids": ["pdf:Design"], "gt_modality": "pdf"}
+{"qid": "q366", "query": "Sports organizations are involved in producing, facilitating, promoting, or organizing any activity, experience, or business enterprise focused on sports.", "relevant_ids": ["pdf:Business"], "gt_modality": "pdf"}
+{"qid": "q367", "query": "Unlike the Presocratics, Socrates was less concerned with metaphysical theories and more focused on moral philosophy.", "relevant_ids": ["pdf:History_of_philosophy"], "gt_modality": "pdf"}
+{"qid": "q368", "query": "Shoreline erosion, which occurs on both exposed and sheltered coasts, primarily occurs through the action of currents and waves but sea level (tidal) change can also play a role.", "relevant_ids": ["pdf:Erosion"], "gt_modality": "pdf"}
+{"qid": "q369", "query": "ongoing surveillance for the relevant disease following introduction of a new vaccine 3.", "relevant_ids": ["pdf:Vaccine"], "gt_modality": "pdf"}
+{"qid": "q370", "query": "It is a form of social learning that can take various forms, depending on different processes.", "relevant_ids": ["pdf:Learning"], "gt_modality": "pdf"}
+{"qid": "q371", "query": "The Amadis eventually became the archetypical romance, in contrast with the modern novel which began to be developed in the 17th century.", "relevant_ids": ["pdf:Novel"], "gt_modality": "pdf"}
+{"qid": "q372", "query": "In the early 20th century different views emerged on how artistic works of Impressionism should be exhibited to the general public.", "relevant_ids": ["pdf:Impressionism"], "gt_modality": "pdf"}
+{"qid": "q373", "query": "Literally \"beautiful singing\", bel canto opera derives from the Italian stylistic singing school of the same name.", "relevant_ids": ["pdf:Opera"], "gt_modality": "pdf"}
+{"qid": "q374", "query": "The MAR produces basaltic volcanoes in Eyjafjallaj\u00f6kull, Iceland, and pillow lava on the ocean floor.", "relevant_ids": ["pdf:Atlantic_Ocean"], "gt_modality": "pdf"}
+{"qid": "q375", "query": "Incense sticks and candles were, and are, commonly used to measure time in temples and churches across the globe.", "relevant_ids": ["pdf:Time"], "gt_modality": "pdf"}
+{"qid": "q376", "query": "Arrangements were likely made at that time for Beethoven to study with Haydn.", "relevant_ids": ["pdf:Ludwig_van_Beethoven"], "gt_modality": "pdf"}
+{"qid": "q377", "query": "Freud gave a speech on the interpretation of dreams, which had an enthusiastic reception.", "relevant_ids": ["pdf:Sigmund_Freud"], "gt_modality": "pdf"}
+{"qid": "q378", "query": "Windward sides face the east to northeast trade winds and receive much more rainfall; leeward sides are drier and sunnier, with less rain and less cloud cover.", "relevant_ids": ["pdf:Rain"], "gt_modality": "pdf"}
+{"qid": "q379", "query": "Hunley became the first military submarine to sink an enemy vessel, the Union sloop-of-war USS Housatonic, using a gun-powder-filled keg on a spar as a torpedo charge.", "relevant_ids": ["pdf:Submarine"], "gt_modality": "pdf"}
+{"qid": "q380", "query": "The three relatively well-known allotropes of carbon are amorphous carbon, graphite, and diamond.", "relevant_ids": ["pdf:Carbon"], "gt_modality": "pdf"}
+{"qid": "q381", "query": "An interior of a branch of National Westminster Bank on Castle Street, Liverpool This 15th-century painting depicts money-dealers at a banca (bench) during the Cleansing of the Temple.", "relevant_ids": ["pdf:Bank"], "gt_modality": "pdf"}
+{"qid": "q382", "query": "Patronymic systems: apart from their given name, people are described by their patronymics, that is, given names (not surnames) of parents or other ancestors.", "relevant_ids": ["pdf:Personal_name"], "gt_modality": "pdf"}
+{"qid": "q383", "query": "According to tradition, Vyasa is the compiler of the Vedas, who arranged the four kinds of mantras into four Samhitas.", "relevant_ids": ["pdf:Vedas"], "gt_modality": "pdf"}
+{"qid": "q384", "query": "Shortly afterward, Armstrong was invited to go to New York City to play with the Fletcher Henderson Orchestra, the top African-American band of the time.", "relevant_ids": ["pdf:Louis_Armstrong"], "gt_modality": "pdf"}
+{"qid": "q385", "query": "Arabic is also widely used, sometimes as an abjad, as with Urdu and Persian, and sometimes as a complete alphabet, as with Kurdish and Uyghur.", "relevant_ids": ["pdf:Alphabet"], "gt_modality": "pdf"}
+{"qid": "q386", "query": "Gomokuzushi (Kansai-style sushi) consists of cooked or uncooked ingredients mixed in the body of rice.", "relevant_ids": ["pdf:Sushi"], "gt_modality": "pdf"}
+{"qid": "q387", "query": "Gandhi's uncle Tulsidas also tried to dissuade his nephew, but Gandhi wanted to go.", "relevant_ids": ["pdf:Mahatma_Gandhi"], "gt_modality": "pdf"}
+{"qid": "q388", "query": "During the Epi-Classic, Nahua peoples began moving south into Mesoamerica, and became politically and culturally dominant in central Mexico.", "relevant_ids": ["pdf:Mexico"], "gt_modality": "pdf"}
+{"qid": "q389", "query": "Due to these very high figures, nitrogen has no simple cationic chemistry.", "relevant_ids": ["pdf:Nitrogen"], "gt_modality": "pdf"}
+{"qid": "q390", "query": "Moreover, flywheels leak energy fairly quickly and affect a vehicle's steering through the gyroscopic effect.", "relevant_ids": ["pdf:Vehicle"], "gt_modality": "pdf"}
+{"qid": "q391", "query": "It took some time for these to be viewed as wholly different from Latin however.", "relevant_ids": ["pdf:Latin"], "gt_modality": "pdf"}
+{"qid": "q392", "query": "Instead, on 22 May, Elizabeth was moved from the Tower to Woodstock Palace, where she was to spend almost a year under house arrest in the charge of Henry Bedingfeld.", "relevant_ids": ["pdf:Elizabeth_I"], "gt_modality": "pdf"}
+{"qid": "q393", "query": "Even though the Roman Republic contributed significantly to many aspects of democracy, only a fraction of Romans were citizens with votes in elections for magistrates.", "relevant_ids": ["pdf:Democracy"], "gt_modality": "pdf"}
+{"qid": "q394", "query": "The black hole (with zero electric charge) is an elegant example of a region completely \"filled\" with vacuum, but still showing a strong curvature.", "relevant_ids": ["pdf:Vacuum"], "gt_modality": "pdf"}
+{"qid": "q395", "query": "(b) shows hydrogen's antibonding orbital, which is higher in energy and is normally not occupied by any electrons.", "relevant_ids": ["pdf:Hydrogen"], "gt_modality": "pdf"}
+{"qid": "q396", "query": "Everyone assumes that we have direct introspective acquaintance with our thinking activity as such, with our consciousness as something inward and contrasted with the outer objects which it knows.", "relevant_ids": ["pdf:Consciousness"], "gt_modality": "pdf"}
+{"qid": "q397", "query": "The Lincoln Longwool was improved by Bakewell, and, in turn, the Lincoln was used to Medieval husbandry Columbian exchange Agricultural Revolution", "relevant_ids": ["pdf:Animal_husbandry"], "gt_modality": "pdf"}
+{"qid": "q398", "query": "The early modern period experienced an influx of European traders and missionaries into the region.", "relevant_ids": ["pdf:Early_modern_period"], "gt_modality": "pdf"}
+{"qid": "q399", "query": "Disability was also common among individuals of high status in ancient Greece.", "relevant_ids": ["pdf:Disability"], "gt_modality": "pdf"}
+{"qid": "q400", "query": "a pizza", "relevant_ids": ["pdf:Pizza", "img:COCO_val2014_000000273469.jpg", "img:COCO_val2014_000000448897.jpg", "img:COCO_val2014_000000035146.jpg", "img:COCO_val2014_000000431398.jpg", "img:COCO_val2014_000000171483.jpg", "img:COCO_val2014_000000156687.jpg", "img:COCO_val2014_000000561699.jpg", "img:COCO_val2014_000000171199.jpg", "img:COCO_val2014_000000057283.jpg", "img:COCO_val2014_000000095297.jpg", "img:COCO_val2014_000000477466.jpg", "img:COCO_val2014_000000275611.jpg", "img:COCO_val2014_000000260618.jpg", "img:COCO_val2014_000000019957.jpg", "img:COCO_val2014_000000240960.jpg", "img:COCO_val2014_000000116413.jpg", "img:COCO_val2014_000000402433.jpg", "img:COCO_val2014_000000072004.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q401", "query": "riding a bicycle", "relevant_ids": ["pdf:Bicycle", "img:COCO_val2014_000000297372.jpg", "img:COCO_val2014_000000312341.jpg", "img:COCO_val2014_000000175831.jpg", "img:COCO_val2014_000000084540.jpg", "img:COCO_val2014_000000244455.jpg", "img:COCO_val2014_000000159233.jpg", "img:COCO_val2014_000000011340.jpg", "img:COCO_val2014_000000453481.jpg", "img:COCO_val2014_000000092081.jpg", "img:COCO_val2014_000000142537.jpg", "img:COCO_val2014_000000308358.jpg", "img:COCO_val2014_000000146701.jpg", "img:COCO_val2014_000000207853.jpg", "img:COCO_val2014_000000361472.jpg", "img:COCO_val2014_000000142774.jpg", "img:COCO_val2014_000000139969.jpg", "img:COCO_val2014_000000310103.jpg", "img:COCO_val2014_000000540636.jpg", "img:COCO_val2014_000000565374.jpg", "img:COCO_val2014_000000284954.jpg", "img:COCO_val2014_000000325768.jpg", "img:COCO_val2014_000000239988.jpg", "img:COCO_val2014_000000326911.jpg", "img:COCO_val2014_000000007816.jpg", "img:COCO_val2014_000000087356.jpg", "img:COCO_val2014_000000468405.jpg", "img:COCO_val2014_000000005879.jpg", "img:COCO_val2014_000000049683.jpg", "img:COCO_val2014_000000402433.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q402", "query": "a train on railway tracks", "relevant_ids": ["pdf:Railway", "img:COCO_val2014_000000491106.jpg", "img:COCO_val2014_000000221213.jpg", "img:COCO_val2014_000000567315.jpg", "img:COCO_val2014_000000321725.jpg", "img:COCO_val2014_000000458790.jpg", "img:COCO_val2014_000000576412.jpg", "img:COCO_val2014_000000426268.jpg", "img:COCO_val2014_000000526353.jpg", "img:COCO_val2014_000000281660.jpg", "img:COCO_val2014_000000405355.jpg", "img:COCO_val2014_000000514722.jpg", "img:COCO_val2014_000000381658.jpg", "img:COCO_val2014_000000241297.jpg", "img:COCO_val2014_000000146836.jpg", "img:COCO_val2014_000000486694.jpg", "img:COCO_val2014_000000085328.jpg", "img:COCO_val2014_000000018771.jpg", "img:COCO_val2014_000000563665.jpg", "img:COCO_val2014_000000493395.jpg", "img:COCO_val2014_000000337506.jpg", "img:COCO_val2014_000000002894.jpg", "img:COCO_val2014_000000022646.jpg", "img:COCO_val2014_000000025747.jpg", "img:COCO_val2014_000000419624.jpg", "img:COCO_val2014_000000574057.jpg", "img:COCO_val2014_000000287725.jpg", "img:COCO_val2014_000000153832.jpg", "img:COCO_val2014_000000275488.jpg", "img:COCO_val2014_000000280211.jpg", "img:COCO_val2014_000000491835.jpg", "img:COCO_val2014_000000256195.jpg", "img:COCO_val2014_000000515022.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q403", "query": "an airplane", "relevant_ids": ["pdf:Airplane", "img:COCO_val2014_000000501502.jpg", "img:COCO_val2014_000000567053.jpg", "img:COCO_val2014_000000309836.jpg", "img:COCO_val2014_000000421471.jpg", "img:COCO_val2014_000000494179.jpg", "img:COCO_val2014_000000293011.jpg", "img:COCO_val2014_000000574785.jpg", "img:COCO_val2014_000000497878.jpg", "img:COCO_val2014_000000255096.jpg", "img:COCO_val2014_000000389655.jpg", "img:COCO_val2014_000000316365.jpg", "img:COCO_val2014_000000551650.jpg", "img:COCO_val2014_000000469174.jpg", "img:COCO_val2014_000000511363.jpg", "img:COCO_val2014_000000359278.jpg", "img:COCO_val2014_000000018975.jpg", "img:COCO_val2014_000000418106.jpg", "img:COCO_val2014_000000349804.jpg", "img:COCO_val2014_000000146986.jpg", "img:COCO_val2014_000000570001.jpg", "img:COCO_val2014_000000323709.jpg", "img:COCO_val2014_000000147027.jpg", "img:COCO_val2014_000000540697.jpg", "img:COCO_val2014_000000254104.jpg", "img:COCO_val2014_000000180411.jpg", "img:COCO_val2014_000000218853.jpg", "img:COCO_val2014_000000283498.jpg", "img:COCO_val2014_000000466347.jpg", "img:COCO_val2014_000000504378.jpg", "img:COCO_val2014_000000488278.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q404", "query": "playing football", "relevant_ids": ["pdf:Football", "img:COCO_val2014_000000367673.jpg", "img:COCO_val2014_000000144694.jpg", "img:COCO_val2014_000000126098.jpg", "img:COCO_val2014_000000122413.jpg", "img:COCO_val2014_000000451014.jpg", "img:COCO_val2014_000000065383.jpg", "img:COCO_val2014_000000003488.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q405", "query": "a cup of coffee", "relevant_ids": ["pdf:Coffee", "img:COCO_val2014_000000389429.jpg", "img:COCO_val2014_000000206922.jpg", "img:COCO_val2014_000000383549.jpg", "img:COCO_val2014_000000314690.jpg", "img:COCO_val2014_000000118363.jpg", "img:COCO_val2014_000000007241.jpg", "img:COCO_val2014_000000023446.jpg", "img:COCO_val2014_000000037688.jpg", "img:COCO_val2014_000000434179.jpg", "img:COCO_val2014_000000414289.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q406", "query": "a cup of tea", "relevant_ids": ["pdf:Tea", "img:COCO_val2014_000000108431.jpg", "img:COCO_val2014_000000459449.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q407", "query": "taking photographs with a camera", "relevant_ids": ["pdf:Photography", "img:COCO_val2014_000000285451.jpg", "img:COCO_val2014_000000132389.jpg", "img:COCO_val2014_000000312341.jpg", "img:COCO_val2014_000000117527.jpg", "img:COCO_val2014_000000197756.jpg", "img:COCO_val2014_000000065088.jpg", "img:COCO_val2014_000000512879.jpg", "img:COCO_val2014_000000418944.jpg", "img:COCO_val2014_000000398076.jpg", "img:COCO_val2014_000000189855.jpg", "img:COCO_val2014_000000032151.jpg", "img:COCO_val2014_000000340844.jpg", "img:COCO_val2014_000000125076.jpg", "img:COCO_val2014_000000512307.jpg", "img:COCO_val2014_000000332777.jpg", "img:COCO_val2014_000000316464.jpg", "img:COCO_val2014_000000008532.jpg", "img:COCO_val2014_000000092776.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q408", "query": "tomatoes", "relevant_ids": ["pdf:Tomato", "img:COCO_val2014_000000448897.jpg", "img:COCO_val2014_000000440023.jpg", "img:COCO_val2014_000000240960.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q409", "query": "chocolate", "relevant_ids": ["pdf:Chocolate", "img:COCO_val2014_000000314965.jpg", "img:COCO_val2014_000000008196.jpg", "img:COCO_val2014_000000576067.jpg", "img:COCO_val2014_000000333156.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q410", "query": "the ocean", "relevant_ids": ["pdf:Ocean", "img:COCO_val2014_000000374848.jpg", "img:COCO_val2014_000000283659.jpg", "img:COCO_val2014_000000546298.jpg", "img:COCO_val2014_000000463785.jpg", "img:COCO_val2014_000000077184.jpg", "img:COCO_val2014_000000577033.jpg", "img:COCO_val2014_000000553306.jpg", "img:COCO_val2014_000000019962.jpg", "img:COCO_val2014_000000181462.jpg", "img:COCO_val2014_000000378116.jpg", "img:COCO_val2014_000000001987.jpg", "img:COCO_val2014_000000145542.jpg", "img:COCO_val2014_000000037038.jpg", "img:COCO_val2014_000000274066.jpg", "img:COCO_val2014_000000156704.jpg", "img:COCO_val2014_000000058800.jpg", "img:COCO_val2014_000000499198.jpg", "img:COCO_val2014_000000193474.jpg", "img:COCO_val2014_000000360661.jpg", "img:COCO_val2014_000000133470.jpg", "img:COCO_val2014_000000317070.jpg", "img:COCO_val2014_000000364126.jpg", "img:COCO_val2014_000000561979.jpg", "img:COCO_val2014_000000173109.jpg", "img:COCO_val2014_000000493102.jpg", "img:COCO_val2014_000000283277.jpg", "img:COCO_val2014_000000496485.jpg", "img:COCO_val2014_000000429170.jpg", "img:COCO_val2014_000000196841.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q411", "query": "a river", "relevant_ids": ["pdf:River", "img:COCO_val2014_000000336340.jpg", "img:COCO_val2014_000000577033.jpg", "img:COCO_val2014_000000235192.jpg", "img:COCO_val2014_000000516750.jpg", "img:COCO_val2014_000000117432.jpg", "img:COCO_val2014_000000489025.jpg", "img:COCO_val2014_000000424940.jpg", "img:COCO_val2014_000000514722.jpg", "img:COCO_val2014_000000018771.jpg", "img:COCO_val2014_000000440037.jpg", "img:COCO_val2014_000000536034.jpg", "img:COCO_val2014_000000400803.jpg", "img:COCO_val2014_000000167347.jpg", "img:COCO_val2014_000000276254.jpg", "img:COCO_val2014_000000548095.jpg", "img:COCO_val2014_000000434192.jpg", "img:COCO_val2014_000000112342.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q412", "query": "playing a guitar", "relevant_ids": ["pdf:Guitar", "img:COCO_val2014_000000400916.jpg", "img:COCO_val2014_000000207634.jpg"], "gt_modality": "image,pdf"}
+{"qid": "q413", "query": "person eating something.", "relevant_ids": ["vid:MRZ44"], "gt_modality": "video", "start": 9.6, "end": 15.3}
+{"qid": "q414", "query": "person watches the television.", "relevant_ids": ["vid:GG3K5"], "gt_modality": "video", "start": 19.5, "end": 31.0}
+{"qid": "q415", "query": "a person is putting a towel on a towel rack.", "relevant_ids": ["vid:6C0BK"], "gt_modality": "video", "start": 0.3, "end": 7.8}
+{"qid": "q416", "query": "person put on a pair of shoes.", "relevant_ids": ["vid:00T1E"], "gt_modality": "video", "start": 4.3, "end": 12.0}
+{"qid": "q417", "query": "the person closes the laptop.", "relevant_ids": ["vid:TAQ25"], "gt_modality": "video", "start": 11.6, "end": 17.7}
+{"qid": "q418", "query": "the same person opens a bag.", "relevant_ids": ["vid:4ZJXR"], "gt_modality": "video", "start": 2.4, "end": 10.6}
+{"qid": "q419", "query": "person grabs a plate that is sitting on the table.", "relevant_ids": ["vid:LPKPO"], "gt_modality": "video", "start": 0.0, "end": 17.1}
+{"qid": "q420", "query": "a person takes a pillow off a shelf.", "relevant_ids": ["vid:1L5D3"], "gt_modality": "video", "start": 2.9, "end": 10.0}
+{"qid": "q421", "query": "person walk through a open doorway.", "relevant_ids": ["vid:GN0M8"], "gt_modality": "video", "start": 21.0, "end": 26.0}
+{"qid": "q422", "query": "the person turns the overhead light on.", "relevant_ids": ["vid:4CAB5"], "gt_modality": "video", "start": 6.7, "end": 13.0}
+{"qid": "q423", "query": "a person closes the door to outside.", "relevant_ids": ["vid:D0Y4L"], "gt_modality": "video", "start": 0.0, "end": 5.9}
+{"qid": "q424", "query": "person putting clothes.", "relevant_ids": ["vid:YACA8"], "gt_modality": "video", "start": 3.4, "end": 11.8}
+{"qid": "q425", "query": "the person looks back down at the picture.", "relevant_ids": ["vid:0DD62"], "gt_modality": "video", "start": 0.0, "end": 7.9}
+{"qid": "q426", "query": "person takes several pictures of different things in the room.", "relevant_ids": ["vid:YQT32"], "gt_modality": "video", "start": 17.8, "end": 27.2}
+{"qid": "q427", "query": "there is a person looking out a bathroom window.", "relevant_ids": ["vid:QVBTC"], "gt_modality": "video", "start": 0.0, "end": 12.6}
+{"qid": "q428", "query": "person pick up a sandwich to eat.", "relevant_ids": ["vid:ICQUJ"], "gt_modality": "video", "start": 14.4, "end": 22.0}
+{"qid": "q429", "query": "person puts it on a table.", "relevant_ids": ["vid:XKU2U"], "gt_modality": "video", "start": 19.2, "end": 26.5}
+{"qid": "q430", "query": "a person is sneezing.", "relevant_ids": ["vid:YPRUL"], "gt_modality": "video", "start": 0.0, "end": 8.1}
+{"qid": "q431", "query": "a person was looking at a book.", "relevant_ids": ["vid:OVFR0"], "gt_modality": "video", "start": 0.0, "end": 8.5}
+{"qid": "q432", "query": "person opens a laptop.", "relevant_ids": ["vid:UETQS"], "gt_modality": "video", "start": 1.4, "end": 11.2}
+{"qid": "q433", "query": "the person puts the camera down.", "relevant_ids": ["vid:OU3XH"], "gt_modality": "video", "start": 14.0, "end": 18.7}
+{"qid": "q434", "query": "one person runs into the bathroom grasping a pillow.", "relevant_ids": ["vid:T06AT"], "gt_modality": "video", "start": 0.0, "end": 13.4}
+{"qid": "q435", "query": "person opens a laptop up.", "relevant_ids": ["vid:AB2V6"], "gt_modality": "video", "start": 20.0, "end": 25.2}
+{"qid": "q436", "query": "person puts the bag on the table.", "relevant_ids": ["vid:RVVDR"], "gt_modality": "video", "start": 7.9, "end": 15.0}
+{"qid": "q437", "query": "person turns the light off.", "relevant_ids": ["vid:MZZK2"], "gt_modality": "video", "start": 6.6, "end": 10.9}
+{"qid": "q438", "query": "person putting a blanket on the table.", "relevant_ids": ["vid:735W9"], "gt_modality": "video", "start": 16.8, "end": 23.8}
+{"qid": "q439", "query": "person sit down in a chair at a desk.", "relevant_ids": ["vid:2P7A9"], "gt_modality": "video", "start": 20.9, "end": 30.3}
+{"qid": "q440", "query": "person starts undressing.", "relevant_ids": ["vid:L0QNM"], "gt_modality": "video", "start": 17.5, "end": 28.5}
+{"qid": "q441", "query": "person throws it on the floor.", "relevant_ids": ["vid:YHXU9"], "gt_modality": "video", "start": 14.2, "end": 18.7}
+{"qid": "q442", "query": "a person is undressing in their bedroom.", "relevant_ids": ["vid:GA7SB"], "gt_modality": "video", "start": 23.2, "end": 29.7}
+{"qid": "q443", "query": "person gets a drink from a red cup.", "relevant_ids": ["vid:AWN1C"], "gt_modality": "video", "start": 27.0, "end": 39.0}
+{"qid": "q444", "query": "the person takes a broom.", "relevant_ids": ["vid:USPJK"], "gt_modality": "video", "start": 17.7, "end": 23.9}
+{"qid": "q445", "query": "a person plays with a phone.", "relevant_ids": ["vid:6H78U"], "gt_modality": "video", "start": 0.0, "end": 12.7}
+{"qid": "q446", "query": "the person turns the light off.", "relevant_ids": ["vid:KA09C"], "gt_modality": "video", "start": 27.2, "end": 32.0}
+{"qid": "q447", "query": "person fixing his hair.", "relevant_ids": ["vid:6B2FN"], "gt_modality": "video", "start": 0.0, "end": 6.2}
+{"qid": "q448", "query": "the person pours themselves a glass of water.", "relevant_ids": ["vid:2AIP4"], "gt_modality": "video", "start": 6.5, "end": 17.2}
+{"qid": "q449", "query": "one person is sitting on the sofa.", "relevant_ids": ["vid:OQSXX"], "gt_modality": "video", "start": 0.0, "end": 7.6}
+{"qid": "q450", "query": "person opens up the laptop.", "relevant_ids": ["vid:O1LMX"], "gt_modality": "video", "start": 11.5, "end": 18.8}
+{"qid": "q451", "query": "a person throws two shoes down the stairs.", "relevant_ids": ["vid:5R7VN"], "gt_modality": "video", "start": 0.9, "end": 10.7}
+{"qid": "q452", "query": "person sits in a chair.", "relevant_ids": ["vid:LXEPT"], "gt_modality": "video", "start": 0.0, "end": 6.8}
+{"qid": "q453", "query": "a person opens the door.", "relevant_ids": ["vid:3W1GP"], "gt_modality": "video", "start": 0.0, "end": 2.6}
+{"qid": "q454", "query": "person opens the closet.", "relevant_ids": ["vid:JCT0K"], "gt_modality": "video", "start": 0.1, "end": 6.2}
+{"qid": "q455", "query": "person looks out the window.", "relevant_ids": ["vid:NO443"], "gt_modality": "video", "start": 0.0, "end": 9.4}
+{"qid": "q456", "query": "person begings to drink a glass of water.", "relevant_ids": ["vid:TEV5K"], "gt_modality": "video", "start": 7.1, "end": 16.2}
+{"qid": "q457", "query": "a person awakens in their bedroom laying on a pillow.", "relevant_ids": ["vid:KT2SV"], "gt_modality": "video", "start": 15.0, "end": 25.3}
+{"qid": "q458", "query": "person looking at the things at bathroom window.", "relevant_ids": ["vid:MUE2B"], "gt_modality": "video", "start": 16.5, "end": 24.0}
+{"qid": "q459", "query": "person sitting on bed.", "relevant_ids": ["vid:EURF2"], "gt_modality": "video", "start": 22.5, "end": 29.4}
+{"qid": "q460", "query": "person puts down the box.", "relevant_ids": ["vid:S5KQ1"], "gt_modality": "video", "start": 11.3, "end": 16.7}
+{"qid": "q461", "query": "person opens the door.", "relevant_ids": ["vid:GKBSR"], "gt_modality": "video", "start": 0.0, "end": 2.7}
+{"qid": "q462", "query": "person opens up the window.", "relevant_ids": ["vid:AK2KG"], "gt_modality": "video", "start": 12.5, "end": 19.0}
+{"qid": "q463", "query": "person putting their clothes on the floor.", "relevant_ids": ["vid:BQOLV"], "gt_modality": "video", "start": 0.2, "end": 11.7}
+{"qid": "q464", "query": "a person in their bedroom is running towards their cabinet.", "relevant_ids": ["vid:B0XI9"], "gt_modality": "video", "start": 0.2, "end": 8.2}
+{"qid": "q465", "query": "the person throws their clothes on the shelf.", "relevant_ids": ["vid:0J1BT"], "gt_modality": "video", "start": 9.5, "end": 15.2}
+{"qid": "q466", "query": "a person is putting a picture on a wall.", "relevant_ids": ["vid:GFJ98"], "gt_modality": "video", "start": 9.4, "end": 17.4}
+{"qid": "q467", "query": "person opens the oven door.", "relevant_ids": ["vid:Z4Y04"], "gt_modality": "video", "start": 14.3, "end": 29.4}
+{"qid": "q468", "query": "a person runs to the open window.", "relevant_ids": ["vid:UEVVN"], "gt_modality": "video", "start": 1.2, "end": 8.7}
+{"qid": "q469", "query": "person decides to throw the towel on the floor.", "relevant_ids": ["vid:QSVXJ"], "gt_modality": "video", "start": 12.7, "end": 18.5}
+{"qid": "q470", "query": "a person sits in a semi-reclining position on a bed.", "relevant_ids": ["vid:AYSTI"], "gt_modality": "video", "start": 17.7, "end": 31.0}
+{"qid": "q471", "query": "person they begin drinking a glass of water.", "relevant_ids": ["vid:ABPGE"], "gt_modality": "video", "start": 4.2, "end": 17.2}
+{"qid": "q472", "query": "the person laughed.", "relevant_ids": ["vid:KNGRY"], "gt_modality": "video", "start": 13.3, "end": 18.1}
+{"qid": "q473", "query": "person eats a sandwich out of a bag.", "relevant_ids": ["vid:K7NRW"], "gt_modality": "video", "start": 5.8, "end": 14.9}
+{"qid": "q474", "query": "a person throws their shoes by their desk.", "relevant_ids": ["vid:LBJ0W"], "gt_modality": "video", "start": 9.4, "end": 14.1}
+{"qid": "q475", "query": "person looks out the window above the sink.", "relevant_ids": ["vid:C46TD"], "gt_modality": "video", "start": 0.0, "end": 15.0}
+{"qid": "q476", "query": "a person is putting some dishes into a box.", "relevant_ids": ["vid:D1NT7"], "gt_modality": "video", "start": 10.8, "end": 18.6}
+{"qid": "q477", "query": "a person is standing in a doorway sneezing.", "relevant_ids": ["vid:75F82"], "gt_modality": "video", "start": 0.0, "end": 9.4}
+{"qid": "q478", "query": "the person takes a blanket from the cabinet.", "relevant_ids": ["vid:QBUAT"], "gt_modality": "video", "start": 8.6, "end": 15.8}
+{"qid": "q479", "query": "person starts to close the box.", "relevant_ids": ["vid:T5SI3"], "gt_modality": "video", "start": 9.3, "end": 15.0}
+{"qid": "q480", "query": "a person opens up the cabinet.", "relevant_ids": ["vid:GGN5G"], "gt_modality": "video", "start": 0.0, "end": 9.0}
+{"qid": "q481", "query": "person another cooks on the kitchen counter.", "relevant_ids": ["vid:TCJWE"], "gt_modality": "video", "start": 0.0, "end": 14.9}
+{"qid": "q482", "query": "a person in their recreation room is eating some food.", "relevant_ids": ["vid:50E06"], "gt_modality": "video", "start": 0.0, "end": 5.1}
+{"qid": "q483", "query": "a person is throwing a pillow towards the window.", "relevant_ids": ["vid:VF49P"], "gt_modality": "video", "start": 2.8, "end": 10.1}
+{"qid": "q484", "query": "person putting shoes.", "relevant_ids": ["vid:07TCM"], "gt_modality": "video", "start": 6.0, "end": 15.9}
+{"qid": "q485", "query": "person puts a bag of groceries down on the table.", "relevant_ids": ["vid:S2S7I"], "gt_modality": "video", "start": 5.2, "end": 9.9}
+{"qid": "q486", "query": "a person is lying on the couch watching television.", "relevant_ids": ["vid:JKWJ6"], "gt_modality": "video", "start": 0.0, "end": 9.5}
+{"qid": "q487", "query": "person drinking water from a glass.", "relevant_ids": ["vid:5OV3M"], "gt_modality": "video", "start": 18.2, "end": 25.0}
+{"qid": "q488", "query": "the person used the spoon to eat from the cup.", "relevant_ids": ["vid:T7ST5"], "gt_modality": "video", "start": 0.0, "end": 8.7}
+{"qid": "q489", "query": "a person is putting on a towel.", "relevant_ids": ["vid:OT35M"], "gt_modality": "video", "start": 4.4, "end": 9.8}
+{"qid": "q490", "query": "person eating a sandwich out of a dish.", "relevant_ids": ["vid:Q6290"], "gt_modality": "video", "start": 0.0, "end": 8.3}
+{"qid": "q491", "query": "the person begins undressing.", "relevant_ids": ["vid:T56KO"], "gt_modality": "video", "start": 21.2, "end": 28.1}
+{"qid": "q492", "query": "a person in the bathroom is smiling.", "relevant_ids": ["vid:LIQS5"], "gt_modality": "video", "start": 17.2, "end": 33.0}
+{"qid": "q493", "query": "a person is sitting on the couch with a pillow.", "relevant_ids": ["vid:YE47Y"], "gt_modality": "video", "start": 0.0, "end": 14.8}
+{"qid": "q494", "query": "person is seen putting clothes in their closet.", "relevant_ids": ["vid:DV6CH"], "gt_modality": "video", "start": 14.4, "end": 27.4}
+{"qid": "q495", "query": "the person puts their phone away.", "relevant_ids": ["vid:HQ8ZM"], "gt_modality": "video", "start": 16.0, "end": 21.0}
+{"qid": "q496", "query": "person the one holding a bag just watches.", "relevant_ids": ["vid:1B9DK"], "gt_modality": "video", "start": 1.6, "end": 8.2}
+{"qid": "q497", "query": "person turns on the light.", "relevant_ids": ["vid:LGJAR"], "gt_modality": "video", "start": 17.6, "end": 25.2}
+{"qid": "q498", "query": "person closes a book.", "relevant_ids": ["vid:FQS7O"], "gt_modality": "video", "start": 6.9, "end": 11.5}
+{"qid": "q499", "query": "person stand up.", "relevant_ids": ["vid:NX8X9"], "gt_modality": "video", "start": 20.5, "end": 26.3}
+{"qid": "q500", "query": "another person opens the bathroom door.", "relevant_ids": ["vid:N0ODO"], "gt_modality": "video", "start": 9.2, "end": 16.8}
+{"qid": "q501", "query": "person sits on a chair.", "relevant_ids": ["vid:TH3M0"], "gt_modality": "video", "start": 18.8, "end": 25.8}
+{"qid": "q502", "query": "the person takes some paper.", "relevant_ids": ["vid:TQO6O"], "gt_modality": "video", "start": 15.7, "end": 25.2}
+{"qid": "q503", "query": "a person opens the door to the kitchen.", "relevant_ids": ["vid:SE2K2"], "gt_modality": "video", "start": 0.6, "end": 7.1}
+{"qid": "q504", "query": "a person is sneezing.", "relevant_ids": ["vid:96ATI"], "gt_modality": "video", "start": 5.8, "end": 15.9}
+{"qid": "q505", "query": "the person opens the refrigerator.", "relevant_ids": ["vid:0LDN3"], "gt_modality": "video", "start": 5.0, "end": 10.0}
+{"qid": "q506", "query": "person start pouring themselves a glass of water.", "relevant_ids": ["vid:DWH0T"], "gt_modality": "video", "start": 22.4, "end": 32.9}
+{"qid": "q507", "query": "a person is running the vacuum.", "relevant_ids": ["vid:K9EAZ"], "gt_modality": "video", "start": 0.0, "end": 10.0}
+{"qid": "q508", "query": "person begin undressing.", "relevant_ids": ["vid:5R8BL"], "gt_modality": "video", "start": 12.1, "end": 22.0}
+{"qid": "q509", "query": "a person is sitting at the table.", "relevant_ids": ["vid:PC7H2"], "gt_modality": "video", "start": 4.7, "end": 17.7}
+{"qid": "q510", "query": "a person takes a blanket.", "relevant_ids": ["vid:79VVK"], "gt_modality": "video", "start": 15.1, "end": 20.4}
+{"qid": "q511", "query": "a person is undressing in the laundry room.", "relevant_ids": ["vid:NO1GJ"], "gt_modality": "video", "start": 0.0, "end": 10.2}
+{"qid": "q512", "query": "a person is standing on their stairs holding a bag.", "relevant_ids": ["vid:DLFPX"], "gt_modality": "video", "start": 0.0, "end": 7.7}
+{"qid": "q513", "query": "a person is tidying the shelf.", "relevant_ids": ["vid:NJANX"], "gt_modality": "video", "start": 11.4, "end": 17.4}
+{"qid": "q514", "query": "person turns the light on.", "relevant_ids": ["vid:Q5MDU"], "gt_modality": "video", "start": 0.0, "end": 3.6}
+{"qid": "q515", "query": "a person walks through a doorway.", "relevant_ids": ["vid:J3RP9"], "gt_modality": "video", "start": 4.6, "end": 16.7}
+{"qid": "q516", "query": "person begins eating it.", "relevant_ids": ["vid:0PVKV"], "gt_modality": "video", "start": 8.1, "end": 15.5}
+{"qid": "q517", "query": "person eating food from a plate.", "relevant_ids": ["vid:REWLB"], "gt_modality": "video", "start": 16.9, "end": 29.0}
+{"qid": "q518", "query": "person runs out.", "relevant_ids": ["vid:RIZ7Y"], "gt_modality": "video", "start": 12.7, "end": 18.6}
+{"qid": "q519", "query": "a person opens the window in the laundry room.", "relevant_ids": ["vid:9YOI8"], "gt_modality": "video", "start": 4.8, "end": 11.9}
+{"qid": "q520", "query": "the person opened their closet.", "relevant_ids": ["vid:LRDW5"], "gt_modality": "video", "start": 0.3, "end": 7.1}
+{"qid": "q521", "query": "person puts the box down.", "relevant_ids": ["vid:9OCQT"], "gt_modality": "video", "start": 1.5, "end": 7.5}
+{"qid": "q522", "query": "person begins to watch television.", "relevant_ids": ["vid:AT9UV"], "gt_modality": "video", "start": 26.0, "end": 36.0}
+{"qid": "q523", "query": "person sits in a nearby computer chair.", "relevant_ids": ["vid:727IZ"], "gt_modality": "video", "start": 14.2, "end": 20.1}
+{"qid": "q524", "query": "one person puts shoes in a box.", "relevant_ids": ["vid:SBM3M"], "gt_modality": "video", "start": 0.0, "end": 8.8}
+{"qid": "q525", "query": "a person opens a book.", "relevant_ids": ["vid:G3UF4"], "gt_modality": "video", "start": 3.2, "end": 8.4}
+{"qid": "q526", "query": "person takes a drink from the glass.", "relevant_ids": ["vid:30I35"], "gt_modality": "video", "start": 1.5, "end": 8.3}
+{"qid": "q527", "query": "a person drinks out of a glass.", "relevant_ids": ["vid:LRJKT"], "gt_modality": "video", "start": 0.7, "end": 12.8}
+{"qid": "q528", "query": "person pours another glass out of a pitcher.", "relevant_ids": ["vid:GZF5F"], "gt_modality": "video", "start": 4.7, "end": 11.7}
+{"qid": "q529", "query": "person takes off their shoes.", "relevant_ids": ["vid:9J7EW"], "gt_modality": "video", "start": 18.2, "end": 25.4}
+{"qid": "q530", "query": "person dressing themselves.", "relevant_ids": ["vid:RPXAC"], "gt_modality": "video", "start": 10.1, "end": 22.2}
+{"qid": "q531", "query": "person puts a laptop down on a table.", "relevant_ids": ["vid:QMIKJ"], "gt_modality": "video", "start": 1.6, "end": 9.3}
+{"qid": "q532", "query": "person put a pillow in a box close the box.", "relevant_ids": ["vid:H411A"], "gt_modality": "video", "start": 6.5, "end": 11.3}
+{"qid": "q533", "query": "person put the bottle in the garbage.", "relevant_ids": ["vid:JIUH7"], "gt_modality": "video", "start": 15.2, "end": 21.8}
+{"qid": "q534", "query": "person holding a cell phone.", "relevant_ids": ["vid:TS2DM"], "gt_modality": "video", "start": 0.0, "end": 13.8}
+{"qid": "q535", "query": "a person runs to the closet.", "relevant_ids": ["vid:TZ9FE"], "gt_modality": "video", "start": 0.0, "end": 8.0}
+{"qid": "q536", "query": "person takes a cellphone from their pocket.", "relevant_ids": ["vid:QACLT"], "gt_modality": "video", "start": 8.9, "end": 18.1}
+{"qid": "q537", "query": "person putting the blanket on a shelf.", "relevant_ids": ["vid:3MX8V"], "gt_modality": "video", "start": 4.0, "end": 14.3}
+{"qid": "q538", "query": "person opens door.", "relevant_ids": ["vid:YT2C3"], "gt_modality": "video", "start": 0.7, "end": 10.2}
+{"qid": "q539", "query": "a seated person looks out a window.", "relevant_ids": ["vid:62AC0"], "gt_modality": "video", "start": 0.0, "end": 4.1}
+{"qid": "q540", "query": "person opens a closet door.", "relevant_ids": ["vid:GMPHO"], "gt_modality": "video", "start": 1.0, "end": 9.0}
+{"qid": "q541", "query": "a person is smiling at himself in the mirror.", "relevant_ids": ["vid:2CJC9"], "gt_modality": "video", "start": 0.0, "end": 11.6}
+{"qid": "q542", "query": "person closing the door.", "relevant_ids": ["vid:GBD1Y"], "gt_modality": "video", "start": 26.2, "end": 31.3}
+{"qid": "q543", "query": "a person holding a plastic bag puts.", "relevant_ids": ["vid:NUW9G"], "gt_modality": "video", "start": 0.0, "end": 9.2}
+{"qid": "q544", "query": "person takes a phone.", "relevant_ids": ["vid:FDDDG"], "gt_modality": "video", "start": 1.8, "end": 6.3}
+{"qid": "q545", "query": "person drinking from a cup.", "relevant_ids": ["vid:AOK1L"], "gt_modality": "video", "start": 30.5, "end": 36.0}
+{"qid": "q546", "query": "a person walks into the kitchen they open the cabinet.", "relevant_ids": ["vid:A2X7Q"], "gt_modality": "video", "start": 3.0, "end": 11.0}
+{"qid": "q547", "query": "a person awakens in their living room sneezing.", "relevant_ids": ["vid:GL7E6"], "gt_modality": "video", "start": 3.3, "end": 12.1}
+{"qid": "q548", "query": "person pours a drink into a glass.", "relevant_ids": ["vid:SBI6Z"], "gt_modality": "video", "start": 11.8, "end": 20.6}
+{"qid": "q549", "query": "person they stand up.", "relevant_ids": ["vid:SUG5S"], "gt_modality": "video", "start": 0.0, "end": 5.4}
+{"qid": "q550", "query": "the person runs into the adjacent living room.", "relevant_ids": ["vid:DMO76"], "gt_modality": "video", "start": 11.6, "end": 20.4}
+{"qid": "q551", "query": "person open the door.", "relevant_ids": ["vid:MZ3X9"], "gt_modality": "video", "start": 2.6, "end": 10.0}
+{"qid": "q552", "query": "person opened the refrigerator.", "relevant_ids": ["vid:CIUVA"], "gt_modality": "video", "start": 46.5, "end": 55.0}
+{"qid": "q553", "query": "a person closes the door.", "relevant_ids": ["vid:3HLP7"], "gt_modality": "video", "start": 0.0, "end": 4.6}
+{"qid": "q554", "query": "person they start eating.", "relevant_ids": ["vid:BM9NZ"], "gt_modality": "video", "start": 24.1, "end": 30.8}
+{"qid": "q555", "query": "the person puts the book down.", "relevant_ids": ["vid:136V6"], "gt_modality": "video", "start": 26.0, "end": 31.0}
+{"qid": "q556", "query": "the person opens a bag on the bed.", "relevant_ids": ["vid:J0AMJ"], "gt_modality": "video", "start": 7.9, "end": 18.3}
+{"qid": "q557", "query": "person closing the door behind them.", "relevant_ids": ["vid:0FM93"], "gt_modality": "video", "start": 23.0, "end": 39.0}
+{"qid": "q558", "query": "person sits at a table in front of a laptop.", "relevant_ids": ["vid:SJJLG"], "gt_modality": "video", "start": 9.7, "end": 15.2}
+{"qid": "q559", "query": "one person runs up the stairs eating.", "relevant_ids": ["vid:9ZE0J"], "gt_modality": "video", "start": 0.0, "end": 9.4}
+{"qid": "q560", "query": "person drinking from a cup.", "relevant_ids": ["vid:7NXWU"], "gt_modality": "video", "start": 4.2, "end": 13.1}
+{"qid": "q561", "query": "another person stands by them smiling.", "relevant_ids": ["vid:V0WK7"], "gt_modality": "video", "start": 6.1, "end": 16.1}
+{"qid": "q562", "query": "person they take off some of their clothes.", "relevant_ids": ["vid:FJYWX"], "gt_modality": "video", "start": 24.3, "end": 33.6}
+{"qid": "q563", "query": "person remember that they need to start cooking for dinner.", "relevant_ids": ["vid:EXW9K"], "gt_modality": "video", "start": 26.1, "end": 33.0}
+{"qid": "q564", "query": "one person takes a phone from a bag.", "relevant_ids": ["vid:GKH0F"], "gt_modality": "video", "start": 23.4, "end": 34.0}
+{"qid": "q565", "query": "person laughs at the tv.", "relevant_ids": ["vid:SW5TC"], "gt_modality": "video", "start": 13.1, "end": 18.9}
+{"qid": "q566", "query": "person takes book out.", "relevant_ids": ["vid:NW0KT"], "gt_modality": "video", "start": 7.9, "end": 18.8}
+{"qid": "q567", "query": "a person turns on the light.", "relevant_ids": ["vid:NF45F"], "gt_modality": "video", "start": 4.0, "end": 8.9}
+{"qid": "q568", "query": "person they close the book.", "relevant_ids": ["vid:P3CLM"], "gt_modality": "video", "start": 29.1, "end": 41.0}
+{"qid": "q569", "query": "person closes the cabinet.", "relevant_ids": ["vid:F1LTO"], "gt_modality": "video", "start": 19.1, "end": 28.2}
+{"qid": "q570", "query": "person eating food.", "relevant_ids": ["vid:Q38XP"], "gt_modality": "video", "start": 6.7, "end": 18.9}
+{"qid": "q571", "query": "a man runs in with a bag of groceries.", "relevant_ids": ["vid:1BGZ0"], "gt_modality": "video", "start": 0.0, "end": 6.2}
+{"qid": "q572", "query": "a person opens a door.", "relevant_ids": ["vid:M18XP"], "gt_modality": "video", "start": 0.0, "end": 8.6}
+{"qid": "q573", "query": "person opens the cabinet.", "relevant_ids": ["vid:HS14N"], "gt_modality": "video", "start": 4.5, "end": 16.6}
+{"qid": "q574", "query": "person opening a door.", "relevant_ids": ["vid:DM2XL"], "gt_modality": "video", "start": 15.4, "end": 20.9}
+{"qid": "q575", "query": "person a guy stands up from sitting on the floor.", "relevant_ids": ["vid:ZPRJH"], "gt_modality": "video", "start": 0.0, "end": 4.5}
+{"qid": "q576", "query": "a person opens a door.", "relevant_ids": ["vid:4FX6G"], "gt_modality": "video", "start": 7.8, "end": 18.6}
+{"qid": "q577", "query": "person puts the book down.", "relevant_ids": ["vid:LKH9A"], "gt_modality": "video", "start": 23.0, "end": 29.2}
+{"qid": "q578", "query": "person open the closet.", "relevant_ids": ["vid:QLEN3"], "gt_modality": "video", "start": 14.0, "end": 19.0}
+{"qid": "q579", "query": "the person watching television got up.", "relevant_ids": ["vid:ZC017"], "gt_modality": "video", "start": 0.0, "end": 13.1}
+{"qid": "q580", "query": "person start undressing.", "relevant_ids": ["vid:V6RRM"], "gt_modality": "video", "start": 8.8, "end": 16.0}
+{"qid": "q581", "query": "person taping the box closed.", "relevant_ids": ["vid:0UK3H"], "gt_modality": "video", "start": 2.1, "end": 8.2}
+{"qid": "q582", "query": "person sitting in a chair.", "relevant_ids": ["vid:YOCRB"], "gt_modality": "video", "start": 26.4, "end": 36.0}
+{"qid": "q583", "query": "a person is running towards a chair.", "relevant_ids": ["vid:I7GZI"], "gt_modality": "video", "start": 0.0, "end": 5.9}
+{"qid": "q584", "query": "person laying on the bed sneezing.", "relevant_ids": ["vid:JVLAZ"], "gt_modality": "video", "start": 9.3, "end": 18.0}
+{"qid": "q585", "query": "a person is sitting in a chair eating a sandwich.", "relevant_ids": ["vid:4TX4N"], "gt_modality": "video", "start": 0.0, "end": 6.8}
+{"qid": "q586", "query": "one person opens a bag.", "relevant_ids": ["vid:1FX8Q"], "gt_modality": "video", "start": 0.0, "end": 5.9}
+{"qid": "q587", "query": "person reaching to fix hair.", "relevant_ids": ["vid:32K2C"], "gt_modality": "video", "start": 11.9, "end": 20.5}
+{"qid": "q588", "query": "a person pours a cup of coffee.", "relevant_ids": ["vid:LLRKS"], "gt_modality": "video", "start": 0.5, "end": 9.2}
+{"qid": "q589", "query": "person puts something on the top shelf.", "relevant_ids": ["vid:DCRI5"], "gt_modality": "video", "start": 3.8, "end": 9.1}
+{"qid": "q590", "query": "person another holding medicine opens a window.", "relevant_ids": ["vid:X11CU"], "gt_modality": "video", "start": 3.2, "end": 13.2}
+{"qid": "q591", "query": "person closes the top of the box.", "relevant_ids": ["vid:06LBQ"], "gt_modality": "video", "start": 21.6, "end": 26.6}
+{"qid": "q592", "query": "person throws pillow on it.", "relevant_ids": ["vid:YSKX3"], "gt_modality": "video", "start": 13.0, "end": 18.0}
+{"qid": "q593", "query": "person hold the broom between the their legs.", "relevant_ids": ["vid:7614L"], "gt_modality": "video", "start": 14.6, "end": 27.0}
+{"qid": "q594", "query": "person opens the closet door.", "relevant_ids": ["vid:QRSRE"], "gt_modality": "video", "start": 2.1, "end": 12.2}
+{"qid": "q595", "query": "a person is eating.", "relevant_ids": ["vid:3WMV4"], "gt_modality": "video", "start": 3.1, "end": 9.1}
+{"qid": "q596", "query": "person a light is turned on.", "relevant_ids": ["vid:OZ02A"], "gt_modality": "video", "start": 2.9, "end": 11.8}
+{"qid": "q597", "query": "person take a drink from their water bottle.", "relevant_ids": ["vid:KQ6XW"], "gt_modality": "video", "start": 15.7, "end": 25.2}
+{"qid": "q598", "query": "a person drinks a glass of water.", "relevant_ids": ["vid:I52A6"], "gt_modality": "video", "start": 0.0, "end": 3.5}
+{"qid": "q599", "query": "the person begins to take their shoes off.", "relevant_ids": ["vid:ZNQVC"], "gt_modality": "video", "start": 10.5, "end": 17.3}
+{"qid": "q600", "query": "the person puts the dishes onto a table.", "relevant_ids": ["vid:BVDIM"], "gt_modality": "video", "start": 22.6, "end": 29.2}
+{"qid": "q601", "query": "person lies down on a bed behind them.", "relevant_ids": ["vid:0UPBN"], "gt_modality": "video", "start": 19.6, "end": 34.0}
+{"qid": "q602", "query": "person working on a laptop.", "relevant_ids": ["vid:TDAY1"], "gt_modality": "video", "start": 0.0, "end": 16.6}
+{"qid": "q603", "query": "the person laughs at something on the laptop screen.", "relevant_ids": ["vid:FAO7J"], "gt_modality": "video", "start": 0.0, "end": 4.9}
+{"qid": "q604", "query": "person turns off light.", "relevant_ids": ["vid:ZJ37U"], "gt_modality": "video", "start": 2.5, "end": 7.0}
+{"qid": "q605", "query": "person takes a laptop.", "relevant_ids": ["vid:SM41Q"], "gt_modality": "video", "start": 3.7, "end": 13.0}
+{"qid": "q606", "query": "person take a picture through the open window.", "relevant_ids": ["vid:UQJ5W"], "gt_modality": "video", "start": 5.6, "end": 13.2}
+{"qid": "q607", "query": "person opens the window.", "relevant_ids": ["vid:W3SC3"], "gt_modality": "video", "start": 8.0, "end": 15.2}
+{"qid": "q608", "query": "person sit on a chair.", "relevant_ids": ["vid:FPJ9D"], "gt_modality": "video", "start": 25.8, "end": 34.0}
+{"qid": "q609", "query": "a person is standing in their entryway undressing.", "relevant_ids": ["vid:OY3LS"], "gt_modality": "video", "start": 7.2, "end": 23.6}
+{"qid": "q610", "query": "person drinking a glass of water.", "relevant_ids": ["vid:XK0QV"], "gt_modality": "video", "start": 0.0, "end": 14.3}
+{"qid": "q611", "query": "the person puts the bowls on the table.", "relevant_ids": ["vid:MJYTA"], "gt_modality": "video", "start": 8.6, "end": 14.9}
+{"qid": "q612", "query": "a person is standing in their garage holding a pillow.", "relevant_ids": ["vid:5CN21"], "gt_modality": "video", "start": 11.6, "end": 17.5}
+{"qid": "q613", "query": "person opens the door.", "relevant_ids": ["vid:FMZOY"], "gt_modality": "video", "start": 35.0, "end": 41.1}
+{"qid": "q614", "query": "person looking out the window.", "relevant_ids": ["vid:BLWIW"], "gt_modality": "video", "start": 13.0, "end": 19.0}
+{"qid": "q615", "query": "a person is putting a picture on a sofa.", "relevant_ids": ["vid:XGS3K"], "gt_modality": "video", "start": 1.3, "end": 9.3}
+{"qid": "q616", "query": "person holding a glass of water.", "relevant_ids": ["vid:28BVI"], "gt_modality": "video", "start": 36.7, "end": 43.1}
+{"qid": "q617", "query": "a person standing in the doorway holds a broom.", "relevant_ids": ["vid:5VUT9"], "gt_modality": "video", "start": 0.0, "end": 10.0}
+{"qid": "q618", "query": "the person can be seen playing with the phone.", "relevant_ids": ["vid:TBRZ5"], "gt_modality": "video", "start": 22.8, "end": 33.0}
+{"qid": "q619", "query": "person opens the refrigerator.", "relevant_ids": ["vid:4RT06"], "gt_modality": "video", "start": 0.0, "end": 2.6}
+{"qid": "q620", "query": "person the take shoes out of the closet stand up.", "relevant_ids": ["vid:ICQZX"], "gt_modality": "video", "start": 9.4, "end": 14.7}
+{"qid": "q621", "query": "a person opened a pantry door.", "relevant_ids": ["vid:XPXWY"], "gt_modality": "video", "start": 0.0, "end": 9.8}
+{"qid": "q622", "query": "a person standing in the kitchen opens a cabinet.", "relevant_ids": ["vid:O76GM"], "gt_modality": "video", "start": 0.8, "end": 15.3}
+{"qid": "q623", "query": "person takes a glass off of a table.", "relevant_ids": ["vid:QQMY8"], "gt_modality": "video", "start": 6.3, "end": 11.7}
+{"qid": "q624", "query": "person turn off the light.", "relevant_ids": ["vid:SLAH4"], "gt_modality": "video", "start": 10.0, "end": 15.3}
+{"qid": "q625", "query": "person take a picture of the towel.", "relevant_ids": ["vid:QYM5H"], "gt_modality": "video", "start": 16.5, "end": 31.0}
+{"qid": "q626", "query": "a person is eating a sandwich.", "relevant_ids": ["vid:1QP1S"], "gt_modality": "video", "start": 8.3, "end": 14.9}
+{"qid": "q627", "query": "person putting his clothes on the bed beside him.", "relevant_ids": ["vid:RBQ9Y"], "gt_modality": "video", "start": 53.2, "end": 59.0}
+{"qid": "q628", "query": "person put down broom.", "relevant_ids": ["vid:JT537"], "gt_modality": "video", "start": 16.9, "end": 23.1}
+{"qid": "q629", "query": "person eating an occasional bite from the pan.", "relevant_ids": ["vid:TDGNE"], "gt_modality": "video", "start": 3.5, "end": 8.6}
+{"qid": "q630", "query": "person they put their laptop next to the sink.", "relevant_ids": ["vid:LCA0Q"], "gt_modality": "video", "start": 7.5, "end": 12.1}
+{"qid": "q631", "query": "a person is holding a bag.", "relevant_ids": ["vid:PPY0W"], "gt_modality": "video", "start": 0.0, "end": 7.8}
+{"qid": "q632", "query": "the person puts away the blanket.", "relevant_ids": ["vid:RRQEV"], "gt_modality": "video", "start": 4.7, "end": 11.3}
+{"qid": "q633", "query": "person trying to close the door.", "relevant_ids": ["vid:Q3BCC"], "gt_modality": "video", "start": 0.0, "end": 6.8}
+{"qid": "q634", "query": "as the person was sneezing.", "relevant_ids": ["vid:WISO0"], "gt_modality": "video", "start": 1.9, "end": 8.6}
+{"qid": "q635", "query": "another person is playing at running back.", "relevant_ids": ["vid:EZRQW"], "gt_modality": "video", "start": 11.7, "end": 22.1}
+{"qid": "q636", "query": "a man sits down on a couch.", "relevant_ids": ["vid:6U47G"], "gt_modality": "video", "start": 5.3, "end": 15.5}
+{"qid": "q637", "query": "person sneezing on it.", "relevant_ids": ["vid:D7W4E"], "gt_modality": "video", "start": 20.9, "end": 29.1}
+{"qid": "q638", "query": "person proceeds to eat out the jar just.", "relevant_ids": ["vid:M6ERH"], "gt_modality": "video", "start": 19.9, "end": 32.3}
+{"qid": "q639", "query": "the person puts the food on the table.", "relevant_ids": ["vid:35ZZP"], "gt_modality": "video", "start": 6.7, "end": 12.4}
+{"qid": "q640", "query": "a person fixing a light.", "relevant_ids": ["vid:31YNM"], "gt_modality": "video", "start": 0.0, "end": 15.1}
+{"qid": "q641", "query": "person throws some food onto the table.", "relevant_ids": ["vid:LE7PM"], "gt_modality": "video", "start": 0.0, "end": 4.1}
+{"qid": "q642", "query": "person opens the door to walk out.", "relevant_ids": ["vid:YO3KO"], "gt_modality": "video", "start": 22.3, "end": 30.9}
+{"qid": "q643", "query": "that same person takes a towel.", "relevant_ids": ["vid:AIJ0M"], "gt_modality": "video", "start": 0.0, "end": 9.5}
+{"qid": "q644", "query": "the person closes a laptop that is sitting open.", "relevant_ids": ["vid:7MRKY"], "gt_modality": "video", "start": 29.9, "end": 36.1}
+{"qid": "q645", "query": "person began to eat.", "relevant_ids": ["vid:AFCDN"], "gt_modality": "video", "start": 24.9, "end": 30.0}
+{"qid": "q646", "query": "person takes their laptop from inside.", "relevant_ids": ["vid:U33ZS"], "gt_modality": "video", "start": 0.5, "end": 9.1}
+{"qid": "q647", "query": "person start eating potato chips.", "relevant_ids": ["vid:Q5YDL"], "gt_modality": "video", "start": 20.1, "end": 37.3}
+{"qid": "q648", "query": "person eating from a bowl.", "relevant_ids": ["vid:QIT2W"], "gt_modality": "video", "start": 9.9, "end": 22.8}
+{"qid": "q649", "query": "person closes the refrigerator.", "relevant_ids": ["vid:A33VQ"], "gt_modality": "video", "start": 21.0, "end": 29.4}
+{"qid": "q650", "query": "person watching  themself in a mirror.", "relevant_ids": ["vid:AEKYE"], "gt_modality": "video", "start": 9.8, "end": 18.7}
+{"qid": "q651", "query": "person they take a box from a shelf.", "relevant_ids": ["vid:JQRMQ"], "gt_modality": "video", "start": 10.8, "end": 21.8}
+{"qid": "q652", "query": "person starts sneezing furiously.", "relevant_ids": ["vid:HH1R7"], "gt_modality": "video", "start": 14.5, "end": 26.2}
+{"qid": "q653", "query": "a person takes a cup from a table.", "relevant_ids": ["vid:5NV2Z"], "gt_modality": "video", "start": 5.1, "end": 10.2}
+{"qid": "q654", "query": "one person was running into the table.", "relevant_ids": ["vid:H0P5D"], "gt_modality": "video", "start": 11.0, "end": 18.1}
+{"qid": "q655", "query": "person they are eating a snack.", "relevant_ids": ["vid:L3ZRP"], "gt_modality": "video", "start": 5.0, "end": 15.8}
+{"qid": "q656", "query": "person dressing by putting a jacket on.", "relevant_ids": ["vid:5INX3"], "gt_modality": "video", "start": 32.5, "end": 46.0}
+{"qid": "q657", "query": "person takes a drink from a cup of coffee.", "relevant_ids": ["vid:UL5X4"], "gt_modality": "video", "start": 18.4, "end": 32.0}
+{"qid": "q658", "query": "person tidying up the table.", "relevant_ids": ["vid:YGL6R"], "gt_modality": "video", "start": 4.8, "end": 14.8}
+{"qid": "q659", "query": "person takes a drink from a cup.", "relevant_ids": ["vid:SAO1A"], "gt_modality": "video", "start": 3.1, "end": 8.8}
+{"qid": "q660", "query": "a person turns on a light in the closet.", "relevant_ids": ["vid:6JLD4"], "gt_modality": "video", "start": 3.1, "end": 7.2}
+{"qid": "q661", "query": "person holds a sandwich on it.", "relevant_ids": ["vid:O6DJW"], "gt_modality": "video", "start": 6.7, "end": 12.1}
+{"qid": "q662", "query": "a person is throwing items off the stairs like blankets.", "relevant_ids": ["vid:JMCBE"], "gt_modality": "video", "start": 0.0, "end": 6.5}
+{"qid": "q663", "query": "the person undressed.", "relevant_ids": ["vid:15PMU"], "gt_modality": "video", "start": 0.5, "end": 12.8}
+{"qid": "q664", "query": "person opens a door.", "relevant_ids": ["vid:C0CMQ"], "gt_modality": "video", "start": 11.8, "end": 18.7}
+{"qid": "q665", "query": "person takes a phone off a desk.", "relevant_ids": ["vid:2RFLZ"], "gt_modality": "video", "start": 2.4, "end": 6.9}
+{"qid": "q666", "query": "person opens pantry grabs towel puts it on table.", "relevant_ids": ["vid:77Z0Z"], "gt_modality": "video", "start": 3.0, "end": 12.4}
+{"qid": "q667", "query": "a person sits on a chair by a table.", "relevant_ids": ["vid:OHOFG"], "gt_modality": "video", "start": 1.0, "end": 7.5}
+{"qid": "q668", "query": "person leaves the closet holding the bag.", "relevant_ids": ["vid:RON2M"], "gt_modality": "video", "start": 5.0, "end": 17.9}
+{"qid": "q669", "query": "a person puts something on a shelf.", "relevant_ids": ["vid:MZZ8Q"], "gt_modality": "video", "start": 0.0, "end": 5.0}
+{"qid": "q670", "query": "person looks at the book.", "relevant_ids": ["vid:9KDP0"], "gt_modality": "video", "start": 4.5, "end": 18.3}
+{"qid": "q671", "query": "person holding some food on some dishes.", "relevant_ids": ["vid:HI4NV"], "gt_modality": "video", "start": 3.4, "end": 18.3}
+{"qid": "q672", "query": "person throws their blanket inside.", "relevant_ids": ["vid:TUD6M"], "gt_modality": "video", "start": 4.3, "end": 8.0}
+{"qid": "q673", "query": "person takes a drink out of a cup.", "relevant_ids": ["vid:5SBEY"], "gt_modality": "video", "start": 11.9, "end": 16.0}
+{"qid": "q674", "query": "person closes the book.", "relevant_ids": ["vid:QJM3B"], "gt_modality": "video", "start": 10.1, "end": 14.4}
+{"qid": "q675", "query": "person laughing because they see something funny on the television.", "relevant_ids": ["vid:CQ435"], "gt_modality": "video", "start": 0.0, "end": 5.2}
+{"qid": "q676", "query": "person they begin sneezing.", "relevant_ids": ["vid:OPMF7"], "gt_modality": "video", "start": 9.4, "end": 14.3}
+{"qid": "q677", "query": "the person begins smiling.", "relevant_ids": ["vid:TTVN5"], "gt_modality": "video", "start": 22.7, "end": 34.0}
+{"qid": "q678", "query": "person turns off the light.", "relevant_ids": ["vid:IAEGA"], "gt_modality": "video", "start": 16.0, "end": 19.0}
+{"qid": "q679", "query": "person drinking some water from a glass.", "relevant_ids": ["vid:LCLLN"], "gt_modality": "video", "start": 1.4, "end": 6.9}
+{"qid": "q680", "query": "the person takes out their phone.", "relevant_ids": ["vid:2443O"], "gt_modality": "video", "start": 10.7, "end": 18.0}
+{"qid": "q681", "query": "person she takes her phone from a drawer.", "relevant_ids": ["vid:YE6UZ"], "gt_modality": "video", "start": 15.0, "end": 23.0}
+{"qid": "q682", "query": "person throws the towel onto the floor.", "relevant_ids": ["vid:SANRG"], "gt_modality": "video", "start": 13.3, "end": 21.2}
+{"qid": "q683", "query": "person as the door opens.", "relevant_ids": ["vid:JR6VG"], "gt_modality": "video", "start": 8.0, "end": 15.1}
+{"qid": "q684", "query": "person takes their shoes off.", "relevant_ids": ["vid:D1WYU"], "gt_modality": "video", "start": 22.6, "end": 29.9}
+{"qid": "q685", "query": "person drinking a glass of water.", "relevant_ids": ["vid:02DPI"], "gt_modality": "video", "start": 23.4, "end": 30.5}
+{"qid": "q686", "query": "person drinks from a cup.", "relevant_ids": ["vid:318CP"], "gt_modality": "video", "start": 19.7, "end": 33.0}
+{"qid": "q687", "query": "a person opens their laptop to do their work.", "relevant_ids": ["vid:3Q6N1"], "gt_modality": "video", "start": 0.0, "end": 4.4}
+{"qid": "q688", "query": "the person puts the camera down.", "relevant_ids": ["vid:GCI2J"], "gt_modality": "video", "start": 8.3, "end": 17.3}
+{"qid": "q689", "query": "person puts dishes in a sink.", "relevant_ids": ["vid:MXATD"], "gt_modality": "video", "start": 0.2, "end": 6.0}
+{"qid": "q690", "query": "this person puts the picture on a shelf.", "relevant_ids": ["vid:DGPAW"], "gt_modality": "video", "start": 5.1, "end": 13.0}
+{"qid": "q691", "query": "person eating from a plate.", "relevant_ids": ["vid:LQC89"], "gt_modality": "video", "start": 12.4, "end": 20.0}
+{"qid": "q692", "query": "person closes the fridge door.", "relevant_ids": ["vid:H5CJD"], "gt_modality": "video", "start": 19.3, "end": 25.7}
+{"qid": "q693", "query": "person sneezing into a blanket.", "relevant_ids": ["vid:CTIYN"], "gt_modality": "video", "start": 7.5, "end": 19.9}
+{"qid": "q694", "query": "person put a blanket in a box.", "relevant_ids": ["vid:EIT66"], "gt_modality": "video", "start": 7.5, "end": 13.0}
+{"qid": "q695", "query": "a man sitting on a bed.", "relevant_ids": ["vid:RG0JH"], "gt_modality": "video", "start": 0.0, "end": 8.1}
+{"qid": "q696", "query": "a person runs through a doorway.", "relevant_ids": ["vid:WP5RH"], "gt_modality": "video", "start": 0.0, "end": 8.0}
+{"qid": "q697", "query": "the person begins undressing.", "relevant_ids": ["vid:WX8N8"], "gt_modality": "video", "start": 6.8, "end": 21.2}
+{"qid": "q698", "query": "a person washes their hands in a bathroom.", "relevant_ids": ["vid:44T8B"], "gt_modality": "video", "start": 0.0, "end": 3.5}
+{"qid": "q699", "query": "the person puts the towel down on the couch.", "relevant_ids": ["vid:4U8WV"], "gt_modality": "video", "start": 8.5, "end": 15.2}
+{"qid": "q700", "query": "person they pour it into the glass.", "relevant_ids": ["vid:C10FA"], "gt_modality": "video", "start": 16.4, "end": 32.2}
+{"qid": "q701", "query": "person eating a sandwich.", "relevant_ids": ["vid:0TKKR"], "gt_modality": "video", "start": 34.9, "end": 45.0}
+{"qid": "q702", "query": "person they immediately put their books down.", "relevant_ids": ["vid:6ZWSU"], "gt_modality": "video", "start": 1.4, "end": 7.2}
+{"qid": "q703", "query": "person holding a bag of groceries.", "relevant_ids": ["vid:UR55B"], "gt_modality": "video", "start": 18.8, "end": 33.8}
+{"qid": "q704", "query": "a person using a broom to close cabinet doors.", "relevant_ids": ["vid:WD12X"], "gt_modality": "video", "start": 2.4, "end": 7.3}
+{"qid": "q705", "query": "person opens a laptop.", "relevant_ids": ["vid:CUSTU"], "gt_modality": "video", "start": 29.4, "end": 35.0}
+{"qid": "q706", "query": "a person takes a book off a shelf.", "relevant_ids": ["vid:QCVZN"], "gt_modality": "video", "start": 6.2, "end": 12.0}
+{"qid": "q707", "query": "person put the towel on top of a table.", "relevant_ids": ["vid:RAGOI"], "gt_modality": "video", "start": 7.4, "end": 12.0}
+{"qid": "q708", "query": "person takes out a bottle of medicine.", "relevant_ids": ["vid:1NJOQ"], "gt_modality": "video", "start": 30.7, "end": 36.0}
+{"qid": "q709", "query": "another person walks by the takes off their shoes.", "relevant_ids": ["vid:FSOFF"], "gt_modality": "video", "start": 11.8, "end": 21.0}
+{"qid": "q710", "query": "a person is sneezing.", "relevant_ids": ["vid:OEM65"], "gt_modality": "video", "start": 0.0, "end": 6.8}
+{"qid": "q711", "query": "person start running through the hallway.", "relevant_ids": ["vid:2AG8W"], "gt_modality": "video", "start": 7.2, "end": 12.0}
+{"qid": "q712", "query": "a person is opening the refrigerator.", "relevant_ids": ["vid:Y80PJ"], "gt_modality": "video", "start": 0.0, "end": 5.7}

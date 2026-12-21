@@ -10,6 +10,8 @@ MODALITIES = ("image", "pdf", "video")
 QUERY_GROUPS = ("image", "pdf", "video", "image,pdf")
 DEDUPE_COSINE = 0.92
 RRF_K = 60
+FOLD_COUNT = 2
+BOOTSTRAP_RESAMPLES = 1000
 MASKED_SCORE = -9
 
 model, _, _ = open_clip.create_model_and_transforms("ViT-B-32", pretrained="laion2b_s34b_b79k")
@@ -68,12 +70,18 @@ centered_queries = query_vectors - modality_mean["pdf"]
 centered_queries = centered_queries / np.linalg.norm(centered_queries, axis=1, keepdims=True)
 centered_scores = centered_queries @ centered_items.T
 
-# variant: per-modality z-score
+# variant: per-modality z-score. Each query is scored with mean and std fitted on the other fold's queries,
+# so no query is normalised with statistics that include itself.
+query_fold = np.arange(len(queries)) % FOLD_COUNT
 zscores = scores.copy()
-for modality in MODALITIES:
-    in_modality = item_modality == modality
-    modality_scores = scores[:, in_modality]
-    zscores[:, in_modality] = (modality_scores - modality_scores.mean()) / modality_scores.std()
+for fold in range(FOLD_COUNT):
+    fit_rows = query_fold != fold
+    apply_rows = query_fold == fold
+    for modality in MODALITIES:
+        in_modality = item_modality == modality
+        fit_scores = scores[fit_rows][:, in_modality]
+        target = np.ix_(apply_rows, in_modality)
+        zscores[target] = (scores[target] - fit_scores.mean()) / fit_scores.std()
 
 # variant: dedupe, drop video frames too similar to the last kept frame
 keep = np.ones(len(item_vectors), bool)
@@ -95,7 +103,18 @@ results = {
     "z-score+dedupe": [top_documents(dedupe_scores[i]) for i in range(len(queries))],
 }
 
-lines = ["| variant | group | n | Recall@10 | NDCG@10 | intrusion |", "|---|---|---|---|---|---|"]
+random_generator = np.random.default_rng(0)
+
+
+def mean_with_interval(values):
+    # mean and 95% bootstrap interval over queries
+    values = np.array(values)
+    resampled_means = random_generator.choice(values, (BOOTSTRAP_RESAMPLES, len(values))).mean(axis=1)
+    low, high = np.percentile(resampled_means, [2.5, 97.5])
+    return f"{values.mean():.3f} [{low:.3f}-{high:.3f}]"
+
+
+lines = ["| variant | group | n | Recall@10 [95% CI] | NDCG@10 [95% CI] | intrusion |", "|---|---|---|---|---|---|"]
 for variant, variant_results in results.items():
     for group in QUERY_GROUPS:
         recalls, ndcgs = [], []
@@ -106,14 +125,14 @@ for variant, variant_results in results.items():
                 continue
             relevant = set(query["relevant_ids"])
             hits = [uri in relevant for uri, _ in ranked]
-            recalls.append(sum(hits) / len(relevant))
+            recalls.append(sum(hits) / min(len(relevant), TOP_K))
             dcg = sum(hit / np.log2(position + 2) for position, hit in enumerate(hits))
             ideal_dcg = sum(1 / np.log2(position + 2) for position in range(min(len(relevant), TOP_K)))
             ndcgs.append(dcg / ideal_dcg)
             wrong_modality_slots += sum(modality not in group.split(",") for _, modality in ranked)
             total_slots += TOP_K
         intrusion = "-" if "," in group else f"{wrong_modality_slots / total_slots:.3f}"
-        lines.append(f"| {variant} | {group} | {len(recalls)} | {np.mean(recalls):.3f} | {np.mean(ndcgs):.3f} | {intrusion} |")
+        lines.append(f"| {variant} | {group} | {len(recalls)} | {mean_with_interval(recalls)} | {mean_with_interval(ndcgs)} | {intrusion} |")
 
 
 def moment_tiou(query, query_scores, use_dedupe, window):
