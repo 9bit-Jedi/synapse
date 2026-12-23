@@ -1,0 +1,17 @@
+{
+ "61b2be3e5b7a33d6f3b0faff625a7e405d3212168525697701be9a5de1ba6434": {
+  "file": "green_triangle_on_blue.png",
+  "uri": "img:green_triangle_on_blue.png",
+  "seconds": 0.2
+ },
+ "d169c254cef1cc328b43ae1b9af4944da65cb3ea2eb6c18599bfa8118a5132b7": {
+  "file": "saltmarsh_lanternfish_survey.pdf",
+  "uri": "pdf:saltmarsh_lanternfish_survey",
+  "seconds": 5.61
+ },
+ "057be46a9a9b395fd5c8d86d446904946694dbaf39af15158b4a9819e382aa03": {
+  "file": "fractal_zoom.mp4",
+  "uri": "vid:fractal_zoom",
+  "seconds": 0.99
+ }
+}
